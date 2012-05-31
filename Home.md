@@ -11,6 +11,7 @@ Visit the Akvo FLOW [technical overview wiki](http://code.google.com/p/fieldleve
 
 [[Calabash testing]]
 
+[[Akvo FLOW developer guide]]
 
 
 
