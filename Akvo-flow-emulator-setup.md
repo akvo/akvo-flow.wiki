@@ -56,24 +56,27 @@ http://developer.android.com/guide/developing/tools/emulator.html#starting
 
   1. Open Windows Command Prompt (Start Menu -> in run box type "cmd" -> press enter -> should launch DOS Window)
   2. Navigate to where SDK is installed:
-> cd \users\xxx\desktop\android-sdk
+`cd \users\xxx\desktop\android-sdk`
  (Note you will need to substitute your path in the above command) press enter.  cd to tools directory.
 
   3. Type:
->    emulator -avd <AVD_NAME>
+`emulator -avd <AVD_NAME>`
 
 #### Command line (OS X):
 1. Open OS X Shell (Navigate to Applications/Utilities/ and double-click Terminal)
+
 2. Navigate to where SDK is installed:
-> cd android-sdk-mac_86-1/tools (or appropriate location) 
+
+` cd android-sdk-mac_86-1/tools (or appropriate location)`
 3. Type:
->   ./emulator -avd <AVD_NAME>
+
+`./emulator -avd <AVD_NAME>`
  
 ### INSTALL APK
 
 You can use adb to copy an application from your development computer and install it on an emulator/device instance. To do so, use the install command. With the command, you must specify the path to the .apk file that you want to install:
 
-'adb install <path_to_apk>'
+`adb install <path_to_apk>`
 
 For more information about how to create an .apk file that you can install on an emulator/device instance, see Android Asset Packaging Tool (aapt).
 
