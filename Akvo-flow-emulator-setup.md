@@ -1,7 +1,5 @@
-#This page will describe the steps necessary to create an Android emulator to test a version of FLOW.
-The two main reasons to use an emulated device, instead of a real one, is so you can test the app against Android versions and screen sizes you do not have access to.
-1. foo
-1. 
+This page will describe the steps necessary to create an Android emulator to test a version of FLOW.
+ 
 ## General Steps to Complete
 
  1. Install the SDK
@@ -55,22 +53,22 @@ http://developer.android.com/guide/developing/tools/emulator.html#starting
 #### Command line (Windows):
 
   1. Open Windows Command Prompt (Start Menu -> in run box type "cmd" -> press enter -> should launch DOS Window)
-  2. Navigate to where SDK is installed:
-`cd \users\xxx\desktop\android-sdk`
- (Note you will need to substitute your path in the above command) press enter.  cd to tools directory.
+  2. Navigate to where SDK is installed  (Note you will need to substitute your username for xxx):
+
+    `cd \users\xxx\desktop\android-sdk\tools`
 
   3. Type:
-`emulator -avd <AVD_NAME>`
+
+    `emulator -avd <AVD_NAME>`
 
 #### Command line (OS X):
 1. Open OS X Shell (Navigate to Applications/Utilities/ and double-click Terminal)
-
 2. Navigate to where SDK is installed:
 
-` cd android-sdk-mac_86-1/tools (or appropriate location)`
+    `cd android-sdk-mac_86-1/tools (or appropriate location)`
 3. Type:
 
-`./emulator -avd <AVD_NAME>`
+    `./emulator -avd <AVD_NAME>`
  
 ### INSTALL APK
 
