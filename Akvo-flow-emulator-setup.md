@@ -1,6 +1,7 @@
 #This page will describe the steps necessary to create an Android emulator to test a version of FLOW.
 The two main reasons to use an emulated device, instead of a real one, is so you can test the app against Android versions and screen sizes you do not have access to.
-
+1. foo
+1. 
 ## General Steps to Complete
 
  1. Install the SDK
@@ -18,7 +19,7 @@ http://developer.android.com/sdk/index.html if you have not already done so.
 
 ### INSTALL EMULATOR PACKAGE(S)
 
-Detailed instructions are at http://developer.android.com/sdk/adding-components.html, but briefly:
+(Detailed instructions at http://developer.android.com/sdk/adding-components.html)
 
 1. Find and start the SDK Manager application.
 2. Check the "Updates/New" option.
@@ -36,39 +37,37 @@ http://developer.android.com/guide/developing/tools/avd.html
 
 The AVD manager can be started from the SDK Manager's Tools menu. It can also be run separately, just like the SDK manager.
 
-  1. Choose New
-  2. Assign the AVD a name
-  3. Select a target of Google APIs (Google Inc.) - API Level 6 or later (**note** it is important to pick a choice that begins with Google APIs or FLOW won't install because of missing dependencies (maps API)
+  1. Choose **New**
+  2. Assign the AVD a name.
+  3. Select a target of Google APIs (Google Inc.) - API Level 6 or later (Note that it is important to pick a choice that begins with Google APIs or FLOW won't install because of missing dependencies (maps API)
   4. It is recommended that you define a value for the SD Card Size in MiB.
   5. Select a Built-in Skin of Default (WVGA800) or larger.
   6. Leave Hardware section alone.
-  7. Choose Create AVD.
+  7. Choose **Create AVD**.
 
 ### Start AVD
 
 http://developer.android.com/guide/developing/tools/emulator.html#starting
 
-  * From Android AVD Manager choose Start while AVD is selected
+#### GUI:
+  From Android AVD Manager choose **Start** while AVD is selected
 
-or
+#### Command line (Windows):
 
-  1. Open Windows Command Prompt (Start Menu->in run box type cmd->press enter->should launch DOS WIndow) or OS X Shell (Navigate to Applications/Utilities/ and double-click Terminal)
+  1. Open Windows Command Prompt (Start Menu -> in run box type "cmd" -> press enter -> should launch DOS Window)
   2. Navigate to where SDK is installed:
-    * Windows - change directories.  example 
-   
-  'cd \users\xxx\desktop\android-sdk'
-
+> cd \users\xxx\desktop\android-sdk
  (Note you will need to substitute your path in the above command) press enter.  cd to tools directory.
 
-   type:
+  3. Type:
+>    emulator -avd <AVD_NAME>
 
-    'emulator -avd <AVD_NAME>'
-
-    * OS X - cd to android-sdk-mac_86-1/tools (or appropriate location) 
-
-   type 
-
-   './emulator -avd <AVD_NAME>'
+#### Command line (OS X):
+1. Open OS X Shell (Navigate to Applications/Utilities/ and double-click Terminal)
+2. Navigate to where SDK is installed:
+> cd android-sdk-mac_86-1/tools (or appropriate location) 
+3. Type:
+>   ./emulator -avd <AVD_NAME>
  
 ### INSTALL APK
 
