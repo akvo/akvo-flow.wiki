@@ -39,48 +39,45 @@ Install `calabash-android` by running
 
 Configuration
 -------------
-Create a folder which you want to use for your Calabash project.
+- Create a folder which you want to use for your Calabash project.
 
-In the terminal, navigate to the folder, and run `calabash-android setup`
+- In the terminal, navigate to the folder, and run `calabash-android setup`
  
-You will be asked a series of questions about your app and environment.
+- You will be asked a series of questions about your app and environment.
 Here is an example (with my answers between <<brackets>>):
   
     When you are through this setup your settings will be saved to .calabash_settings. You can edit this file if you have the need.
     What is the package name of the app? You can find the package name in AndroidManifest.xml
-
+    <<com.gallatinsystems.survey.device>>
     What is the fully qualified name of the main activity?
-
+    <<com.gallatinsystems.survey.device.activity.SurveyHomeActivity>>
     What is the path to the app?
-
+    <</Users/markwestra/1_Akvo/Software/FLOW/FLOW_test/FieldSurvey/bin/FieldSurvey.apk>>
     Which api level do you want to use?
     It looks like you have the following versions installed:
     4, 7, 8, 10, 15
-
+    <<10>>
     Do you want to specify a keystore for signing the test app?
     If now we will be using /Users/jml/.android/debug.keystore
     Please answer yes (y) or no (n)
     y
     Please enter keystore location
-     
+    <</Users/markwestra/1_Akvo/Software/FLOW/keystore/fieldsurvey-release.keystore>> 
     Please enter the password for the keystore
-
+    <<PasswordOfKeystore>>
     Please enter the alias
-
+    <<AliasOfKeystore>>
     Please enter the password for the alias
-
+    <<PasswordOfAlias>>
     Saved your settings to .calabash_settings. You can edit the settings manually or run this setup script again
 
 You can always run `calabash-android setup` again or change the file manually.
 
-
-**Notice:** Make sure that the app you are trying to test is signed with the key store you just selected in the setup.
-
+**Notice:** Make sure that the app you are trying to test is signed with the key store you just selected in the setup. This can be done by selecting "Export Signed Application Package" from the android tools menu in eclipse, which will ask you for the keystore details.
 
 Generate a Cucumber skeleton
 ------------------------
-To get started with calabash it might be a good idea to run `calabash-android gen`. It will create a Cucumber skeleton
-in the current folder like this:
+To get started with calabash in an empty folder, it might be a good idea to run `calabash-android gen`. It will create a Cucumber skeleton in the current folder like this:
 
     features
     |_support
@@ -94,11 +91,27 @@ in the current folder like this:
 
 In this skeleton you find all the predefined steps that comes with calabash. Try to take a look `my_first.feature` and change it to fit your app.
 
+For FLOW, the directory 'Calabash' is already filled with tests.
+
 Writing a test
 --------------
 The Cucumber features goes in the `features` library and should have the ".feature" extension.
 
 You can start out by looking at `features/test_dummy.feature`. You can extend this feature or make your own using some of the [predefined steps](https://github.com/calabash/calabash-android/blob/master/ruby-gem/lib/calabash-android/canned_steps.md) that comes with Calabash.
+
+This is an example of a test for FLOW, which tests a scenario in the 'adding users' feature:
+   Feature: User management
+
+   Scenario: As a user I can create a user
+    When I press "Manage Users"
+    Then I see "Select the current user by clicking. To create a new user, press the Menu button and select Add User. Long-click to edit a user."
+    
+    Then I select "Add User" from the menu
+    And I enter "Test User 1" into input field number 1
+    And I enter "m.t.westra@gmail.com" into input field number 2    
+    And I press "Save"
+    Then I see "Test User 1"
+
 
 Running test
 ------------
