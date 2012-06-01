@@ -43,8 +43,8 @@ Configuration
 
 - In the terminal, navigate to the folder, and run `calabash-android setup`
  
-- You will be asked a series of questions about your app and environment.
-Here is an example (with my answers between <<brackets>>):
+You will be asked a series of questions about your app and environment.
+Here is an example (with my answers between double pointy brackets):
   
     When you are through this setup your settings will be saved to .calabash_settings. You can edit this file if you have the need.
     What is the package name of the app? You can find the package name in AndroidManifest.xml
@@ -100,12 +100,11 @@ The Cucumber features goes in the `features` library and should have the ".featu
 You can start out by looking at `features/test_dummy.feature`. You can extend this feature or make your own using some of the [predefined steps](https://github.com/calabash/calabash-android/blob/master/ruby-gem/lib/calabash-android/canned_steps.md) that comes with Calabash.
 
 This is an example of a test for FLOW, which tests a scenario in the 'adding users' feature:
-   Feature: User management
-
-   Scenario: As a user I can create a user
+     
+    Feature: User management
+    Scenario: As a user I can create a user
     When I press "Manage Users"
     Then I see "Select the current user by clicking. To create a new user, press the Menu button and select Add User. Long-click to edit a user."
-    
     Then I select "Add User" from the menu
     And I enter "Test User 1" into input field number 1
     And I enter "m.t.westra@gmail.com" into input field number 2    
@@ -115,18 +114,15 @@ This is an example of a test for FLOW, which tests a scenario in the 'adding use
 
 Running test
 ------------
-To run your test:
-
-    calabash-android run
+Before running the test, first you need to attach a phone to your computer, or fire up an Android emulator. To run your test, type `calabash-android run` in the terminal in the folder of your calabash project.
 
 If you run the test for the first time you have to build the test server before running the test
 (see below). `calabash-android run` will run `calabash-android build` if it cannot find a test server.
 
 
-
 Building the test server
 ------------------------
-Calabash will install an instrumentation along with your app on the device to run the test. Because of some app specific information we need to build the test server based on the input you provided during setup. Please note that you need to rebuild the test server every time you change the app.
+Calabash will install an instrumentation app along with your app on the device to run the test. Because of some app specific information we need to build the test server based on the input you provided during setup. Please note that you need to rebuild the test server every time you change the app.
 
 You build the test server like this:
 
