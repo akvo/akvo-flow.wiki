@@ -1,6 +1,7 @@
-This page describes the way the Calabash testing framework is used and set up.
+This page describes the way the Calabash testing framework is used and set up on a Mac.
 
-#Relevant links
+Relevant links
+===============
 * [Writing feature files in Gherkin syntax] (https://github.com/cucumber/cucumber/wiki/Gherkin)
 * [Calabash Github page] (https://github.com/calabash/calabash-android)
 * [Cucumber framework] (http://cukes.info/)
@@ -8,27 +9,9 @@ This page describes the way the Calabash testing framework is used and set up.
 * [Packing multiple cucumber steps in one](http://blog.mattwynne.net/2008/11/14/dry-up-your-cucumber-steps/)
 * [Video on how to do behaviour driven testing] (http://skillsmatter.com/podcast/agile-scrum/bdd-as-its-meant-to-be-done)
 
-#Setup notes
-These setup notes are based on 
-
-
-Calabash-Android
-================
-Calabash-Android lets you run [Cucumber](http://cukes.info) features on your Android device or emulator. A Cucumber feature could look something like this:
-
-    Feature: Login feature
-      Scenario: As a valid user I can log into my app
-        Given I am a valid user
-        And I enter my username
-        And I enter my password
-        And I press "Login"
-        Then I see "Welcome to coolest app ever"
-
-You can run your Calabash features on multiple devices using [LessPainful.com](https://www.lesspainful.com).
-
-If you have any questions on Calabash-Android, please use the Google group
-
-[http://groups.google.com/group/calabash-android](http://groups.google.com/group/calabash-android)
+Setup notes
+============
+These setup notes are based on those on the [Calabash Github page](https://github.com/calabash/calabash-android)
 
 Installation
 ------------
@@ -36,6 +19,11 @@ Installation
 You need to have Ruby installed. Verify your installation by running ruby -v in a terminal - it should print "ruby 1.8.7" (or higher)
 
 You should have the Android SDK installed and the environment variable `ANDROID_HOME` should be pointing to it.
+
+The easiest way of doing this is to add 
+    export ANDROID_HOME=/path/to/android-sdk-macosx
+to your .bash_profile, which lives in your home directory. If it not there, create it. For example, on my computer, which has the Android SDK in the applications folder, I have
+    export ANDROID_HOME=/Users/markwestra/Applications/android-sdk-macosx 
 
 ### Installation
 
