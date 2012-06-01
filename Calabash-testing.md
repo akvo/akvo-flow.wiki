@@ -1,4 +1,4 @@
-This page describes the way the Calabash testing framework is used and set up on a Mac.
+Calabash-Android lets you run [Cucumber](http://cukes.info) features on your Android device or emulator. This page describes the way the Calabash testing framework is used and set up on a Mac for FLOW.
 
 Relevant links
 ===============
