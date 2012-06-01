@@ -18,24 +18,33 @@ Installation
 ### Prerequisites
 You need to have Ruby installed. Verify your installation by running ruby -v in a terminal - it should print "ruby 1.8.7" (or higher)
 
-You should have the Android SDK installed and the environment variable `ANDROID_HOME` should be pointing to it.
+You should have the Android SDK installed and the environment variable `ANDROID_HOME` should be pointing to it. In addition, the environment variable PATH needs to contain the path to platform-tools directory
 
-The easiest way of doing this is to add 
+The easiest way of doing this is to add:
+
     export ANDROID_HOME=/path/to/android-sdk-macosx
-to your .bash_profile, which lives in your home directory. If it not there, create it. For example, on my computer, which has the Android SDK in the applications folder, I have
+    export PATH=$PATH:/path/to/android-sdk-macosx/platform-tools  
+
+to your .bash_profile, which lives in your home directory. If it not there, create it. For example, on my computer, which has the Android SDK in the applications folder, I have:
+
     export ANDROID_HOME=/Users/markwestra/Applications/android-sdk-macosx 
+    export PATH=$PATH:/Users/markwestra/Applications/android-sdk-macosx/platform-tools  
 
 ### Installation
 
 Install `calabash-android` by running
 
-- `gem install calabash-android`
+- `gem install calabash-android` in the terminal
 - You might have to run `sudo gem install calabash-android` if you do not have the right permissions.
 
 Configuration
 -------------
-To configure calabash run `calabash-android setup` in the folder you want to use for your Calabash project. You will be asked a series of questions about your app and environment.
-Here is an example (without any answers):
+Create a folder which you want to use for your Calabash project.
+
+In the terminal, navigate to the folder, and run `calabash-android setup`
+ 
+You will be asked a series of questions about your app and environment.
+Here is an example (with my answers between <<brackets>>):
   
     When you are through this setup your settings will be saved to .calabash_settings. You can edit this file if you have the need.
     What is the package name of the app? You can find the package name in AndroidManifest.xml
