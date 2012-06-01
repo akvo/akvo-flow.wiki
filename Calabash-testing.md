@@ -114,7 +114,11 @@ This is an example of a test for FLOW, which tests a scenario in the 'adding use
 
 Running test
 ------------
-Before running the test, first you need to attach a phone to your computer, or fire up an Android emulator. To run your test, type `calabash-android run` in the terminal in the folder of your calabash project.
+Before running the test, first you need to attach a phone to your computer, or fire up an Android emulator. The emulator can be started by opening the 'tools' folder of 'android-sdk-macosx' in the terminal, and typing `./android`. This will open up the Android SDK manager. Click 'Tools' in the menu, and select 'Manage AVDs'. There you can define and start new emulators.
+
+A useful thing to have running is the Dalvik Debug Monitor, which allows you to check what is happening on the emulator. Start it up by opening the 'tools' folder of 'android-sdk-macosx' in the terminal, and typing `./ddms`. You will have to start ddms **before** starting the emulator, otherwise it will not show up.
+
+To run your test, type `calabash-android run` in the terminal in the folder of your calabash project.
 
 If you run the test for the first time you have to build the test server before running the test
 (see below). `calabash-android run` will run `calabash-android build` if it cannot find a test server.
