@@ -1,4 +1,4 @@
 ### Development environment setup notes:
 
-* [Setup an Android mobile phone emulator](Akvo-FLOW-emulator-setup) (to test the FLOW app against Android versions and screen sizes you don't have access to)
+* [Tools for Akvo FLOW development on Mac OS X](Akvo-FLOW-development-tools)
 * [Setup a local development repository](Akvo-FLOW-repository-setup)
