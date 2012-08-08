@@ -36,4 +36,6 @@
 
             Preferences >> Repositories >> Scan for repositories
 
+**Previous:** [1. Tools for Akvo FLOW development on Mac OS X](Akvo-FLOW-development-tools)
+
 **Back to:** [[Akvo FLOW developer guide]]
