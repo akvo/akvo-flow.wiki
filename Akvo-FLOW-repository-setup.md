@@ -1,7 +1,7 @@
 ### Setup for local development repositories:
 1. Clone the [Akvo FLOW repository](http://github.com/akvo/akvo-flow) to a local folder, e.g. ~/Dropbox/dev/akvo/repos:
 
-        git clone git@github.com:akvo/akvo-flow.git
+        git clone https://github.com/akvo/akvo-flow.git
 
    If you get any permissions errors, ensure you've followed the [Akvo FLOW development tools guide](Akvo-FLOW-development-tools)
 1. Once you've cloned the repository, initialise it with [git flow](http://nvie.com/posts/a-successful-git-branching-model/):
