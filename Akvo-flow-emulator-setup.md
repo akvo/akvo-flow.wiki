@@ -19,7 +19,7 @@ http://developer.android.com/sdk/index.html if you have not already done so.
 
 (Detailed instructions at http://developer.android.com/sdk/adding-components.html)
 
-1. Find and start the SDK Manager application.
+1. Find and start the SDK Manager application. On windows, you will need to run it as Administrator.
 2. Check the "Updates/New" option.
 3. Pick one or more API levels in the tree. At least level 6 is required. (Note that level 6 itself only shows up if you check the "Obsolete" option. Almost all phones in the world in 2012 are running level 7,8 or 10. Level 14 and up are mostly used on tablets and are larger and take longer to download.)
 4. For your level(s), check (at least) the "SDK platform" and "Google APIs" packages. 
