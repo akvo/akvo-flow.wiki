@@ -1,13 +1,13 @@
-This is the Survey data model:
-![data model](http://fieldleveloperationswatch.s3.amazonaws.com/images/WFPDomainModel.png)
-
-Tables:
-## common fields
+# Common fields
+## BaseDomain common fields
 * Key key
 * Date createdDateTime
 * Date lastUpdateDateTime
 * Long lastUpdateUserId
 * Long createUserId
+
+# Survey Data model
+![data model](http://fieldleveloperationswatch.s3.amazonaws.com/images/WFPDomainModel.png)
 
 ## SurveyGroup
 * String name = null
@@ -68,3 +68,27 @@ Tables:
 * Type type = null
 * String text = null
 * Long QuestionId
+
+# Device data model
+## Device
+* DeviceType deviceType
+* String phoneNumber
+* String esn
+* String EMEI -- currently does not exist yet
+* String deviceIdentifier
+* Date inServiceDate
+* Date ourServiceDate
+* Date lastUpdate
+* String osVersion
+* String gallatinSoftwareManifest
+* Double lastKnowLat
+* Double lastKnowLon
+* Double lastKnownAccuracy
+* Date lastLocationBeaconTime
+* String deviceGroup
+* String deviceGroupId -- currently does not exist yet
+
+## DeviceGroup -- currently does not exist yet
+* String name = null
+* String code = null
+* String description = null
