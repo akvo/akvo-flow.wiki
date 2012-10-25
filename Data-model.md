@@ -1,5 +1,5 @@
 # Common fields
-## BaseDomain common fields
+### BaseDomain common fields
 * Key key
 * Date createdDateTime
 * Date lastUpdateDateTime
@@ -9,12 +9,12 @@
 # Survey Data model
 ![data model](http://fieldleveloperationswatch.s3.amazonaws.com/images/WFPDomainModel.png)
 
-## SurveyGroup
+### SurveyGroup
 * String name = null
 * String code = null
 * String description = null
 
-## Survey
+### Survey
 * String code = null
 * String name = null
 * String desc = null
@@ -26,7 +26,7 @@
 * String defaultLanguageCode
 * Boolean requireApproval = false
 
-## QuestionGroup
+### QuestionGroup
 * String name = null
 * String desc = null
 * String code = null
@@ -34,7 +34,7 @@
 * Long surveyId
 * Integer order
 
-## Question
+### Question
 * Type type = null
 * String tip = null
 * String text = null
@@ -57,20 +57,20 @@
 * Double maxVal
 * Boolean isName
 
-## QuestionOption
+### QuestionOption
 * String code = null
 * String text
 * Long questionId
 * Integer order
 
-## QuestionHelpMedia
+### QuestionHelpMedia
 * String resourceUrl = null
 * Type type = null
 * String text = null
 * Long QuestionId
 
 # Device data model
-## Device
+### Device
 * DeviceType deviceType
 * String phoneNumber
 * String esn
@@ -88,7 +88,7 @@
 * String deviceGroup
 * String deviceGroupId -- currently does not exist yet
 
-## DeviceGroup -- currently does not exist yet
+### DeviceGroup -- currently does not exist yet
 * String name = null
 * String code = null
 * String description = null
