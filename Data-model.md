@@ -10,46 +10,46 @@ Tables:
 * Long createUserId
 
 ## SurveyGroup
-* String name
-* String code
-* String description
+* String name = null
+* String code = null
+* String description = null
 
 ## Survey
-* String code
-* String name
-* String desc
-* Status status
-* Double version
-* String path
+* String code = null
+* String name = null
+* String desc = null
+* Status status = null
+* Double version = null
+* String path = null
 * Long surveyGroupId
 * String pointType
 * String defaultLanguageCode
-* Boolean requireApproval
+* Boolean requireApproval = false
 
 ## QuestionGroup
-* String name
-* String desc
-* String code
-* String path
+* String name = null
+* String desc = null
+* String code = null
+* String path = null
 * Long surveyId
 * Integer order
 
 ## Question
-* Type type
-* String tip
-* String text
-* Boolean dependentFlag
-* Boolean allowMultipleFlag
-* Boolean allowOtherFlag
-* Boolean Collapseable
-* Boolean immutable
+* Type type = null
+* String tip = null
+* String text = null
+* Boolean dependentFlag = null
+* Boolean allowMultipleFlag = null
+* Boolean allowOtherFlag = null
+* Boolean Collapseable = false
+* Boolean immutable = false
 * Long dependentQuestionId
 * String dependentQuestionAnswer
 * Long questionGroupId
 * Long surveyId
-* Integer order
-* Boolean mandatoryFlag
-* String path
+* Integer order = null
+* Boolean mandatoryFlag = null
+* String path = null
 * String referenceId
 * Boolean allowDecimal
 * Boolean allowSign
@@ -58,13 +58,13 @@ Tables:
 * Boolean isName
 
 ## QuestionOption
-* String code
+* String code = null
 * String text
 * Long questionId
 * Integer order
 
 ## QuestionHelpMedia
-* String resourceUrl
-* Type type
-* String text
+* String resourceUrl = null
+* Type type = null
+* String text = null
 * Long QuestionId
