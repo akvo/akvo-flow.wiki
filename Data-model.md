@@ -7,7 +7,7 @@
 * Long createUserId
 
 # Survey Data model
-![data model](http://fieldleveloperationswatch.s3.amazonaws.com/images/surveyDomain.jpg)
+![domain model](http://fieldleveloperationswatch.s3.amazonaws.com/images/surveyDomain.jpg)
 
 ### SurveyGroup
 * String name = null
@@ -69,7 +69,13 @@
 * String text = null
 * Long QuestionId
 
+# Survey Instance Data model
+![domain model](http://fieldleveloperationswatch.s3.amazonaws.com/images/surveyInstanceDomain.jpg)
+
+
 # Device data model
+![domain model](http://fieldleveloperationswatch.s3.amazonaws.com/images/deviceAssignmentDomain.jpg)
+
 ### Device
 * DeviceType deviceType
 * String phoneNumber
@@ -92,3 +98,12 @@
 * String name = null
 * String code = null
 * String description = null
+
+# Admin data model
+![domain model](http://fieldleveloperationswatch.s3.amazonaws.com/images/adminDomain.jpg)
+
+# Editorial data model
+![domain model](http://fieldleveloperationswatch.s3.amazonaws.com/images/editorialDomain.jpg)
+
+# Metric data model
+![domain model](http://fieldleveloperationswatch.s3.amazonaws.com/images/metricDomain.jpg)
