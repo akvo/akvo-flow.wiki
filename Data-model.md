@@ -7,7 +7,7 @@
 * Long createUserId
 
 # Survey Data model
-![data model](http://fieldleveloperationswatch.s3.amazonaws.com/images/WFPDomainModel.png)
+![data model](http://fieldleveloperationswatch.s3.amazonaws.com/images/surveyDomain.jpg)
 
 ### SurveyGroup
 * String name = null
