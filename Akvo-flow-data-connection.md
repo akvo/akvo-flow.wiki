@@ -13,6 +13,7 @@ In both cases, you will need to set a proxy to allow the browser to access these
         ProxyPass http://localhost:8980/rest/
     </Location>
 Here, 8980 is the local port on which your GAE is running.
+
 You also have to turn on vhosts, by uncommenting a line in httpd.conf file (in etc/apache2, halfway down the file):
 
     # Virtual hosts
