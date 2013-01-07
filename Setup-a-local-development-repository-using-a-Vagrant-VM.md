@@ -4,14 +4,17 @@ We will use Vagrant & Virtualbox to do local development with a VM..
 Once all is setup (below) this is a normal workflow
 
 ## Start & stop VM and Javaserver
+<pre>
 $ vagrant resume
 $ vagrant ssh
 € ./start.sh
+</pre>
 ... work ...
+<pre>
 € ctrl c (to kill the Java server)
 € exit
 $ vagrant suspend
-
+</pre>
 # Setup
 
 ## Virtualbox
@@ -58,7 +61,6 @@ $ vagrant resume
 
 You can always check the status of the VM by doing 
 $ vagrant status
-
 
 
 
