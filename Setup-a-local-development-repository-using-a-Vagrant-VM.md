@@ -16,6 +16,7 @@ $ vagrant ssh
 $ vagrant suspend
 </pre>
 # Setup
+For clarity I used $ to represent the host computers terminal and € for the VM.
 
 ## Virtualbox
 Download latest .dmg package and install from https://www.virtualbox.org/wiki/Downloads
@@ -52,7 +53,7 @@ This will prompt from your password, this for Vagrant to be able to share a NFS 
 If all is fine we can now connect to our VM and fire up the Java server
 <pre>
 $ vagrant ssh
-€ ./start.sh (used € to indicate that it's on the VM and not on the host computer)
+€ ./start.sh (on VM)
 </pre>
 Once the server is running we can open an other terminal session on the host computer and navigate to our repo
 <pre>
