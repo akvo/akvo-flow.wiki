@@ -30,38 +30,52 @@ The VM's where are using contains non public files so the VM files are keept wit
 akvo-flow_precise64_4.2.6_v2.box (Akvo FLOW, Ubuntu Precise, 64 bit, Virtualbox 4.2.6, version 2 of the box)
 
 ## Add the box to Vagrant
+<pre>
 $ cd ~/Download
 $ vagrant box add akvo-flow_precise64_4.2.6_v2 ./akvo-flow_precise64_4.2.6_v2.box
+</pre>
 
 ## Checkout the FLOW repo for use
+<pre>
 $ cd <directory where I want to have my FLOW code>
 $ git clone git@github.com:akvo/akvo-flow.git
 $ git checkout -b feature/frontend origin/feature/frontend
+</pre>
 
 We know have the feature/frontend branch "active", this is needed since there is code in that branch that helps Vagrant to operate.
 
 Now lets start the VM
+<pre>
 $ vagrant up 
+</pre>
 This will prompt from your password, this for Vagrant to be able to share a NFS folder with the host computer
 If all is fine we can now connect to our VM and fire up the Java server
+<pre>
 $ vagrant ssh
 € ./start.sh (used € to indicate that it's on the VM and not on the host computer)
+</pre>
 Once the server is running we can open an other terminal session on the host computer and navigate to our repo
+<pre>
 $ cd <directory where I want to have my FLOW code>
 $ cd Dashboard
 $ rake build && rake watch
+</pre>
 
 You should now be able to see the local flow instance on http://33.33.33.6/dashboard.html. Do notice that you should set the Ember app to use Local VM as data source in the Admin section if that is wanted.
 
 We can now shut down the VM with 
+<pre>
 € exit
 $ vagrant suspend
+</pre>
 if you want to resume the VM session you do
+<pre>
 $ vagrant resume
+</pre>
 
-You can always check the status of the VM by doing 
+You can always check the status of the VM with
+<pre>
 $ vagrant status
-
-
+</pre>
 
 
