@@ -53,7 +53,7 @@ This will prompt from your password, this for Vagrant to be able to share a NFS 
 If all is fine we can now connect to our VM and fire up the Java server
 <pre>
 $ vagrant ssh
-€ ./start.sh (on VM)
+€ ./start.sh (on VM. Convenience script that runs "ant runserver")
 </pre>
 Once the server is running we can open an other terminal session on the host computer and navigate to our repo
 <pre>
@@ -78,5 +78,4 @@ You can always check the status of the VM with
 <pre>
 $ vagrant status
 </pre>
-
 
