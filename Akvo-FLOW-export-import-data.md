@@ -65,8 +65,10 @@ $ for i in $(awk '/^- kind/ {print $3}' config.yml); do ../google_appengine/appc
   --config_file=config.yml \
   --file=$i.csv --kind=$i \
   --url=http://localhost:8888/remote_api \
-  --email=test@example.com; done;
+  --email=test@example.com --passin < /path/to/fake/password.txt; done;
 ````
+
+* `password.txt` contains a string with any password
 
 ## More info
 * http://bulkloadersample.appspot.com/
