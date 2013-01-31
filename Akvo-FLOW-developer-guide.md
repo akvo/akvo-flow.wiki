@@ -4,6 +4,5 @@
 * [Connecting to the data server on Mac OS X](Akvo-FLOW-data-connection)
 * [Setup a local development repository](Akvo-FLOW-repository-setup)
 * [Export/Import data](Akvo-FLOW-export-import-data)
-
-Alt 2
 * [Using Vagrant for local development](Setup-a-local-development-repository-using-a-Vagrant-VM)
+* [Creating new instances](Creating-new-instances)
