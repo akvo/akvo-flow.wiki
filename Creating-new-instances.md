@@ -1,0 +1,79 @@
+To create a new instance, these steps have to be followed:
+
+### Create the application on Google App engine
+1. In the Google App console (https://appengine.google.com/), create a new application by clicking 'Create Application'
+2. Provide an Application Identifier. For Akvo, we use consecutive numbers: akvoflow-1, akvoflow-2, etc.
+3. Select 'Open to all Google Accounts' (default). We apply additional security internally.
+4. Select 'High replication' for the data store (default).
+5. click 'Create Application'
+
+### Enable billing
+Once the app exists, enable billing. This is needed, because the code uses 11 task queues, and the free tier only supports 10 queues. Choosing the minimum of 2$ a day is enough for now
+
+### Setting permissions
+In the 'Permissions' menu, invite users to collaborate on this application. They need to have the role 'developer', as this is needed to upload and run code.
+
+### Get a Google Maps API key
+1. Go to the Google APIs Console at https://code.google.com/apis/console and log in with your Google Account.
+2. Click the **Services** link from the left-hand menu.
+3. Activate the Google Maps API v3 service.
+4. Click the **API Access** link from the left-hand menu. Create a new key by clicking **Create new Browser key**. Maps API applications use the Key for browser apps.
+5. You can specify which domains are allowed to use your API key by clicking the "Edit allowed referrers..." link for your key.
+
+
+### Getting the Amazon S3 keys
+1. Go to your Amazon AWS console (Console Home).
+2. Click on your user name in the top right, and select "Security Credentials".
+3. Copy the value for "Access Key Id", which will become the "awsIdentifier" below.
+4. Copy the value for "Secret Access Key", which will become the "awsSecretKey" below. You need to click "Show" for the key to be displayed.
+
+### Setting up the S3 directory structure
+1. Go to the Amazon AWS Console and go to S3
+2. Create a new bucket with name instanceName. This is the same as the name used below
+3. In the bucket, create 5 new folders: bootstrap, devicezip, helpcontent, images, reports, surveys
+4. *check* set permissions on the image and reports folder for access to everyone.
+
+
+### Create config files
+1. In Eclipse, navigate to src/com/gallatinsystems/instancecreator/app/instanceConfigurator.java. To use this utility, you must supply all of following values on the command line in order:
+
+* awsSecretKey - secret key used when connecting to Amazon S3 (for file uploads)
+* awsIdentifier  - the Amazon account identifier for S3
+* instanceName  - the name for this flow Instance. This will be used in url formation (so if the value supplied here is "flow-myorg" then the instance url would be flow-myorg.appspot.com
+* directories - pipe (|) delimited list of S3 sub-directories (within the s3Bucket) for which upload keys should be generated. Usually this is the string "reports|devicezip|surveys|helpcontent|bootstrap|images
+* s3policyFileTemplateName - name of the template file to use for the s3 policy file generation. Usually this is s3policy.vm
+* signingKey - the secret key used to sign submissions from the Handheld. This can be any unique string though for best results, a large prime number is prefered
+* storepass - password for the keystore used to sign the applet jar
+* keypass - password for the certificate key in the keystore for signing the applet jar
+* alias - certificate alias in the keystore for signing the applet jar
+* reportsEmailAddress - email address the system should use as the "from" address when sending notifications. NOTE: this address must be a gmail account that has been set up as an instance developer in the appengine console)
+* defaultPhotoCaption - text to use if no photo caption exists on public maps
+* scoreAPFlag - either true or false (depending on whether the instance should use the scoring module or not)
+* organization - name to use for the organization (this will be auto populated on some fields and can show up on the public map)
+* localLocation - directory on the local file system that will store the output of running this utililty
+* keystore - full path to a java keystore that contains a certificate that will be used to sign the applet jar
+* mapsApiKey - a Google Maps API key that has been registered for the new instance's domain
+* restApiKey - not used at the moment, you can use 'test'
+ 
+Derived quantities are: 
+* s3bucket - the root directory on S3 for this instance - assumed to be same as instance name
+* dataUploadUrl - url used for data uploads (assumed to be the root of the S3 account ... http://instanceName.s3.amazonaws.com/)
+* serverBase - base url for the instance (assumed to be http://instanceName.appspot.com)
+
+For a typical installation this looks like this:
+awsSecretKey awsIdentifier instanceName documents|reports|helpcontent|devicezip|surveys|bootstrap|images war/s3policy.vm singingKey storepass keypass alias your_flow_reports@gmail.com "Caption text" true "Your Organization Name" /path/to/ConfigDirectory /path/to/keystore/your_keystore.keystore mapsApiKey test
+
+2. Right-click on instanceConfigurator and select 'Run As', and then 'Run Configurations'
+3. Create a new run configuration by clicking on the 'new configuration' button on the top left
+4. On the arguments tab ('(x)=Arguments'), provide the values above.
+5. Click 'Run'.
+6. In the console, the utility will output information on the policy files created. You don't need this information.
+7. In the ConfigDirectory you have provided, there should be 5 files now: appengine-web.xml, portal-gwt.xml, surveyentry.gwt.xml, UploadConstants.properties, survey.properties. These contain all the settings, keys and other values needed by both the Google App Engine code and the Device Code.
+
+### Compiling and uploading the code
+1. Move to the directory GAE 
+2. Run "ant copyconfig -Dconfig=/path/to/ConfigDirectory". This will take the configuration files and insert them in the proper locations in the source code. The ant task copyconfig is defined in build.xml
+3. Run "ant compile GWTcompile", which will compile all the code. Leave out GWTcompile if you don't want the old dashboard.
+4. Run "ant update -Dpwd=/Users/markwestra/1_Akvo/Software/1.FLOW/info/password.txt". This contains the password for the gogole account used to update the code. It should be linked to the app as a developer, see above. The email address used should be provided in your build.properties.
+
+
