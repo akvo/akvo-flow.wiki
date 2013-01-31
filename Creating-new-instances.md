@@ -22,7 +22,7 @@ In the 'Permissions' menu, invite users to collaborate on this application. They
 
 
 ### Getting the Amazon S3 keys
-1. Go to your Amazon AWS console (Console Home).
+1. Go to your Amazon AWS console (Console Home) (for Akvo, this is the Akvo Amazon S3 account).
 2. Click on your user name in the top right, and select "Security Credentials".
 3. Copy the value for "Access Key Id", which will become the "awsIdentifier" below.
 4. Copy the value for "Secret Access Key", which will become the "awsSecretKey" below. You need to click "Show" for the key to be displayed.
