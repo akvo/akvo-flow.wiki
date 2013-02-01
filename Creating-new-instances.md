@@ -13,6 +13,14 @@ Once the app exists, enable billing. This is needed, because the code uses 11 ta
 ### Setting permissions
 In the 'Permissions' menu, invite users to collaborate on this application. They need to have the role 'developer', as this is needed to upload and run code.
 
+### Set up custom domain
+If you want to run the app from a custom domain, go to 'Application Settings' and select 'Add Domain'. You can add your custom domain there. To do this, you will need a Google App account. You can sign up for a free account to do this. This website has more details: https://developers.google.com/appengine/docs/domain.
+
+When setting up the Google Apps account, one of the steps is for Google to verify that the domain is really yours. You can do that by creating a custom CNAME record in your DNS settings. The verification process explains this. 
+
+When this is done, you can create a CNAME record redirecting people from your domain to your app, for example:
+YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
+
 ### Get a Google Maps API key
 1. Go to the Google APIs Console at https://code.google.com/apis/console and log in with your Google Account.
 2. Click the **Services** link from the left-hand menu.
@@ -75,5 +83,4 @@ awsSecretKey awsIdentifier instanceName documents|reports|helpcontent|devicezip|
 2. Run "ant copyconfig -Dconfig=/path/to/ConfigDirectory". This will take the configuration files and insert them in the proper locations in the source code. The ant task copyconfig is defined in build.xml
 3. Run "ant compile GWTcompile", which will compile all the code. Leave out GWTcompile if you don't want the old dashboard.
 4. Run "ant update -Dpwd=/Users/markwestra/1_Akvo/Software/1.FLOW/info/password.txt". This contains the password for the gogole account used to update the code. It should be linked to the app as a developer, see above. The email address used should be provided in your build.properties.
-
 
