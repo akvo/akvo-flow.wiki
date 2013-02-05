@@ -80,8 +80,8 @@ awsSecretKey awsIdentifier instanceName documents|reports|helpcontent|devicezip|
 
 ### Compiling and uploading the code
 1. Move to the directory GAE 
-2. Run "ant copyconfig -Dconfig=/path/to/ConfigDirectory". This will take the configuration files and insert them in the proper locations in the source code. The ant task copyconfig is defined in build.xml
-3. Run "ant compile GWTcompile", which will compile all the code. Leave out GWTcompile if you don't want the old dashboard.
-4. Run "ant update -Dpwd=/Users/markwestra/1_Akvo/Software/1.FLOW/info/password.txt". This contains the password for the gogole account used to update the code. It should be linked to the app as a developer, see above. The email address used should be provided in your build.properties.
+2. Run `ant copyconfig -Dconfig=/path/to/ConfigDirectory`. This will take the configuration files and insert them in the proper locations in the source code. The ant task copyconfig is defined in build.xml
+3. Run `ant compile GWTcompile`, which will compile all the code. Leave out GWTcompile if you don't want the old dashboard.
+4. Run `ant update -Dpwd=/Users/markwestra/1_Akvo/Software/1.FLOW/info/password.txt`. This contains the password for the gogole account used to update the code. It should be linked to the app as a developer, see above. The email address used should be provided in your build.properties.
 
 If you want to have minified code, you have to set the environmental variable RAKEP_MODE to 'production', like so: $export RAKEP_MODE='production'. When running rake watch, just export the variable there and run rake watch again 
