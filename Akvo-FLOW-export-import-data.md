@@ -46,7 +46,7 @@ Where:
 ### Downloading data from a remote GAE instance
 
 ````bash
-$ for in in $(awk '/^- kind/ {print $3}' config.yml); do ../google_appengine/appcfg.py download_data \
+$ for i in $(awk '/^- kind/ {print $3}' config.yml); do ../google_appengine/appcfg.py download_data \
   --config_file=config.yml \
   --file=$i.csv --kind=$i \
   --url=http://flowdemoenvironment.appspot.com/remote_api \
