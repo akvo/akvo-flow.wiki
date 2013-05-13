@@ -1,3 +1,15 @@
+# Copy data from one instance to another through raw data export / import
+To copy data for a specific survey from one instance to another, these steps can be followed:
+* copy survey
+* export a raw data report for the specific survey in the source instance
+* export an (empty) raw data report for the copied survey in the destination instance
+* manually copy the data from the source report to the destination report, taking care that the data goes under the same column headings.
+* DO NOT copy the first and last column, which contains the surveyInstanceID and the MD5 hash of the data, respectively.
+* reimport the report in the destination instance.
+
+The original raw data report cannot be used because the Ids of the questions can be different in the copied survey.
+
+# Copy bulk data from one instance to another through appcfg.py
 ## System Requirements
 
 * Python >= 2.5
