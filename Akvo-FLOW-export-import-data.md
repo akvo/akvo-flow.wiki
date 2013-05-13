@@ -9,7 +9,7 @@ To copy data for a specific survey from one instance to another, these steps can
 
 The original raw data report cannot be used because the Ids of the questions can be different in the copied survey.
 
-# Copy bulk data from one instance to another through appcfg.py
+# Copy bulk data using appcfg.py
 ## System Requirements
 
 * Python >= 2.5
