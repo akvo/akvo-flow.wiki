@@ -1,5 +1,4 @@
-Loose ideas
-===========
+# Loose ideas
 1. make counts of surveyQuestionSummarys reliable on manual upload, and avoid duplication of countrs
 2. Implement functionality 'forget device' - if a device does not work properly. After that, a device can connect again.
 3. reinstate the responses-per-day graph on surveys
