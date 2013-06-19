@@ -7,3 +7,4 @@
 * [Using Vagrant for local development](Setup-a-local-development-repository-using-a-Vagrant-VM)
 * [Creating new instances](Creating-new-instances)
 * [Sandbox](Sandbox)
+* [Data manipulation](data-manipulation)
