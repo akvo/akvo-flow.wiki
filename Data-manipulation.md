@@ -1,4 +1,5 @@
-# fixOptions2Values
+fixOptions2Values
+=================
 This action fixes wrong Types in questionAnswerStore objects.
 Usage: http://FLOWINSTANCE_HOST/rest/actions?action=fixOptions2Values
 
