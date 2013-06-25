@@ -18,6 +18,7 @@ The action runs through all the questionAnswerStore objects in the data store an
 The action handles 500 items in one call, and invokes new tasks as necessary if there are more items.
 
 ** pdf generation scripts **
+
 For PDF generation work, we experiment with python to manipulate data and create pdfs using the ReportLab library.
 
 The script is called like this: python create_report.py data.csv
