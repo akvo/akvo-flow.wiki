@@ -1,3 +1,9 @@
+**recompute summaries**
+http://flowaglimmerofhope.appspot.com/webapp/testharness?action=rebuildQuestionSummary&bypassBackend=false
+
+single survey:
+http://flowaglimmerofhope.appspot.com/webapp/testharness?action=rebuildQuestionSummary&surveyId=507048&bypassBackend=true
+
 **fixOptions2Values**
 
 This action fixes wrong Types in questionAnswerStore objects.
