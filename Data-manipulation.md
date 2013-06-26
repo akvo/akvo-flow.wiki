@@ -1,7 +1,10 @@
 **recompute summaries**
-http://flowaglimmerofhope.appspot.com/webapp/testharness?action=rebuildQuestionSummary&bypassBackend=false
 
-single survey:
+To recompute all surveyQuestionSummary objects, use:
+http://flowaglimmerofhope.appspot.com/webapp/testharness?action=rebuildQuestionSummary&bypassBackend=false
+This will run on a backend, so there is no risk of timeout.
+
+for a single survey:
 http://flowaglimmerofhope.appspot.com/webapp/testharness?action=rebuildQuestionSummary&surveyId=507048&bypassBackend=true
 
 **fixOptions2Values**
