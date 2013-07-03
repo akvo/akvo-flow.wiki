@@ -39,7 +39,8 @@ YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
 1. Go to the Amazon AWS Console and go to S3
 2. Create a new bucket with name instanceName. This is the same as the name used below
 3. In the bucket, create 7 new folders: **bootstrap, devicezip, helpcontent, images, log, reports, surveys**
-4. *check* set permissions on the image and reports folder for access to everyone.
+4. **NB** Grant public access to the **images** and **reports** folders:
+   - right-click on the folder and select **Make Public**
 
 
 ### Create config files
