@@ -14,7 +14,7 @@ Once the app exists, enable billing. This is needed, because the code uses 11 ta
 In the 'Permissions' menu, invite users to collaborate on this application. They need to have the role 'developer', as this is needed to upload and run code.
 
 ### Set a custom domain
-If you want to run the app from a custom domain, go to 'Application Settings' and select 'Add Domain'. You can add your custom domain there. To do this, you will need a Google App account. You can sign up for a free account to do this. This website has more details: https://developers.google.com/appengine/docs/domain.
+If you want to run the app from a custom domain, go to **Application Settings** and select **Add Domain**. You can add your custom domain there. To do this, you will need a Google App account. You can sign up for a free account to do this. This website has more details: https://developers.google.com/appengine/docs/domain.
 
 When setting up the Google Apps account, one of the steps is for Google to verify that the domain is really yours. You can do that by creating a custom CNAME record in your DNS settings. The verification process explains this. 
 
@@ -31,10 +31,10 @@ YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
 
 
 ### Getting the Amazon S3 keys
-1. Go to your Amazon AWS console (Console Home) (for Akvo, this is the Akvo Amazon S3 account).
-1. Click on your user name in the top right, and select "Security Credentials".
-1. Copy the value for "Access Key Id", which will become the "awsIdentifier" below.
-1. Copy the value for "Secret Access Key", which will become the "awsSecretKey" below. You need to click "Show" for the key to be displayed.
+1. Go to the Amazon AWS console (https://console.aws.amazon.com/s3/) for the Akvo Foundation account.
+1. Click on your user name in the top right, and select **Security Credentials**.
+1. Copy the value for **Access Key ID**, which will become the **awsIdentifier** below.
+1. Copy the value for **Secret Access Key**, which will become the **awsSecretKey** below. You need to click "Show" for the key to be displayed.
 
 ### Setting up the S3 directory structure
 1. Go to the Amazon AWS Console and go to S3
