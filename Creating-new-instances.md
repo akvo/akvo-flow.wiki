@@ -86,7 +86,7 @@ awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|l
 1. Move to the directory GAE 
 1. Run `ant copyconfig -Dconfig=/path/to/ConfigDirectory`. This will take the configuration files and insert them in the proper locations in the source code. The ant task copyconfig is defined in build.xml
 1. Run `ant compile GWTcompile`, which will compile all the code. Leave out GWTcompile if you don't want the old dashboard.
-1. Run `ant update -Dpwd=/Users/markwestra/1_Akvo/Software/1.FLOW/info/password.txt`. This contains the password for the gogole account used to update the code. It should be linked to the app as a developer, see above. The email address used should be provided in your build.properties.
+1. Run `ant update -Dpwd=/path/to/your/gae_password.txt`. This contains the password for the GAE account used to update the code. It should be linked to the app as a developer, see above. The email address used should be provided in your build.properties.
 
 If you want to have minified code, you'll have to set the `RAKEP_MODE` environmental variable as follows: `$export RAKEP_MODE='production'`. When running `rake watch`, just export the variable there and run `rake watch` again 
 
