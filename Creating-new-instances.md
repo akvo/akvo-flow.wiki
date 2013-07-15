@@ -65,7 +65,7 @@ YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
 * **mapsApiKey** - a Google Maps API key that has been registered for the new instance's domain
 * **restApiKey** - not used at the moment, you can use 'test'
  
-Derived quantities are: 
+Derived values are: 
 * **s3bucket** - the root directory on S3 for this instance - assumed to be same as instance name
 * **dataUploadUrl** - URL used for data uploads (assumed to be the root of the S3 account ... http://instanceName.s3.amazonaws.com/)
 * **serverBase** - base URL for the instance (assumed to be http://instanceName.appspot.com)
