@@ -25,7 +25,7 @@ YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
 1. Go to the Google APIs Console at https://code.google.com/apis/console and log in with your Google Account.
 1. Select the **API Project** from the project list.
 1. Click the **Services** link from the left-hand menu.
-1. Activate the Google Maps API v3 service.
+1. Ensure the **Google Maps API v3** service is activated.
 1. Click the **API Access** link from the left-hand menu. Create a new key by clicking **Create new Browser key**. Maps API applications use the Key for browser apps.
 1. You can specify which domains are allowed to use your API key by clicking the "Edit allowed referrers..." link for your key.
 
