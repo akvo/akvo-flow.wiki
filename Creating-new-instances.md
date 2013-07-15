@@ -38,7 +38,7 @@ YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
 
 ### Setting up the S3 directory structure
 1. Go to the Amazon AWS Console and go to S3
-1. Create a new bucket with name instanceName. This is the same as the name used below
+1. Create a new bucket with the instance name as above, e.g. akvoflow-1
 1. In the bucket, create 7 new folders: **bootstrap, devicezip, helpcontent, images, log, reports, surveys**
 1. **NB** Grant public access to the **images** and **reports** folders:
    - right-click on the folder and select **Make Public**
