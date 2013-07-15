@@ -60,7 +60,7 @@ YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
 * **reportsEmailAddress** - email address the system should use as the "from" address when sending notifications. NOTE: this address must be a gmail account that has been set up as an instance developer in the appengine console)
 * **scoreAPFlag** - either true or false (depending on whether the instance should use the scoring module or not)
 * **organization** - name to use for the organization (this will be auto populated on some fields and can show up on the public map)
-* **localLocation** - directory on the local file system the files generated from this utility, usually the configuration repository path, which must end in a '/'
+* **localLocation** - directory on the local file system to store the files generated from this utility, usually the configuration repository path, which must end in a '/'
 * **keystore** - full path to a java keystore that contains a certificate that will be used to sign the applet jar
 * **mapsApiKey** - a Google Maps API key that has been registered for the new instance's domain
 * **restApiKey** - not used at the moment, you can use 'test'
