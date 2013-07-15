@@ -2,10 +2,10 @@ To create a new instance, these steps have to be followed:
 
 ### Create the application on Google App engine
 1. In the Google App console (https://appengine.google.com/), create a new application by clicking 'Create Application'
-2. Provide an Application Identifier. For Akvo, we use consecutive numbers: akvoflow-1, akvoflow-2, etc.
-3. Select 'Open to all Google Accounts' (default). We apply additional security internally.
-4. Select 'High replication' for the data store (default).
-5. click 'Create Application'
+1. Provide an Application Identifier. For Akvo, we use consecutive numbers: akvoflow-1, akvoflow-2, etc.
+1. Select 'Open to all Google Accounts' (default). We apply additional security internally.
+1. Select 'High replication' for the data store (default).
+1. click 'Create Application'
 
 ### Enable billing
 Once the app exists, enable billing. This is needed, because the code uses 11 task queues, and the free tier only supports 10 queues. Put the value at 10$ a day.
@@ -23,23 +23,24 @@ YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
 
 ### Get a Google Maps API key
 1. Go to the Google APIs Console at https://code.google.com/apis/console and log in with your Google Account.
-2. Click the **Services** link from the left-hand menu.
-3. Activate the Google Maps API v3 service.
-4. Click the **API Access** link from the left-hand menu. Create a new key by clicking **Create new Browser key**. Maps API applications use the Key for browser apps.
-5. You can specify which domains are allowed to use your API key by clicking the "Edit allowed referrers..." link for your key.
+1. Select the **API Project** from the project list.
+1. Click the **Services** link from the left-hand menu.
+1. Activate the Google Maps API v3 service.
+1. Click the **API Access** link from the left-hand menu. Create a new key by clicking **Create new Browser key**. Maps API applications use the Key for browser apps.
+1. You can specify which domains are allowed to use your API key by clicking the "Edit allowed referrers..." link for your key.
 
 
 ### Getting the Amazon S3 keys
 1. Go to your Amazon AWS console (Console Home) (for Akvo, this is the Akvo Amazon S3 account).
-2. Click on your user name in the top right, and select "Security Credentials".
-3. Copy the value for "Access Key Id", which will become the "awsIdentifier" below.
-4. Copy the value for "Secret Access Key", which will become the "awsSecretKey" below. You need to click "Show" for the key to be displayed.
+1. Click on your user name in the top right, and select "Security Credentials".
+1. Copy the value for "Access Key Id", which will become the "awsIdentifier" below.
+1. Copy the value for "Secret Access Key", which will become the "awsSecretKey" below. You need to click "Show" for the key to be displayed.
 
 ### Setting up the S3 directory structure
 1. Go to the Amazon AWS Console and go to S3
-2. Create a new bucket with name instanceName. This is the same as the name used below
-3. In the bucket, create 7 new folders: **bootstrap, devicezip, helpcontent, images, log, reports, surveys**
-4. **NB** Grant public access to the **images** and **reports** folders:
+1. Create a new bucket with name instanceName. This is the same as the name used below
+1. In the bucket, create 7 new folders: **bootstrap, devicezip, helpcontent, images, log, reports, surveys**
+1. **NB** Grant public access to the **images** and **reports** folders:
    - right-click on the folder and select **Make Public**
 
 
@@ -81,14 +82,14 @@ awsSecretKey awsIdentifier instanceName documents|reports|helpcontent|devicezip|
 
 ### Compiling and uploading the code
 1. Move to the directory GAE 
-2. Run `ant copyconfig -Dconfig=/path/to/ConfigDirectory`. This will take the configuration files and insert them in the proper locations in the source code. The ant task copyconfig is defined in build.xml
-3. Run `ant compile GWTcompile`, which will compile all the code. Leave out GWTcompile if you don't want the old dashboard.
-4. Run `ant update -Dpwd=/Users/markwestra/1_Akvo/Software/1.FLOW/info/password.txt`. This contains the password for the gogole account used to update the code. It should be linked to the app as a developer, see above. The email address used should be provided in your build.properties.
+1. Run `ant copyconfig -Dconfig=/path/to/ConfigDirectory`. This will take the configuration files and insert them in the proper locations in the source code. The ant task copyconfig is defined in build.xml
+1. Run `ant compile GWTcompile`, which will compile all the code. Leave out GWTcompile if you don't want the old dashboard.
+1. Run `ant update -Dpwd=/Users/markwestra/1_Akvo/Software/1.FLOW/info/password.txt`. This contains the password for the gogole account used to update the code. It should be linked to the app as a developer, see above. The email address used should be provided in your build.properties.
 
 If you want to have minified code, you have to set the environmental variable RAKEP_MODE to 'production', like so: $export RAKEP_MODE='production'. When running rake watch, just export the variable there and run rake watch again 
 
 ### Populating the database
 Some items need to be set up:
 1. a set of super admin users
-2. countries
-3. OGR and geometry features
+1. countries
+1. OGR and geometry features
