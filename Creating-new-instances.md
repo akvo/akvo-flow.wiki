@@ -8,7 +8,7 @@ To create a new instance, these steps have to be followed:
 1. click 'Create Application'
 
 ### Enable billing
-Once the app exists, enable billing. This is needed, because the code uses 11 task queues, and the free tier only supports 10 queues. Put the value at $10 a day.
+Once the app exists, enable billing. This is needed, because the code uses 11 task queues, and the free tier only supports 10 queues. Set the value at $10 per day.
 
 ### Setting permissions
 In the 'Permissions' menu, invite users to collaborate on this application. They need to have the role 'developer', as this is needed to upload and run code.
