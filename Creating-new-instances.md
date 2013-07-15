@@ -58,7 +58,6 @@ YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
 * **keypass** - password for the certificate key in the keystore for signing the applet jar
 * **alias** - certificate alias in the keystore for signing the applet jar
 * **reportsEmailAddress** - email address the system should use as the "from" address when sending notifications. NOTE: this address must be a gmail account that has been set up as an instance developer in the appengine console)
-* **defaultPhotoCaption** - text to use if no photo caption exists on public maps
 * **scoreAPFlag** - either true or false (depending on whether the instance should use the scoring module or not)
 * **organization** - name to use for the organization (this will be auto populated on some fields and can show up on the public map)
 * **localLocation** - directory on the local file system that will store the output of running this utililty
@@ -73,7 +72,7 @@ Derived quantities are:
 
 For a typical installation this looks like this:
 
-awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|log|reports|surveys war/s3policy.vm signingKey storepass keypass alias your_flow_reports@gmail.com "Caption text" true "Your Organization Name" /path/to/ConfigDirectory /path/to/keystore/your_keystore.keystore mapsApiKey test
+awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|log|reports|surveys war/s3policy.vm signingKey storepass keypass alias your_flow_reports@gmail.com true "Your Organization Name" /path/to/ConfigDirectory /path/to/keystore/your_keystore.keystore mapsApiKey test
 
 2. Right-click on the InstanceConfigurator file and select **Run As**, and then **Run Configurations**
 3. Select the **Java Application** section and create a new configuration
