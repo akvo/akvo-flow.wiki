@@ -51,7 +51,7 @@ YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
 * **awsSecretKey** - secret key used when connecting to Amazon S3 (for file uploads)
 * **awsIdentifier**  - the Amazon account identifier for S3
 * **instanceName**  - the name for this flow Instance. This will be used in url formation (so if the value supplied here is "flow-myorg" then the instance url would be flow-myorg.appspot.com
-* **directories** - pipe (|) delimited list of S3 sub-directories (within the s3Bucket) for which upload keys should be generated. Usually this is the string **bootstrap|devicezip|helpcontent|images|log|reports|surveys**
+* **directories** - pipe (|) delimited list of S3 sub-directories (within the s3Bucket) for which upload keys should be generated. Usually this is the string `bootstrap|devicezip|helpcontent|images|log|reports|surveys`
 * **s3policyFileTemplateName** - name of the template file to use for the s3 policy file generation. Usually this is s3policy.vm
 * **signingKey** - the secret key used to sign submissions from the Handheld. This can be any unique string though for best results, a large prime number is prefered
 * **storepass** - password for the keystore used to sign the applet jar
@@ -72,7 +72,8 @@ Derived quantities are:
 * **serverBase** - base URL for the instance (assumed to be http://instanceName.appspot.com)
 
 For a typical installation this looks like this:
-awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|log|reports|surveys war/s3policy.vm singingKey storepass keypass alias your_flow_reports@gmail.com "Caption text" true "Your Organization Name" /path/to/ConfigDirectory /path/to/keystore/your_keystore.keystore mapsApiKey test
+
+`awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|log|reports|surveys war/s3policy.vm singingKey storepass keypass alias your_flow_reports@gmail.com "Caption text" true "Your Organization Name" /path/to/ConfigDirectory /path/to/keystore/your_keystore.keystore mapsApiKey test`
 
 2. Right-click on instanceConfigurator and select **Run As**, and then **Run Configurations**
 3. Select the **Java Application** section and create a new configuration
