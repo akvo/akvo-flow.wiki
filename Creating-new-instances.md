@@ -83,7 +83,7 @@ awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|l
 8. In the ConfigDirectory you have provided, there should be 5 files now: appengine-web.xml, portal-gwt.xml, surveyentry.gwt.xml, UploadConstants.properties, survey.properties. These contain all the settings, keys and other values needed by both the Google App Engine code and the Device Code.
 
 ### Compiling and uploading the code
-1. Move to the directory GAE 
+1. Switch to the GAE directory
 1. Run `ant copyconfig -Dconfig=/path/to/ConfigDirectory`. This will take the configuration files and insert them in the proper locations in the source code. The ant task copyconfig is defined in build.xml
 1. Run `ant compile GWTcompile`, which will compile all the code. Leave out GWTcompile if you don't want the old dashboard.
 1. Run `ant update -Dpwd=/path/to/your/gae_password.txt`. This contains the password for the GAE account used to update the code. It should be linked to the app as a developer, see above. The email address used should be provided in your build.properties.
@@ -92,6 +92,7 @@ If you want to have minified code, you'll have to set the `RAKEP_MODE` environme
 
 ### Populating the database
 Some items need to be set up:
-1. a set of super admin users
-1. countries
+
+1. A set of super admin users
+1. Countries
 1. OGR and geometry features
