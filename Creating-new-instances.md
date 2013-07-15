@@ -46,7 +46,7 @@ YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
 
 
 ### Create config files
-1. In Eclipse, navigate to src/com/gallatinsystems/instancecreator/app/instanceConfigurator.java. To use this utility, you must supply all of following values on the command line in order:
+1. In Eclipse, navigate to src/com/gallatinsystems/instancecreator/app/InstanceConfigurator.java. To use this utility, you must supply all of following values on the command line in order:
 
 * **awsSecretKey** - secret key used when connecting to Amazon S3 (for file uploads)
 * **awsIdentifier**  - the Amazon account identifier for S3
@@ -75,7 +75,7 @@ For a typical installation this looks like this:
 
 awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|log|reports|surveys war/s3policy.vm signingKey storepass keypass alias your_flow_reports@gmail.com "Caption text" true "Your Organization Name" /path/to/ConfigDirectory /path/to/keystore/your_keystore.keystore mapsApiKey test
 
-2. Right-click on instanceConfigurator and select **Run As**, and then **Run Configurations**
+2. Right-click on the InstanceConfigurator file and select **Run As**, and then **Run Configurations**
 3. Select the **Java Application** section and create a new configuration
 4. Select the **Arguments** tab and provide the values above.
 5. Click **Run**.
