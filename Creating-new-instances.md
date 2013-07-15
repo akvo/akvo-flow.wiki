@@ -73,7 +73,7 @@ Derived quantities are:
 
 For a typical installation this looks like this:
 
-`awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|log|reports|surveys war/s3policy.vm singingKey storepass keypass alias your_flow_reports@gmail.com "Caption text" true "Your Organization Name" /path/to/ConfigDirectory /path/to/keystore/your_keystore.keystore mapsApiKey test`
+awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|log|reports|surveys war/s3policy.vm singingKey storepass keypass alias your_flow_reports@gmail.com "Caption text" true "Your Organization Name" /path/to/ConfigDirectory /path/to/keystore/your_keystore.keystore mapsApiKey test
 
 2. Right-click on instanceConfigurator and select **Run As**, and then **Run Configurations**
 3. Select the **Java Application** section and create a new configuration
