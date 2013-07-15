@@ -50,7 +50,7 @@ YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
 
 * **awsSecretKey** - secret key used when connecting to Amazon S3 (for file uploads)
 * **awsIdentifier**  - the Amazon account identifier for S3
-* **instanceName**  - the name for this flow Instance. This will be used in url formation (so if the value supplied here is "flow-myorg" then the instance url would be flow-myorg.appspot.com
+* **instanceName**  - the name for this flow Instance. This will be used in url formation (so if the value supplied here is "akvoflow-1" then the instance url would be akvoflow-1.appspot.com
 * **directories** - pipe (|) delimited list of S3 sub-directories (within the s3Bucket) for which upload keys should be generated. Usually this is the string `bootstrap|devicezip|helpcontent|images|log|reports|surveys`
 * **s3policyFileTemplateName** - name of the template file to use for the s3 policy file generation. Usually this is s3policy.vm
 * **signingKey** - the secret key used to sign submissions from the Handheld. This can be any unique string though for best results, a large prime number is prefered
@@ -60,7 +60,7 @@ YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
 * **reportsEmailAddress** - email address the system should use as the "from" address when sending notifications. NOTE: this address must be a gmail account that has been set up as an instance developer in the appengine console)
 * **scoreAPFlag** - either true or false (depending on whether the instance should use the scoring module or not)
 * **organization** - name to use for the organization (this will be auto populated on some fields and can show up on the public map)
-* **localLocation** - directory on the local file system that will store the output of running this utililty (**NB:** this path must end in a '/')
+* **localLocation** - directory on the local file system that will store the output of running this utility -- **NB:** this path must end in a '/'
 * **keystore** - full path to a java keystore that contains a certificate that will be used to sign the applet jar
 * **mapsApiKey** - a Google Maps API key that has been registered for the new instance's domain
 * **restApiKey** - not used at the moment, you can use 'test'
