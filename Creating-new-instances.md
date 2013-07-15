@@ -77,10 +77,11 @@ awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|l
 
 2. Right-click on the InstanceConfigurator file and select **Run As**, and then **Run Configurations**
 3. Select the **Java Application** section and create a new configuration
-4. Select the **Arguments** tab and provide the values above.
-5. Click **Run**.
-6. In the console, the utility will output information on the policy files created. You don't need this information.
-7. In the ConfigDirectory you have provided, there should be 5 files now: appengine-web.xml, portal-gwt.xml, surveyentry.gwt.xml, UploadConstants.properties, survey.properties. These contain all the settings, keys and other values needed by both the Google App Engine code and the Device Code.
+4. Select the **Main** tab and set the **Main class** to `com.gallatinsystems.instancecreator.app.InstanceConfigurator`
+5. Select the **Arguments** tab and provide the values above.
+6. Click **Run**.
+7. In the console, the utility will output information on the policy files created. You don't need this information.
+8. In the ConfigDirectory you have provided, there should be 5 files now: appengine-web.xml, portal-gwt.xml, surveyentry.gwt.xml, UploadConstants.properties, survey.properties. These contain all the settings, keys and other values needed by both the Google App Engine code and the Device Code.
 
 ### Compiling and uploading the code
 1. Move to the directory GAE 
