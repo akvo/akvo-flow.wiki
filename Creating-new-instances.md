@@ -48,36 +48,36 @@ YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
 ### Create config files
 1. In Eclipse, navigate to src/com/gallatinsystems/instancecreator/app/instanceConfigurator.java. To use this utility, you must supply all of following values on the command line in order:
 
-* awsSecretKey - secret key used when connecting to Amazon S3 (for file uploads)
-* awsIdentifier  - the Amazon account identifier for S3
-* instanceName  - the name for this flow Instance. This will be used in url formation (so if the value supplied here is "flow-myorg" then the instance url would be flow-myorg.appspot.com
-* directories - pipe (|) delimited list of S3 sub-directories (within the s3Bucket) for which upload keys should be generated. Usually this is the string "reports|devicezip|surveys|helpcontent|bootstrap|images
-* s3policyFileTemplateName - name of the template file to use for the s3 policy file generation. Usually this is s3policy.vm
-* signingKey - the secret key used to sign submissions from the Handheld. This can be any unique string though for best results, a large prime number is prefered
-* storepass - password for the keystore used to sign the applet jar
-* keypass - password for the certificate key in the keystore for signing the applet jar
-* alias - certificate alias in the keystore for signing the applet jar
-* reportsEmailAddress - email address the system should use as the "from" address when sending notifications. NOTE: this address must be a gmail account that has been set up as an instance developer in the appengine console)
-* defaultPhotoCaption - text to use if no photo caption exists on public maps
-* scoreAPFlag - either true or false (depending on whether the instance should use the scoring module or not)
-* organization - name to use for the organization (this will be auto populated on some fields and can show up on the public map)
-* localLocation - directory on the local file system that will store the output of running this utililty
-* keystore - full path to a java keystore that contains a certificate that will be used to sign the applet jar
-* mapsApiKey - a Google Maps API key that has been registered for the new instance's domain
-* restApiKey - not used at the moment, you can use 'test'
+* **awsSecretKey** - secret key used when connecting to Amazon S3 (for file uploads)
+* **awsIdentifier**  - the Amazon account identifier for S3
+* **instanceName**  - the name for this flow Instance. This will be used in url formation (so if the value supplied here is "flow-myorg" then the instance url would be flow-myorg.appspot.com
+* **directories** - pipe (|) delimited list of S3 sub-directories (within the s3Bucket) for which upload keys should be generated. Usually this is the string **bootstrap|devicezip|helpcontent|images|log|reports|surveys**
+* **s3policyFileTemplateName** - name of the template file to use for the s3 policy file generation. Usually this is s3policy.vm
+* **signingKey** - the secret key used to sign submissions from the Handheld. This can be any unique string though for best results, a large prime number is prefered
+* **storepass** - password for the keystore used to sign the applet jar
+* **keypass** - password for the certificate key in the keystore for signing the applet jar
+* **alias** - certificate alias in the keystore for signing the applet jar
+* **reportsEmailAddress** - email address the system should use as the "from" address when sending notifications. NOTE: this address must be a gmail account that has been set up as an instance developer in the appengine console)
+* **defaultPhotoCaption** - text to use if no photo caption exists on public maps
+* **scoreAPFlag** - either true or false (depending on whether the instance should use the scoring module or not)
+* **organization** - name to use for the organization (this will be auto populated on some fields and can show up on the public map)
+* **localLocation** - directory on the local file system that will store the output of running this utililty
+* **keystore** - full path to a java keystore that contains a certificate that will be used to sign the applet jar
+* **mapsApiKey** - a Google Maps API key that has been registered for the new instance's domain
+* **restApiKey** - not used at the moment, you can use 'test'
  
 Derived quantities are: 
-* s3bucket - the root directory on S3 for this instance - assumed to be same as instance name
-* dataUploadUrl - url used for data uploads (assumed to be the root of the S3 account ... http://instanceName.s3.amazonaws.com/)
-* serverBase - base url for the instance (assumed to be http://instanceName.appspot.com)
+* **s3bucket** - the root directory on S3 for this instance - assumed to be same as instance name
+* **dataUploadUrl** - URL used for data uploads (assumed to be the root of the S3 account ... http://instanceName.s3.amazonaws.com/)
+* **serverBase** - base URL for the instance (assumed to be http://instanceName.appspot.com)
 
 For a typical installation this looks like this:
-awsSecretKey awsIdentifier instanceName documents|reports|helpcontent|devicezip|surveys|bootstrap|images war/s3policy.vm singingKey storepass keypass alias your_flow_reports@gmail.com "Caption text" true "Your Organization Name" /path/to/ConfigDirectory /path/to/keystore/your_keystore.keystore mapsApiKey test
+awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|log|reports|surveys war/s3policy.vm singingKey storepass keypass alias your_flow_reports@gmail.com "Caption text" true "Your Organization Name" /path/to/ConfigDirectory /path/to/keystore/your_keystore.keystore mapsApiKey test
 
-2. Right-click on instanceConfigurator and select 'Run As', and then 'Run Configurations'
-3. Create a new run configuration by clicking on the 'new configuration' button on the top left
-4. On the arguments tab ('(x)=Arguments'), provide the values above.
-5. Click 'Run'.
+2. Right-click on instanceConfigurator and select **Run As**, and then **Run Configurations**
+3. Select the **Java Application** section and create a new configuration
+4. Select the Arguments tab (**(x) = Arguments**) and provide the values above.
+5. Click **Run**.
 6. In the console, the utility will output information on the policy files created. You don't need this information.
 7. In the ConfigDirectory you have provided, there should be 5 files now: appengine-web.xml, portal-gwt.xml, surveyentry.gwt.xml, UploadConstants.properties, survey.properties. These contain all the settings, keys and other values needed by both the Google App Engine code and the Device Code.
 
