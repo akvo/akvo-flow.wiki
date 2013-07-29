@@ -63,7 +63,7 @@ YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
 * **localLocation** - directory on the local file system to store the files generated from this utility, usually the configuration repository path, which must end in a '/'
 * **keystore** - full path to a java keystore that contains a certificate that will be used to sign the applet jar
 * **mapsApiKey** - a Google Maps API key that has been registered for the new instance's domain
-* **restApiKey** - not used at the moment, you can use 'test'
+* **restApiKey** - go to http://randomkeygen.com and select one of the generated **CodeIgniter** encryption keys
  
 Derived values are: 
 * **s3bucket** - the root directory on S3 for this instance - assumed to be same as instance name
