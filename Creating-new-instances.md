@@ -152,7 +152,7 @@ $ ../google_appengine/appcfg.py upload_data \
   --email=your-email@gmail.com --config_file=config.yml 
 ````
 Where:
-* <code>/google_appengine/appcfg.py</code> is the path to the appcfg.py file on your computer. For example on a mac this could be here: /Applications/GoogleAppEngineLauncher.app/Contents/Resources/GoogleAppEngine-default.bundle/Contents/Resources/google_appengine/appcfg.py 
+* <code>/google_appengine/appcfg.py</code> is the path to the appcfg.py file on your computer. For example on a mac this could be here: <code>/Applications/GoogleAppEngineLauncher.app/Contents/Resources/GoogleAppEngine-default.bundle/Contents/Resources/google_appengine/appcfg.py</code>
 * <code>..your-email@gmail.com</code> is the email address that is registered as a developer on the instance you have created
 * <code>..password.txt</code> a text file containing the password of the gmail address above 
 * <code>../google_appegine</code> is the path where the SDK is located
