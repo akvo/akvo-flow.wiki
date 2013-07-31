@@ -129,9 +129,22 @@ To create the first user, we upload a csv file with the user description directl
 * A clone of [akvo-flow-data-config](https://github.com/akvo/akvo-flow-server-config) repo
 * a file password.txt in the same directory as the files below, containing the password to your developer gmail account
 
-The required files live in akvo-flow-server-config/createInstance/firstUser
+#### Instructions
+##### Linux
+* Download and extract the Python GAE SDK
+* Copy the <code>csv_fix.py</code> to the main folder of SDK
+* Use the <code>appcfg.py</code> script to perform actions
+
+##### Mac OS X
+* Download and extract the Python GAE SDK
+* This will put a GoogleAppEngineLauncher.app in your Applications folder
+* Copy the <code>csv_fix.py</code> to the main folder of the SDK 
+  To go to this folder, you will need to right-click on the GoogleAppEngineLauncher.app and select _"Show Package Contents"_:
+
 ####Uploading the user
-run this in a bash shell:
+The required files live in akvo-flow-server-config/createInstance/firstUser
+Open a bash shell in this directory, and run:
+
 ````bash
 $ ../google_appengine/appcfg.py upload_data \
   --kind=User --file=User.csv \
@@ -139,9 +152,11 @@ $ ../google_appengine/appcfg.py upload_data \
   --email=your-email@gmail.com --config_file=config.yml 
 ````
 Where:
+* <code>/google_appengine/appcfg.py</code> is the path to the appcfg.py file on your computer. For example on a mac this could be here: /Applications/GoogleAppEngineLauncher.app/Contents/Resources/GoogleAppEngine-default.bundle/Contents/Resources/google_appengine/appcfg.py 
 * <code>..your-email@gmail.com</code> is the email address that is registered as a developer on the instance you have created
 * <code>..password.txt</code> a text file containing the password of the gmail address above 
 * <code>../google_appegine</code> is the path where the SDK is located
 * <code>--url=http://akvoflow-XXX</code> is the URL where the FLOW instance is running
 
 This will upload the super users described in the user.csv file to the instance.
+
