@@ -158,3 +158,4 @@ Where:
 
 This will upload the super users described in the user.csv file to the instance. You will be prompted for the password of the email address provided.
 
+The process will create 'bulkuploader' files, which can be removed after the process is over.
