@@ -90,9 +90,58 @@ awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|l
 
 If you want to have minified code, you'll have to set the `RAKEP_MODE` environmental variable as follows: `$export RAKEP_MODE='production'`. When running `rake watch`, just export the variable there and run `rake watch` again 
 
-### Populating the database
-Some items need to be set up:
+### Populating the countries
+#### Getting the country data
 
-1. A set of super admin users
-1. Countries
-1. OGR and geometry features
+the country data comes from http://www.gadm.org/
+You can get data for the whole world there, or per country.
+I have also placed the world data in dropbox, at: akvo / Internal_IT / FLOW country data
+
+####Getting the software
+- In the akvo-flow-data-config repo, there is a pacakge called 'Geotools'. Create an eclipse project out of this. 
+
+
+####Running the software
+- In Eclipse, right-click on the GeometryLoader.java file, and select 'Run as', 'Run configurations'
+- click 'java application', and create new configuration by clicking the 'new' icon
+- go to the arguments tab
+- for world borders, enter this in the Program arguments:
+
+http://akvoflow-XXXX.appspot.com/ /Users/markwestra/1_Akvo/Software/1.FLOW/OGR/data/TM_WORLD_BORDERS-0.3/TM_WORLD_BORDERS-0.3.shp|LATLONG|29|0.0|null|COUNTRY
+
+where akvoflow-XXXX in the first argument is the name of the instance, and the second argument is the path to the shapefile, plus some other stuff.
+
+- click 'run'
+- The program will make rest calls to the instance, delivering the content. It will upload about 267 countries.
+- In the backend, it will populate three things: the OGRFeatures kind, the Country kind, and the Geometry kind.
+
+If you want to load specific country information (which we don't do at the moment), run this instead:
+http://akvoflows-XXXX.appspot.com/ /Users/markwestra/1_Akvo/Software/1.FLOW/OGR/data/IDN_adm/IDN_adm2.shp|LATLONG|29|0.0|ID|SUB_COUNTRY_OTHER
+
+where in this case the path leads to the shapefile info for Indonesia, and the two-letter code ('ID') is placed before 'SUB_COUNTRY_OTHER'
+
+### Creating the first user
+To create the first user, we upload a csv file with the user description directly to the instance.
+
+####System requirements
+* Python >= 2.5
+* Python GAE SDK
+* A clone of [akvo-flow-data-config](https://github.com/akvo/akvo-flow-server-config) repo
+* a file password.txt in the same directory as the files below, containing the password to your developer gmail account
+
+The required files live in akvo-flow-server-config/createInstance/firstUser
+####Uploading the user
+run this in a bash shell:
+````bash
+$ ../google_appengine/appcfg.py upload_data \
+  --kind=User --file=User.csv \
+  --url=http://akvoflow-XXX/remote_api --passin <password.txt 
+  --email=your-email@gmail.com --config_file=config.yml 
+````
+Where:
+* <code>..your-email@gmail.com</code> is the email address that is registered as a developer on the instance you have created
+* <code>..password.txt</code> a text file containing the password of the gmail address above 
+* <code>../google_appegine</code> is the path where the SDK is located
+* <code>--url=http://akvoflow-XXX</code> is the URL where the FLOW instance is running
+
+This will upload the super users described in the user.csv file to the instance.
