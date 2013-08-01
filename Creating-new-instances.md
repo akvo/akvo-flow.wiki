@@ -162,4 +162,4 @@ where in this case the path leads to the shapefile info for Indonesia, and the t
 ### Setting the country for an instance
 1. Open the **Datastore Viewer** in GAE
 1. Select a specific country entity, e.g. `SELECT * FROM Country WHERE displayName='Liberia'`
-1. Change the **includeInExternal** property to **True** and save the entity
+1. Set the **includeInExternal** property to **True** and save the entity
