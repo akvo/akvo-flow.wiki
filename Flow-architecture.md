@@ -43,12 +43,18 @@ with answering specific types of queries.
 * the data storage and query processing layers are separate
 * simplicity: no need for index / update, only append.
 
+###Desired datastore capabilities - based on Datomic
+* immutability - only assert/retract facts, no update / delete
+* transactionality -
+* consistency - 
+
 ###What data do we have
 * Open Aid: 70.000 projects = ~ 700.000 transactions
 * RSR: 1000 projects, 1000 orgs, 3000 updates
 * FLOW: 250.000 surveyInstances = ~5.000.000 facts
 
 If we scale up by a factor of 10, we will have something like 50.000.000 "facts".
+Our systems are more heavy in reads then in writing, so high scalability in writing is not necessary.
 
 ###Architecture
 Combine simple systems that:
@@ -57,6 +63,10 @@ Combine simple systems that:
 * route
 * record/remember
 * display
+
+As we would like to have the properties of immutability, transactionality, consistency, and also want to use open source tools, we might need a database layer that exposes an existing open source (mutable) database as an append-only, immutable datastore.
+
+Possible candidates: HDFS, ???
 
 ###What do the FLOW tools do
 * Capture - devices, web interfaces, external sources (IATI)
