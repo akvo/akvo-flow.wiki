@@ -11,8 +11,6 @@ Visit the Akvo FLOW [old technical overview wiki](http://code.google.com/p/field
 
 [[FLOW technical specification]]
 
-[[FLOW architecture]]
-
 [[Calabash testing]]
 
 [[Akvo FLOW developer guide]]
