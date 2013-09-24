@@ -66,3 +66,6 @@ Combine simple systems that:
 
 ###Possible shared services
 authentication, logging, workflow, storage, memory, API
+
+### Sources and inspiration:
+* [Big Data, Principles and best practices of scalable realtime data systems, by Nathan Marz](http://www.manning.com/marz/)
