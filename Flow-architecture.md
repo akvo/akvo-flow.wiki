@@ -44,9 +44,10 @@ with answering specific types of queries.
 * simplicity: no need for index / update, only append.
 
 ###What data do we have
-Open Aid: 70.000 projects = ~ 700.000 transactions
-RSR: 1000 projects, 1000 orgs, 3000 updates
-FLOW: 250.000 surveyInstances = ~5.000.000 facts
+* Open Aid: 70.000 projects = ~ 700.000 transactions
+* RSR: 1000 projects, 1000 orgs, 3000 updates
+* FLOW: 250.000 surveyInstances = ~5.000.000 facts
+
 If we scale up by a factor of 10, we will have something like 50.000.000 "facts".
 
 ###Architecture
