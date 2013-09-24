@@ -12,7 +12,7 @@ A data system should manage:
 - every hardware failure, 
 - and every human mistake ever made.
 
-Definitions:
+#Definitions
 * Information - is the general collection of knowledge relevant to your Data System. It is
 synonymous with the colloquial usage of the word "data".
 * Data - will refer to the information that can't be derived from anything else. Data serves as
@@ -22,7 +22,7 @@ transaction history to determine your current bank account balance.
 * Views - are information that has been derived from your base data. They are built to assist
 with answering specific types of queries.
 
-Desired properties of a data system:
+#Desired properties of a data system
 * Robust and human fault-tolerant - immutable data, possibility of recomputation
 * Low latency reads and updates - people expect changes to data to propagate immediately
 * Scalable
@@ -32,24 +32,24 @@ Desired properties of a data system:
 * Minimal maintenance
 * Debuggable
 
-Properties of data: 
+#Properties of data
 * rawness: the data we care about are the facts, not the aggregates, which are views on data
 * immutability / perpetuity: a fact has a time, and does not change: it is true forever
 
-Advantages of using immutable data:
-* the dataset is a an ever-growing list of facts
+#Advantages of using immutable data
+* simplicity: the dataset is a an ever-growing list of facts
 * the dataset is queryable at any time in its history
 * the data is human fault tolerant
 * the data storage and query processing layers are separate
 * simplicity: no need for index / update, only append.
 
-What data do we have?
+#What data do we have
 Open Aid: 70.000 projects = ~ 700.000 transactions
 RSR: 1000 projects, 1000 orgs, 3000 updates
 FLOW: 250.000 surveyInstances = ~5.000.000 facts
 If we scale up by a factor of 10, we will have something like 50.000.000 "facts".
 
-Architecture:
+#Architecture
 Combine simple systems that:
 * transform
 * move (queue)
@@ -57,10 +57,11 @@ Combine simple systems that:
 * record/remember
 * display
 
-What do the tools do:
+#What do the FLOW tools do
 * Capture - devices, web interfaces, external sources (IATI)
 * Analyse - aggregate by properties, trends
 * Delivery - dashboards, widgets, websites, reports, other export formats 
 
 
-Shared services: authentication, logging, workflow, storage, memory, API
+#Possible shared services
+authentication, logging, workflow, storage, memory, API
