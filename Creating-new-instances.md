@@ -1,11 +1,11 @@
 To create a new instance, these steps have to be followed:
 
-### Create the application on Google App engine
-1. In the Google App console (https://appengine.google.com), create a new application by clicking 'Create Application'
+### Create the application on Google App Engine
+1. In the Google App console (https://appengine.google.com), create a new application by clicking **Create Application**.
 1. Provide an **Application Identifier**. For Akvo, we use consecutive numbers: akvoflow-1, akvoflow-2, etc.
 1. Select **Open to all Google Accounts** (default). We apply additional security internally.
 1. Select **High replication** for the data store (default).
-1. Click **Create Application**.
+1. Click the **Create Application** button.
 
 ### Enable billing
 Once the app exists, enable billing. This is needed, because the code uses 11 task queues, and the free tier only supports 10 queues. Set the value at $10 per day.
