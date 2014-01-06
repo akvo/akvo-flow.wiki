@@ -14,5 +14,3 @@ Visit the Akvo FLOW [old technical overview wiki](http://code.google.com/p/field
 [[Calabash testing]]
 
 [[Akvo FLOW developer guide]]
-
-[[QA FLOW Test Results]]
