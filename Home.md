@@ -7,7 +7,7 @@ Visit our Akvo FLOW [support page](http://flowhelp.akvo.org/) for help requests 
 
 Visit our Akvo FLOW [roadmap on Trello](https://trello.com/b/OztlG1N2/flow-development) to see what we are up to.
 
-Visit the Akvo FLOW [old technical overview wiki](http://code.google.com/p/fieldleveloperationswatch/wiki/TechnicalOverview) to provide a general introduction to the major components of FLOW 1.0.
+[Akvo FLOW version 1.0 technical overview wiki](http://code.google.com/p/fieldleveloperationswatch/wiki/TechnicalOverview) to provide a general introduction to the major components of FLOW 1.0.
 
 [[FLOW technical specification]]
 
