@@ -1,3 +1,1 @@
 [[Data model]]
-
-[[Functional design]]
