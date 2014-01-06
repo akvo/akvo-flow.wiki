@@ -1,6 +1,6 @@
 ### Development environment setup notes:
 
-* [Description of development proces](Akvo-FLOW-development-process)
+* [Description of development process](Akvo-FLOW-development-process)
 * [Tools for Akvo FLOW development on Mac OS X](Akvo-FLOW-development-tools)
 * [Connecting to the data server on Mac OS X](Akvo-FLOW-data-connection)
 * [Setup a local development repository](Akvo-FLOW-repository-setup)
