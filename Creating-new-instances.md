@@ -28,8 +28,8 @@ YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
 1. Select the **APIs & auth** > **APIs** link from the left sidebar menu.
 1. Ensure the **Google Maps API v3** service is activated.
 1. Now select the **APIs & auth** > **Credentials** link from the left sidebar menu.
-1. To specify which Dashboard domains are allowed to use this API key:
-    - Select the **Key for browser applications** ending in **...YProuQ**
+1. Select the **Key for browser applications** ending in **...YProuQ**
+1. To specify which Dashboard domains may use this API key:
     - Click the **Edit allowed referers** button
     - Add the instance name to the end of the list of referers, e.g. **akvoflow-1**
 
