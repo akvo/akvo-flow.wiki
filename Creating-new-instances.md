@@ -21,13 +21,17 @@ When setting up the Google Apps account, one of the steps is for Google to verif
 When this is done, you can create a CNAME record redirecting people from your domain to your app, for example:
 YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
 
-### Get a Google Maps API key
-1. Go to the Google APIs Console at https://code.google.com/apis/console and log in with your Google Account.
-1. Select the **API Project** from the project list.
-1. Click the **Services** link from the left-hand menu.
+### Set a Google Maps API key
+1. Go to the Google Developer Console at https://cloud.google.com/console/project and log in with your Google Account.
+1. Select **Projects** from the left sidebar menu.
+1. Scroll down and select **API Project** from the project list (Note that this is a shared project for all the Dashboard instances so the Google Maps settings below should be set here and **not** on the individual instance project, i.e. not on the akvoflow-nn projects)
+1. Select the **APIs & auth** > **APIs** link from the left sidebar menu.
 1. Ensure the **Google Maps API v3** service is activated.
-1. Click the **API Access** link from the left-hand menu. Create a new key by clicking **Create new Browser key**. Maps API applications use the Key for browser apps.
-1. You can specify which domains are allowed to use your API key by clicking the "Edit allowed referrers..." link for your key.
+1. Now select the **APIs & auth** > **Credentials** link from the left sidebar menu.
+1. To specify which Dashboard domains are allowed to use this API key:
+    - Select the **Key for browser applications** ending in **...YProuQ**
+    - Click the **Edit allowed referers** button
+    - Add the instance name to the end of the list of referers, e.g. **akvoflow-1**
 
 
 ### Getting the Amazon S3 keys
