@@ -85,7 +85,7 @@ awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|l
 6. Click **Run**.
 7. In the console, the utility will output information on the policy files created. You don't need this information.
 8. In the ConfigDirectory you have provided, there should be 5 files now: appengine-web.xml, portal-gwt.xml, surveyentry.gwt.xml, UploadConstants.properties, survey.properties. These contain all the settings, keys and other values needed by both the Google App Engine code and the Device Code.
-9. Commit the above config files to the server config repository as they will be used later on for the APK build and by the reporting and file upload services.
+9. **Commit the above config files** to the server config repository as they will be used later on for the APK build and by the reporting and file upload services.
 
 ### Compiling and uploading the code
 1. Switch to the GAE directory
