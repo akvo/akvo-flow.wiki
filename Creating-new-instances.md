@@ -171,5 +171,6 @@ where in this case the path leads to the shapefile info for Indonesia, and the t
 
 ### Updating the Reporting and other services
 1. Login to the **services.akvoflow.org** server
-1. Update the server config repo in **/opt/akvo/flow/repo**
+1. Check that the server config repo in **/opt/akvo/flow/repo** has the latest instance config files
+1. Update the config repo if needed
 1. Restart the services with: **sudo service flow-services restart**
