@@ -8,4 +8,20 @@ Below, we describe the different steps in the process to add new translation key
 5. In the Transifex translation ui, the resource file en.properties is reloaded, and new translation keys can be translated by native speakers. This process results in new translation files, in this case `fr.properties` and `es.properties`. The whole process is described in the Transifex section below.
 6. The new translation files `fr.properties` and `es.properties` are added to the `GAE/src/locale` folder and committed to the repo.
 
-### Transifex
+### Transifex - contributing translations
+1. In the Transifex home screen, click on the `Akvo-FLOW` project
+2. Click `Resource` on the top right. 
+3. Click on `Akvo FLOW Admin ui` in the list. This will display all three languages
+4. Click one of the languages, and select `View strings online`. This will show a translation user interface with all translatable strings on the left
+5. Select `Untranslated` at the top. This will show only the untranslated strings
+6. Select an item in the left column, and provide a translation in the middle column. When done, save it.
+
+### Transifex - downloading translation files
+1. Click the `Akvo FLOW project`, and select one of the languages, for example Spanish
+2. Click 'Akvo FLOW admin ui', and select 'Download for use'. this will download a `for_use_akvo-flow_akvo-flow-admin-ui_es.properties.properties` file for that language. 
+3. Rename the file to just the two-letter code (`es.properties`), and store it in the `GAE/src/locale` folder. 
+4. Repeat 1..3 for all languages, except the source language
+5. Commit the new translations to the repo.
+ 
+### Transifex - updating the source translation file
+No idea.
