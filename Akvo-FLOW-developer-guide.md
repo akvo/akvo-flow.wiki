@@ -1,5 +1,3 @@
-### Development environment setup notes:
-
 * [Description of development process](Akvo-FLOW-development-process)
 * [Tools for Akvo FLOW development on Mac OS X](Akvo-FLOW-development-tools)
 * [Connecting to the data server on Mac OS X](Akvo-FLOW-data-connection)
@@ -9,3 +7,4 @@
 * [Creating new instances](Creating-new-instances)
 * [Sandbox](Sandbox)
 * [Data manipulation](data-manipulation)
+* [Adding and changing translations in the dashboard](dashboard-translations)
