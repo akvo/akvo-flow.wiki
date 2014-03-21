@@ -1,17 +1,26 @@
-To create a new instance, these steps have to be followed:
+Follow these steps to create a new Dashboard instance:
 
 ### Create the application on Google App Engine
-1. In the Google App console (https://appengine.google.com), create a new application by clicking **Create Application**.
+1. Login to the Google App Engine console (https://appengine.google.com) with our **admin@akvo.org** GAE account (to ensure we use the Premier billing account).
+1. Click the **Create Application** button at the bottom of the list of existing application instances.
 1. Provide an **Application Identifier**. For Akvo, we use consecutive numbers: akvoflow-1, akvoflow-2, etc.
-1. Select **Open to all Google Accounts** (default). We apply additional security internally.
-1. Select **High replication** for the data store (default).
-1. Click the **Create Application** button.
+1. Provide an **Application Title**, e.g. **SNV Mali - Akvo FLOW** (usually the partner organisation's aid project name with ** - Akvo FLOW** at the end)
+1. In the **Location Options** section click the **Edit** link and select **European Union** to ensure our instances meet Akvo's data privacy requirements.
+1. In the **Authentication Options** section select the default **Open to all Google Accounts users** option. We apply additional security internally.
+1. In the **Storage Options** section select the default **High replication** datastore.
+1. Click the **Create Premier Application** button. (If the button doesn't mention **Premier** then you'll need to login again with the **admin@akvo.org** GAE billing account and start the process again)
 
-### Enable billing
-Once the app exists, enable billing. This is needed, because the code uses 11 task queues, and the free tier only supports 10 queues. Set the value at $10 per day.
+### Verify billing status
+Once the GAE application has been created:
+1. Select the new application from the application list at https://appengine.google.com to view the application settings
+1. Select **Billing > Billing Status**, which should mention **Premier Account Billing**
 
-### Setting permissions
-In the 'Permissions' menu, invite users to collaborate on this application. They need to have the role 'developer', as this is needed to upload and run code.
+### Application permissions
+1. Select the new application from the application list at https://appengine.google.com
+1. Select **Administration > Permissions** to invite additional users to collaborate on this application.  Select the **Developer** role for any users who need to deploy or run the application.
+1. Add the following admin accounts with the **Developer** role:
+    - **admin@akvoflow.org**
+    - **reports@akvoflow.org**
 
 ### Set a custom domain
 If you want to run the app from a custom domain, go to **Application Settings** and select **Add Domain**. You can add your custom domain there. To do this, you will need a Google App account. You can sign up for a free account to do this. This website has more details: https://developers.google.com/appengine/docs/domain.
