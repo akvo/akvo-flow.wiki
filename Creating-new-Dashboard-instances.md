@@ -24,12 +24,28 @@ Once the GAE application has been created:
     - **reports@akvoflow.org**
 
 ### Set a custom domain
-If you want to run the app from a custom domain, go to **Application Settings** and select **Add Domain**. You can add your custom domain there. To do this, you will need a Google App account. You can sign up for a free account to do this. This website has more details: https://developers.google.com/appengine/docs/domain.
+Most partner organisations will want to use a custom subdomain for their dashboards.  For example, we might wish to redirect **gnwp.akvoflow.org** to the underlying **akvoflow-nn.appspot.com** GAE location
 
-When setting up the Google Apps account, one of the steps is for Google to verify that the domain is really yours. You can do that by creating a custom CNAME record in your DNS settings. The verification process explains this. 
+This can be setup as follows:
 
-When this is done, you can create a CNAME record redirecting people from your domain to your app, for example:
-YOUR_ORG.akvoflow.org -> akvoflow-1.appspot.com
+1. Add the following DNS entry on our **akvoflow.org** domain: (in both Loopia and PointHQ for now)
+    - **Record type**: CNAME
+    - **Subdomain name**: some_partner_project.akvoflow.org (e.g. gnwp.akvoflow.org)
+    - **Host name**: ghs.googlehosted.com. (note the period at the end!)
+    - **TTL**: 3600
+1. Return to GAE and select **Administration > Application Settings** for the new application instance.
+1. Select **Domain Setup > Add Domain** (about 2/3 of the way down the **Application Settings** page).
+1. For the **Domain Name** entry, use **akvoflow.org** and click the **Add Domain** button.
+1. You will be redirected to the Google Apps portal -- login with the **akvo.billing@akvoflow.org** account.
+1. Accept the terms & conditions.
+1. In the **Web address** section check that the expected **akvoflow-nn.appspot.com** domain is displayed.
+1. Click the **Add new URL** link to add the custom subdomain.
+1. Enter the subdomain (e.g. gnwp), select **akvoflow.org** and click the **Add button**.
+1. You'll be presented with steps for adding the CNAME record, which we've already done.
+1. Click the **I've completed these steps** button.
+1. The **Web address** section should now list the new akvoflow.org subdomain.
+
+More details about creating and using a custom application domain: https://developers.google.com/appengine/docs/domain
 
 ### Set a Google Maps API key
 1. Go to the Google Developer Console at https://cloud.google.com/console/project and log in with your Google Account.
