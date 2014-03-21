@@ -114,10 +114,10 @@ awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|l
 7. In the console, the utility will output information on the policy files created. You don't need this information.
 8. In the config directory you provided above, there should be 5 files now that contain the settings, keys and other values needed by both the GAE code and the mobile app code:
     - appengine-web.xml
-    - portal-gwt.xml
-    - surveyentry.gwt.xml
-    - UploadConstants.properties
+    - portal.gwt.xml
     - survey.properties
+    - surveyEntry.gwt.xml
+    - UploadConstants.properties
 9. Copy the **images** folder with the default wsp_logo image files from one of the other instance config directories into the new config directory.
 10. **Commit the above config files** to the server config repository as they will be used later on for the APK build and by the reporting and file upload services.
 
