@@ -68,7 +68,7 @@ More details about creating and using a custom application domain: https://devel
 1. Copy the value for **Secret Access Key**, which will become the **awsSecretKey** below. You need to click "Show" for the key to be displayed.
 
 ### Setting up the S3 directory structure
-1. Go to the Amazon AWS Console and go to S3
+1. Go to the Amazon [AWS Console for S3](https://console.aws.amazon.com/s3)
 1. Create a new bucket with the instance name as above, e.g. akvoflow-1
 1. Select **Ireland** for the bucket **Region**
 1. In the bucket, create 7 new folders: **bootstrap, devicezip, helpcontent, images, log, reports, surveys**
