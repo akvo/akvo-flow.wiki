@@ -129,7 +129,7 @@ awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|l
 ### Creating the first user
 To create the first user, we upload a csv file with the user description directly to the instance.
 
-####System requirements
+#### System requirements
 * [Python](https://www.python.org/downloads) >= 2.7
 * Python [GAE SDK](https://developers.google.com/appengine/downloads)
 * A clone of [akvo-flow-data-config](https://github.com/akvo/akvo-flow-server-config) repo
@@ -146,7 +146,7 @@ To create the first user, we upload a csv file with the user description directl
 * Copy the <code>csv_fix.py</code> to the main folder of the SDK 
   To go to this folder, you will need to right-click on the GoogleAppEngineLauncher.app and select _"Show Package Contents"_:
 
-####Uploading the user
+#### Uploading the user
 The required files live in akvo-flow-server-config/createInstance/firstUser
 Open a bash shell in this directory, and run:
 
