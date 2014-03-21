@@ -126,15 +126,15 @@ awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|l
 1. Run `ant copyconfig -Dconfig=/path/to/ConfigDirectory`. This will take the configuration files and insert them in the proper locations in the source code. The ant task copyconfig is defined in build.xml
 1. Run `ant update -Dpwd=/path/to/your/gae_password.txt`. This contains the password for the GAE account used to update the code. It should be linked to the app as a developer, see above. The email address used should be provided in your build.properties.
 
-### Creating the first user
-To create the first user, we upload a csv file with the user description directly to the instance.
+### Creating the initial admin users
+To create the initial admin users we upload a CSV file with the user details directly to the instance.
 
-#### System requirements
-* [Python](https://www.python.org/downloads) >= 2.7
+#### Prerequisites
+* [Python SDK](https://www.python.org/downloads) >= 2.7
 * Python [GAE SDK](https://developers.google.com/appengine/downloads)
-* A clone of [akvo-flow-data-config](https://github.com/akvo/akvo-flow-server-config) repo
+* A local clone of the [akvo-flow-data-config](https://github.com/akvo/akvo-flow-server-config) repository
 
-#### Instructions
+#### Setup instructions
 ##### Linux
 * Download and extract the Python GAE SDK
 * Copy the <code>csv_fix.py</code> to the main folder of SDK
@@ -144,21 +144,19 @@ To create the first user, we upload a csv file with the user description directl
 * Download and extract the Python GAE SDK
 * This will put a GoogleAppEngineLauncher.app in your Applications folder
 * Copy the <code>csv_fix.py</code> to the main folder of the SDK 
-  To go to this folder, you will need to right-click on the GoogleAppEngineLauncher.app and select _"Show Package Contents"_:
+  To go to this folder, you will need to right-click on the GoogleAppEngineLauncher.app and select _"Show Package Contents"_
 
-#### Uploading the user
+#### Uploading the user details
 The required files live in akvo-flow-server-config/createInstance/firstUser
 Open a bash shell in this directory, and run:
 
 ````bash
-$ ../google_appengine/appcfg.py upload_data \
-  --kind=User --file=User.csv \
-  --url=http://akvoflow-XXX/remote_api
-  --email=your-email@gmail.com --config_file=config.yml 
+$ /path/to/google_appengine/appcfg.py upload_data --kind=User --file=User.csv \
+  --url=http://akvoflow-XXX.appspot.com/remote_api --email=your-email@gmail.com --config_file=config.yml 
 ````
 Where:
 * <code>/google_appengine/appcfg.py</code> is the path to the appcfg.py file in the SDK on your computer. For example on a mac this could be here: <code>/Applications/GoogleAppEngineLauncher.app/Contents/Resources/GoogleAppEngine-default.bundle/Contents/Resources/google_appengine/appcfg.py</code>
-* <code>..your-email@gmail.com</code> is the email address that is registered as a developer on the instance you have created
+* <code>your-email@gmail.com</code> is the email address that is registered as a developer on the instance you have created
 * <code>--url=http://akvoflow-XXX</code> is the URL where the FLOW instance is running
 
 This will upload the super users described in the user.csv file to the instance. You will be prompted for the password of the email address provided.
