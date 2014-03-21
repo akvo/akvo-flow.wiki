@@ -17,8 +17,8 @@ Once the GAE application has been created:
 1. Select **Billing > Billing Status**, which should mention **Premier Account Billing**
 
 ### Application permissions
-1. Select the new application from the application list at https://appengine.google.com
-1. Select **Administration > Permissions** to invite additional users to collaborate on this application.  Select the **Developer** role for any users who need to deploy or run the application.
+1. Select **Administration > Permissions** from the GAE application settings
+1. Invite additional users to collaborate on this application.  Select the **Developer** role for any users who need to deploy or run the application.
 1. Add the following admin accounts with the **Developer** role:
     - **admin@akvoflow.org**
     - **reports@akvoflow.org**
