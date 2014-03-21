@@ -130,8 +130,8 @@ awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|l
 To create the first user, we upload a csv file with the user description directly to the instance.
 
 ####System requirements
-* Python >= 2.7
-* Python GAE SDK
+* [Python](https://www.python.org/downloads) >= 2.7
+* Python [GAE SDK](https://developers.google.com/appengine/downloads)
 * A clone of [akvo-flow-data-config](https://github.com/akvo/akvo-flow-server-config) repo
 
 #### Instructions
