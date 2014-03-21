@@ -62,7 +62,7 @@ More details about creating and using a custom application domain: https://devel
 
 
 ### Getting the Amazon S3 keys
-1. 1. Go to the Amazon [AWS Console for S3](https://console.aws.amazon.com/s3).
+1. Go to the Amazon [AWS Console for S3](https://console.aws.amazon.com/s3).
 1. Login with the Akvo Foundation account (akvo.billing@gmail.com).
 1. Click on your user name in the top right, and select **Security Credentials**.
 1. Copy the value for **Access Key ID**, which will become the **awsIdentifier** below.
