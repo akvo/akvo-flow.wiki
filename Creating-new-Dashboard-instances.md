@@ -12,6 +12,7 @@ Follow these steps to create a new Dashboard instance:
 
 ### Verify billing status
 Once the GAE application has been created:
+
 1. Select the new application from the application list at https://appengine.google.com to view the application settings
 1. Select **Billing > Billing Status**, which should mention **Premier Account Billing**
 
