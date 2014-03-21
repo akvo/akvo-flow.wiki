@@ -152,12 +152,12 @@ Open a bash shell in this directory, and run:
 
 ````bash
 $ /path/to/google_appengine/appcfg.py upload_data --kind=User --file=User.csv \
-  --url=http://akvoflow-XXX.appspot.com/remote_api --email=your-email@gmail.com --config_file=config.yml 
+  --url=http://akvoflow-nn.appspot.com/remote_api --email=your-email@gmail.com --config_file=config.yml 
 ````
 Where:
-* <code>/google_appengine/appcfg.py</code> is the path to the appcfg.py file in the SDK on your computer. For example on a mac this could be here: <code>/Applications/GoogleAppEngineLauncher.app/Contents/Resources/GoogleAppEngine-default.bundle/Contents/Resources/google_appengine/appcfg.py</code>
+* <code>/google_appengine/appcfg.py</code> is the path to the appcfg.py file in the SDK on your computer. For example on OS X this could be here: <code>/Applications/GoogleAppEngineLauncher.app/Contents/Resources/GoogleAppEngine-default.bundle/Contents/Resources/google_appengine/appcfg.py</code>
 * <code>your-email@gmail.com</code> is the email address that is registered as a developer on the instance you have created
-* <code>--url=http://akvoflow-XXX</code> is the URL where the FLOW instance is running
+* <code>--url=http://akvoflow-nn</code> is the URL where the FLOW instance is running
 
 This will upload the super users described in the user.csv file to the instance. You will be prompted for the password of the email address provided.
 
