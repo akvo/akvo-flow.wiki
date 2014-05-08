@@ -193,12 +193,7 @@ http://akvoflows-XXXX.appspot.com/ /Users/markwestra/1_Akvo/Software/1.FLOW/OGR/
 
 where in this case the path leads to the shapefile info for Indonesia, and the two-letter code ('ID') is placed before 'SUB_COUNTRY_OTHER'
 
-### Setting the country for an instance
-1. Open the **Datastore Viewer** in GAE
-1. Select a specific country entity, e.g. `SELECT * FROM Country WHERE displayName='Liberia'`
-1. Set the **includeInExternal** property to **True** and save the entity
-
-### Updating the Reporting and other services
+### Reporting and file upload services
 1. Login to the **services.akvoflow.org** server
 1. Check that the server config repo in **/opt/akvo/flow/repo** has the latest instance config files
 1. Update the config repo if needed
