@@ -1,4 +1,4 @@
-# POST: surveys
+# GET: surveys
 
 ## Details
 Retrieves a list of surveys on the current Akvo FLOW instance
