@@ -14,7 +14,8 @@ http://<<akvoflowdomain>>.appspot.com/rest/survey_groups
 | surveyGroupId			| The Id of the survey group you'd like to see the surveys of |
 
 ## Response fields
-
+| field | description | type |
+| --- | --- | --- |
 | survey.name		        | The name of the survey                        | String  |
 | survey.path			| Logical path to the survey                    | String  |
 | survey.displayName	        | The name of the survey as shown on screen	| String  |
