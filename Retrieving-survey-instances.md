@@ -13,15 +13,17 @@ http://<<akvoflowdomain>>.appspot.com/rest/survey_instances?surveyId=XYZ
 ## Request data
 | parameter    | description    |
 | --- | --- |
-| `surveyId` (required)	| The Id of the survey of which you want to retrieve the question groups |
-| `deviceId` (optional)	| The Id of the device  |
-| `since` (optional)	| Retrieve all survey instances since a specified date |
-| `beginDate` (optional)| Retrieve all survey instances for a specific date range - begin date |
-| `endDate` (optional)	| Retrieve all survey instances for a specific date range - end date |
-| `submitterName` (optional)| Retrieve survey instances for a specific submitter |
-| `countryCode` (optional)  | Retrieve survey instances for a specific country |
-| `level1` (optional)	| ?? |
-| `level2` (optional)	| ?? |
+| `surveyId` (*)	| The Id of the survey of which you want to retrieve the question groups |
+| `deviceId` 	| The Id of the device  |
+| `since` 	| Retrieve all survey instances since a specified date |
+| `beginDate` | Retrieve all survey instances for a specific date range - begin date |
+| `endDate` 	| Retrieve all survey instances for a specific date range - end date |
+| `submitterName` | Retrieve survey instances for a specific submitter |
+| `countryCode`   | Retrieve survey instances for a specific country |
+| `level1` 	| ?? |
+| `level2` 	| ?? |
+|   |   | 
+| (*) = required |   |
 
 
 ## Response fields
