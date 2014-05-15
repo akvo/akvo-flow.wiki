@@ -23,19 +23,19 @@ http://<<akvoflowdomain>>.appspot.com/rest/surveys?surveyGroupId=XYZ
 | `survey.displayName`	        | The name of the survey as shown on screen	| String  |
 | `survey.version`		| version of the survey                         | String?? |
 | `survey.description`		| Survey description                      	| String   |
-| survey.status                 | Status                                        | String   |
-| survey.code			| "1.6.8 All Questions" ?			| String   |
-| survey.createdDateTime	| Date survey was created                       | Unix timestamp | 
-| survey.sector			| ?                                             |   |
-| survey.pointType		| ? Point?                                      |   |
-| survey.defaultLanguageCode	| Language of the survey                        | Language code (ISO?)|
-| survey.requireApproval	| Approval needed to... 			| Boolean |
-| survey.lastUpdateDateTime	| Date survey group was last updated		| Unix timestamp | 
-| survey.surveyGroupId		| Survey group Id                         	| Integer  |
-| survey.questionGroupList	| ??                                            |    |
-| survey.sourceID		| 	??                                      |    |
-| survey.instanceCount		| null = count of # instances??                 |    |
-| survey.keyId			| survey Id                        		| Integer |
+| `survey.status`                 | Status                                        | String   |
+| `survey.code`			| "1.6.8 All Questions" ?			| String   |
+| `survey.createdDateTime`	| Date survey was created                       | Unix timestamp | 
+| `survey.sector`		| ?                                             |   |
+| `survey.pointType`		| ? Point?                                      |   |
+| `survey.defaultLanguageCode`	| Language of the survey                        | Language code (ISO?)|
+| `survey.requireApproval`	| Approval needed to... 			| Boolean |
+| `survey.lastUpdateDateTime`	| Date survey group was last updated		| Unix timestamp | 
+| `survey.surveyGroupId`	| Survey group Id                         	| Integer  |
+| `survey.questionGroupList`	| ??                                            |    |
+| `survey.sourceID`		| 	??                                      |    |
+| `survey.instanceCount`	| null = count of # instances??                 |    |
+| `survey.keyId`		| survey Id                        		| Integer |
 
 ## Example request
 
