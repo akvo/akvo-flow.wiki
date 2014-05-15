@@ -42,8 +42,7 @@ http://<<akvoflowdomain>>.appspot.com/rest/survey_instances?surveyId=XYZ
 
 ## Example request
 
-http://akvoflowsandbox.appspot.com/rest/survey_instances?
-surveyId=4913002&deviceId=&since=&beginDate=&endDate=&submitterName=&countryCode=&level1=&level2=
+http://akvoflowsandbox.appspot.com/rest/survey_instances?surveyId=4913002&deviceId=&since=&beginDate=&endDate=&submitterName=&countryCode=&level1=&level2=
 
     {"survey_instances":
         [{"surveyCode":"1.6.8 Ruarcc Test Group/1.6.8 All Questions",
