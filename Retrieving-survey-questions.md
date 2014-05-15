@@ -54,6 +54,14 @@ http://<<akvoflowdomain>>.appspot.com/rest/questions?surveyId=XYZ
 | `questions.isName` | ??  | Boolean |
 | `questions.sourceId` | ??  | |
 | `questions.translationMap` | ??  | |
+| --- | --- | --- | --- |
+| **questionOptions **| An array of question options (for multiple choice questions) |  |
+| `questionOptions.code` | ??  | |
+| `questionOptions.translationMap` | ??  | |
+| `questionOptions.questionId` | Id of the question this option belongs to| Integer |
+| `questionOptions.order` | position (order) of this option in the option list | Integer |
+| `questionOptions.text` | value of the option | |
+| `questionOptions.keyId` | unique key for this question option | Integer |
 
 
 ## Example request
@@ -61,7 +69,13 @@ http://<<akvoflowdomain>>.appspot.com/rest/questions?surveyId=XYZ
 http://akvoflowsandbox.appspot.com/rest/questions?surveyId=4913002
 	
     {"questionOptions": 									
-        [{"code":null,"translationMap":null,"questionId":4943002,"order":1,"text":"1","keyId":4963002},
+        [{
+        "code":null,
+        "translationMap":null,
+        "questionId":4943002,
+        "order":1,
+        "text":"1",
+        "keyId":4963002},
         {"code":null,"translationMap":null,"questionId":4943002,"order":2,"text":"2","keyId":4893004},
         {"code":null,"translationMap":null,"questionId":4943002,"order":3,"text":"3","keyId":4913003},
         {"code":null,"translationMap":null,"questionId":4943002,"order":4,"text":"4","keyId":4973002},
@@ -74,31 +88,31 @@ http://akvoflowsandbox.appspot.com/rest/questions?surveyId=4913002
         "displayName":"free text question",
         "order":1,							
         "text":"free text question",		
-	"questionTypeString":"FREE_TEXT",	
-	"keyId":4893003
-	"surveyId":4913002,
-	"questionGroupId":4923002,
-	"metricId":1537010,
-	"questionOptions":null,				
-	"questionHelpList":null,
-	"questionDependency":null,
-	"optionList":null,					
-	"translationMap":null,
-	"dependentFlag":false,
-	"dependentQuestionAnswer":null,
-	"dependentQuestionId":null,
-	"mandatoryFlag":false,				
-	"allowDecimal":false,				
-	"allowSign":false,					
-	"allowMultipleFlag":false,			
-	"allowOtherFlag":false,				
-	"collapseable":false,
-	"immutable":false,
-	"geoLocked":false,					
-	"requireDoubleEntry":false,
-	"optionContainerDto":null,
-	"minVal":null,						
-	"maxVal":null,						
-	"isName":false,
-	"sourceId":null,
-	},
+        "questionTypeString":"FREE_TEXT",	
+        "keyId":4893003
+        "surveyId":4913002,
+        "questionGroupId":4923002,
+        "metricId":1537010,
+        "questionOptions":null,				
+        "questionHelpList":null,
+        "questionDependency":null,
+        "optionList":null,					
+        "translationMap":null,
+        "dependentFlag":false,
+        "dependentQuestionAnswer":null,
+        "dependentQuestionId":null,
+        "mandatoryFlag":false,				
+        "allowDecimal":false,				
+        "allowSign":false,					
+        "allowMultipleFlag":false,			
+        "allowOtherFlag":false,				
+        "collapseable":false,
+        "immutable":false,
+        "geoLocked":false,					
+        "requireDoubleEntry":false,
+        "optionContainerDto":null,
+        "minVal":null,						
+        "maxVal":null,						
+        "isName":false,
+        "sourceId":null,
+        },
