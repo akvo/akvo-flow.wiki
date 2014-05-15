@@ -2,7 +2,7 @@ The FLOW API enables you to retrieve your survey data (through the read API) or 
 
 Read API
 
-* GET: survey_groups
+* GET: [survey_groups](https://github.com/akvo/akvo-flow/wiki/Retrieving-survey-groups)
 * GET: [surveys](https://github.com/akvo/akvo-flow/wiki/Retrieving-surveys)
 * GET: question_groups
 * GET: [questions](https://github.com/akvo/akvo-flow/wiki/Retrieving-survey-questions)
