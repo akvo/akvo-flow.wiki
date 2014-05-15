@@ -7,7 +7,7 @@ Retrieves a list of surveys on the current Akvo FLOW instance
 -
 
 ## Endpoint
-http://<<akvoflowdomain>>.appspot.com/rest/survey_groups 
+http://<<akvoflowdomain>>.appspot.com/rest/surveys?surveyGroupId=XYZ
 
 
 ## Request data
