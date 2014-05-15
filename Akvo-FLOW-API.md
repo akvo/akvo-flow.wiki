@@ -1,64 +1,14 @@
-# GET: surveys
+The FLOW API enables you to retrieve your survey data (through the read API) or to update data or write new entrances to your Akvo FLOW instance (through the write API)  
 
-## Details
-Retrieves a list of surveys on the current Akvo FLOW instance
+Read API
 
-## Notes
--
+GET: survey_groups
+GET: [surveys](https://github.com/akvo/akvo-flow/wiki/Retrieving-surveys)
+GET: question_groups
+GET: questions
+GET: survey_instances   // filled in surveys
+GET: question_answers   // the individual answers belonging to the filled in surveys
 
-## Endpoint
-http://<<akvoflowdomain>>.appspot.com/rest/survey_groups 
+Write API
 
-
-## Request data
-| --- | --- |
-| surveyGroupId			| The Id of the survey group you'd like to see the surveys of |
-
-## Response fields
-| field | description | type |
-| --- | --- | --- |
-| `survey.name`		        | The name of the survey                        | String  |
-| `survey.path`			| Logical path to the survey                    | String  |
-| `survey.displayName`	        | The name of the survey as shown on screen	| String  |
-| `survey.version`		| version of the survey                         | String?? |
-| `survey.description`		| Survey description                      	| String   |
-| survey.status                 | Status                                        | String   |
-| survey.code			| "1.6.8 All Questions" ?			| String   |
-| survey.createdDateTime	| Date survey was created                       | Unix timestamp | 
-| survey.sector			| ?                                             |   |
-| survey.pointType		| ? Point?                                      |   |
-| survey.defaultLanguageCode	| Language of the survey                        | Language code (ISO?)|
-| survey.requireApproval	| Approval needed to... 			| Boolean |
-| survey.lastUpdateDateTime	| Date survey group was last updated		| Unix timestamp | 
-| survey.surveyGroupId		| Survey group Id                         	| Integer  |
-| survey.questionGroupList	| ??                                            |    |
-| survey.sourceID		| 	??                                      |    |
-| survey.instanceCount		| null = count of # instances??                 |    |
-| survey.keyId			| survey Id                        		| Integer |
-
-## Example request
-
-http://akvoflowsandbox.appspot.com/rest/surveys?surveyGroupId=4903002
-	
-    {"surveys":
-	[{"name":"1.6.8 All Questions",
-	"path":"1.6.8 Ruarcc Test Group",
-	"displayName":"1.6.8 All Questions - v.2.0",
-	"version":"2.0",
-	"description":"survey containing all question types",
-	"status":"PUBLISHED",
-	"code":"1.6.8 All Questions",
-	"createdDateTime":1386667485478,
-	"sector":null,
-	"pointType":"Point",
-	"defaultLanguageCode":"en",
-	"requireApproval":false,
-	"lastUpdateDateTime":1386669854082,
-	"surveyGroupId":4903002,
-	"questionGroupList":null,
-	"sourceId":null,
-	"instanceCount":null,
-	"keyId":4913002						//referred to later on as 'SurveyID'
-	},
-	{...}
-	]
+tbd
