@@ -54,7 +54,7 @@ http://<<akvoflowdomain>>.appspot.com/rest/questions?surveyId=XYZ
 | `questions.isName` | ??  | Boolean |
 | `questions.sourceId` | ??  | |
 | `questions.translationMap` | ??  | |
-| --- | --- | --- | --- |
+|  |  |  |  
 | **questionOptions **| An array of question options (for multiple choice questions) |  |
 | `questionOptions.code` | ??  | |
 | `questionOptions.translationMap` | ??  | |
