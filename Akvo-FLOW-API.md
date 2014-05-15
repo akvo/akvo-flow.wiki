@@ -5,7 +5,7 @@ Read API
 * GET: survey_groups
 * GET: [surveys](https://github.com/akvo/akvo-flow/wiki/Retrieving-surveys)
 * GET: question_groups
-* GET: questions
+* GET: [questions](https://github.com/akvo/akvo-flow/wiki/Retrieving-survey-questions)
 * GET: survey_instances   // filled in surveys
 * GET: question_answers   // the individual answers belonging to the filled in surveys
 
