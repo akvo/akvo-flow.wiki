@@ -7,7 +7,7 @@ Update a value of an existing survey instance
 Requires a survey instance Id and a question Id
 
 ## Endpoint
-http://<<akvoflowdomain>>.appspot.com/rest/question_answers/8703018
+http://<<akvoflowdomain>>.appspot.com/rest/question_answers/[Question_Answer_Id]
 
 ## Request payload
 
