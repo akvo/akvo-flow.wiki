@@ -11,7 +11,7 @@ __Read API__
 
 __Write API__
 
-PUT: [question_answers](https://github.com/akvo/akvo-flow/wiki/Updating-data-of-an-existing-instance)
+* PUT: [question_answers](https://github.com/akvo/akvo-flow/wiki/Updating-data-of-an-existing-instance)
 
 //Not existing yet
-POST: [survey_instances]
+* POST: [survey_instances]
