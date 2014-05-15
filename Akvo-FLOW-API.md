@@ -11,4 +11,4 @@ __Read API__
 
 __Write API__
 
-tbd
+PUT: [question_answers]
