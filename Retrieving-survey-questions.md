@@ -13,7 +13,7 @@ http://<<akvoflowdomain>>.appspot.com/rest/questions?surveyId=XYZ
 ## Request data
 | parameter    | description    |
 | --- | --- |
-| surveyId			| The Id of the survey of which you want to retrieve the questions |
+| `surveyId`			| The Id of the survey of which you want to retrieve the questions |
 
 ## Response fields
 | field | description | type |
