@@ -11,6 +11,7 @@ http://<<akvoflowdomain>>.appspot.com/rest/survey_groups
 
 
 ## Request data
+| parameter | description |
 | --- | --- |
 | surveyGroupId			| The Id of the survey group you'd like to see the surveys of |
 
@@ -41,24 +42,24 @@ http://<<akvoflowdomain>>.appspot.com/rest/survey_groups
 http://akvoflowsandbox.appspot.com/rest/surveys?surveyGroupId=4903002
 	
     {"surveys":
-	[{"name":"1.6.8 All Questions",
-	"path":"1.6.8 Ruarcc Test Group",
-	"displayName":"1.6.8 All Questions - v.2.0",
-	"version":"2.0",
-	"description":"survey containing all question types",
-	"status":"PUBLISHED",
-	"code":"1.6.8 All Questions",
-	"createdDateTime":1386667485478,
-	"sector":null,
-	"pointType":"Point",
-	"defaultLanguageCode":"en",
-	"requireApproval":false,
-	"lastUpdateDateTime":1386669854082,
-	"surveyGroupId":4903002,
-	"questionGroupList":null,
-	"sourceId":null,
-	"instanceCount":null,
-	"keyId":4913002						//referred to later on as 'SurveyID'
-	},
-	{...}
-	]
+        [{"name":"1.6.8 All Questions",
+        "path":"1.6.8 Ruarcc Test Group",
+        "displayName":"1.6.8 All Questions - v.2.0",
+        "version":"2.0",
+        "description":"survey containing all question types",
+        "status":"PUBLISHED",
+        "code":"1.6.8 All Questions",
+        "createdDateTime":1386667485478,
+        "sector":null,
+        "pointType":"Point",
+        "defaultLanguageCode":"en",
+        "requireApproval":false,
+        "lastUpdateDateTime":1386669854082,
+        "surveyGroupId":4903002,
+        "questionGroupList":null,
+        "sourceId":null,
+        "instanceCount":null,
+        "keyId":4913002						//referred to later on as 'SurveyID'
+        },
+        {...}
+        ]
