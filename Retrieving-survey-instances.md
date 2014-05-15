@@ -1,13 +1,13 @@
 # GET: survey_instances
 
 ## Details
-Retrieves a list of answered surveys (survey instances) for the selected survey
+Allows you to retrieve a list of answered surveys (survey instances)
 
 ## Notes
-Requires a survey Id
+Accepts a range of selection criteria, such as survey Id, user Id, device Id or collection dates.
 
 ## Endpoint
-http://<<akvoflowdomain>>.appspot.com/rest/survey_instances?surveyId=XYZ 
+http://<<akvoflowdomain>>.appspot.com/rest/survey_instances
 
 
 ## Request data
