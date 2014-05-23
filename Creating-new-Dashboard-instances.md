@@ -68,7 +68,7 @@ More details about creating and using a custom application domain: https://devel
 1. Copy the value for **Access Key ID**, which will become the **awsIdentifier** below.
 1. Copy the value for **Secret Access Key**, which will become the **awsSecretKey** below. You need to click "Show" for the key to be displayed.
 
-### Setting up the S3 directory structure
+### Setup the S3 directory structure
 1. Go to the Amazon [AWS Console for S3](https://console.aws.amazon.com/s3).
 1. Create a new bucket with the instance name as above, e.g. akvoflow-1
 1. Select **Ireland** for the bucket **Region**.
@@ -77,7 +77,7 @@ More details about creating and using a custom application domain: https://devel
    - right-click on the folder and select **Make Public**
 
 
-### Create config files
+### Create dashboard config files
 1. In Eclipse, navigate to src/com/gallatinsystems/instancecreator/app/InstanceConfigurator.java. To use this utility, you must supply all of following values on the command line in order:
 
 * **awsSecretKey** - secret key used when connecting to Amazon S3 (for file uploads)
@@ -119,12 +119,12 @@ awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|l
 9. Copy the **images** folder with the default wsp_logo image files from one of the other instance config directories into the new config directory.
 10. **Commit the above config files** to the server config repository as they will be used later on for the APK build and by the reporting and file upload services.
 
-### Compiling and uploading the code
-1. Switch to the GAE directory
-1. Run `ant copyconfig -Dconfig=/path/to/ConfigDirectory`. This will take the configuration files and insert them in the proper locations in the source code. The ant task copyconfig is defined in build.xml
-1. Run `ant update -Dpwd=/path/to/your/gae_password.txt`. This contains the password for the GAE account used to update the code. It should be linked to the app as a developer, see above. The email address used should be provided in your build.properties.
+### Build and deploy the dashboard code
+1. Switch to the **GAE/scripts** directory
+1. Run the **deploy_dashboard.sh** script, e.g.
+   * `deploy_dashboard.sh /path/to/gae_password.txt instance_name`
 
-### Creating the initial admin users
+### Create the initial admin users
 To create the initial admin users we upload a CSV file with the user details directly to the instance.
 
 #### Prerequisites
@@ -144,7 +144,7 @@ To create the initial admin users we upload a CSV file with the user details dir
 * Copy the <code>csv_fix.py</code> to the main folder of the SDK 
   To go to this folder, you will need to right-click on the GoogleAppEngineLauncher.app and select _"Show Package Contents"_
 
-#### Uploading the user details
+#### Upload the user details
 The required files live in akvo-flow-server-config/createInstance/firstUser
 Open a bash shell in this directory, and run:
 
@@ -161,10 +161,10 @@ This will upload the super users described in the user.csv file to the instance.
 
 The process will create 'bulkuploader' files, which can be removed after the process is over.
 
-### Populating the countries
-#### Getting the country data
+### Populate the country data
+#### Getting country data
 
-the country data comes from http://www.gadm.org/
+The country data comes from http://www.gadm.org/
 You can get data for the whole world there, or per country.
 I have also placed the world data in dropbox, at: akvo / Internal_IT / FLOW country data
 
