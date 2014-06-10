@@ -1,7 +1,7 @@
 Follow these steps to create a new Dashboard instance:
 
 ### Create the application on Google App Engine
-1. Login to the Google App Engine console (https://appengine.google.com) with our **admin@akvo.org** GAE account (to ensure we use the Premier billing account).
+1. Login to the Google App Engine console (https://appengine.google.com) with our GAE account (to ensure we use the Premier billing account).
 1. Click the **Create Application** button at the bottom of the list of existing application instances.
 1. Provide an **Application Identifier**. For Akvo, we use consecutive numbers: akvoflow-1, akvoflow-2, etc.
 1. Provide an **Application Title**, e.g. **SNV Mali - Akvo FLOW** (usually the partner organisation's aid project name with ** - Akvo FLOW** at the end)
