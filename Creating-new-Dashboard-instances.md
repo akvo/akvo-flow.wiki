@@ -116,8 +116,7 @@ awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|l
     - appengine-web.xml
     - survey.properties
     - UploadConstants.properties
-9. Copy the **images** folder with the default wsp_logo image files from one of the other instance config directories into the new config directory.
-10. **Commit the above config files** to the server config repository as they will be used later on for the APK build and by the reporting and file upload services.
+9. **Commit the above config files** to the server config repository as they will be used later on for the APK build and by the reporting and file upload services.
 
 ### Build and deploy the dashboard code
 1. Switch to the **GAE/scripts** directory
