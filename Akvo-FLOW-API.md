@@ -11,7 +11,7 @@ Authentication with the server is handled via [HMAC](http://en.wikipedia.org/wik
 
 Three parts are needed to compute the signature:
  
-* The HTTP method, which will always be `GET` in our case as we currently only supports reading.
+* The HTTP method, which will always be `GET` in our case as we currently only support reading.
 * The epoch time of the request
 * The resource that the application wants to access prefixed with "`/api/v1`" and excluding any query parameters.
 
