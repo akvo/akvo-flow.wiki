@@ -2,6 +2,9 @@
 
 Retrieve a list of answered surveys (survey instances). 
 
+| Endpoint | Description |
+| ---  | --- |
+| `/survey_instances?<query-params>`  | Retrieves a list of survey instances based on the query parameters |
 
 | Query parameter                    | Description                           |
 | ---                                | ---                                   |
