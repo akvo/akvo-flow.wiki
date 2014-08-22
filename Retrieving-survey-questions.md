@@ -1,4 +1,3 @@
-# Retrieving questions
 
 | Endpoint                                | Description                                     |
 | ---                                     | ---                                             |
