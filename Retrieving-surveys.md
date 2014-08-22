@@ -1,4 +1,3 @@
-# Retrieving surveys
 
 | Endpoint                           | Description                           |
 | ---                                | ---                                   |
