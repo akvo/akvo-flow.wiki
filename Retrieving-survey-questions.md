@@ -14,8 +14,8 @@ A question contains the following data:
 | `question.questionTypeString`| Type of the question. Can be NUMBER, OPTION, FREE_TEXT, GEO, VIDEO, PHOTO, BARCODE, DATE | String |
 | `question.questionGroupId` | ID of the question group this question belongs to | Integer        |
 | `question.maxVal` | if question type is number, this is the maximum number allowed | Number         |
-| `question.dependentQuestionAnswer`    | if this is a dependent question, the option on which the display of this question depends | ?              |
-| `question.dependentQuestionId`        | the question which this question is dependent on| Integer/null   |
+| `question.dependentQuestionAnswer`    | if this is a dependent question, the option on which the display of this question depends ||
+| `question.dependentQuestionId`        | the question which this question is dependent on| Integer   |
 | `question.dependentFlag`              | determines if this question is dependent on another question | Boolean        |
 | `question.allowMultipleFlag`          | determines if it is allowed to select multiple options | Boolean        |
 | `question.allowOtherFlag`             | if 'true', displays an 'Other' option | Boolean        |
