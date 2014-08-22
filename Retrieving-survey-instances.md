@@ -6,8 +6,16 @@ Retrieve a list of answered surveys (survey instances).
 | ---                                | ---                                   |
 | `/survey_instances?surveyId=<id>`  | Retrieves a list of survey instances based on survey id |
 | `/survey_instances?deviceId=<id>` | Retrieves a list of survey instances based on device id |
+| `/survey_instances?beginDate=<timestamp>` | Retrieves a list of survey instances submitted after `<timestamp>` |
+| `/survey_instances?endDate=<timestamp>` | Retrieves a list of survey instances submitted before `<timestamp>` |
+| `/survey_instances?since=<cursor-id>` | Retrieves a list of survey instances skipping the survey instances before `<cursor-id>`. If a response contains more than 20 instances you can get the next 20 by using the value of `meta.since` as the `since` query param. |
 
-## Response fields
+Note that the query parameters can be combined arbitrarily:
+
+    http://<flow-instance>/api/v1/survey_instances?deviceId=<id>&begindDate=<timestamp>
+
+A survey instance consists of the following data:
+
 | field | description | type |
 | --- | --- | --- |
 | `survey_instances.surveyCode`	    | The name of the survey | String  |
