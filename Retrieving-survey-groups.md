@@ -1,4 +1,3 @@
-# Retrieving survey groups
 
 | Endpoint                           | Description                           |
 | ---                                | ---                                   |
