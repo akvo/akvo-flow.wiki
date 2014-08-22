@@ -1,6 +1,7 @@
 | Endpoint | Description |
 | --- | --- |
 | `/device_groups` | Retrieves a list of device groups |
+| `/device_groups/<id>` | Retrieve device group by id |
 
 A device group contains the following data:
 
