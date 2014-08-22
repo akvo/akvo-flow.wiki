@@ -1,48 +1,20 @@
-# GET: question_groups
+# Retrieving question groups
 
-## Details
-Retrieves a list of question groups of the selected survey
+| Endpoint                                | Description                                     |
+| ---                                     | ---                                             |
+| `/question_groups`                      | Retrieves a list of all question groups         |
+| `/question_groups?surveyId=<survey-id>` | Retrieve a list of question groups by survey id |
 
-## Notes
-Requires a survey Id
+A question group contains the following data:
 
-## Endpoint
-http://<<akvoflowdomain>>.appspot.com/rest/question_groups?surveyId=XYZ 
-
-
-## Request data
-| parameter    | description    |
-| --- | --- |
-| `surveyId`			| The Id of the survey of which you want to retrieve the question groups |
-
-## Response fields
-| field | description | type |
-| --- | --- | --- |
-| `question_groups.name`	        | The name of the group | String  |
-| `question_groups.path`	        | Logical path to the group | String  |
-| `question_groups.displayName`	        | The name of the group as shown on screen	| String  |
-| `question_groups.description`		| Survey description                      	| String   |
-| `question_groups.code`		| The name of the survey (REDUNDANT?)		| String   |
-| `question_groups.keyId`		| survey Id                        		| Integer |
-| `question_groups.surveyId`            | ??	| String   |
-| `question_groups.questionMap`   	| ??              |  | 
-| `question_groups.order`       	| position (order) of the question group in this survey	| Integer | 
-
-
-## Example request
-
-http://akvoflowsandbox.appspot.com/rest/question_groups&surveyId=4913002
-
-    {"question_groups":
-        [{
-        "name":"Group 1",
-        "path":"1.6.8 Ruarcc Test Group/1.6.8 All Questions",
-        "displayName":"Group 1",
-        "description":null,
-        "code":"Group 1",
-        "keyId":4923002,
-        "surveyId":4913002,
-        "questionMap":null,
-        "order":1}
-        ]
-    }
+| Field                                 | Description                                       | Type           |
+| ---                                   | ---                                               | ---            |
+| `question_groups.name`	        | The name of the question group                    | String         |
+| `question_groups.path`                | ?                                                 | String         |
+| `question_groups.displayName`         | The name of the question group as shown on screen | String         |
+| `question_groups.description` 	| Question group description                        | String         |
+| `question_groups.code`		| ?                                                 | String         |
+| `question_groups.questionMap`         | ?                                                 | ?              |
+| `question_groups.surveyId`            | ?                                                 | Integer        |
+| `question_groups.order`               | ?                                                 | Integer        |
+| `question_groups.keyId`		| Question group id                                 | Integer        |
