@@ -3,7 +3,7 @@
 | Endpoint                                | Description                                     |
 | ---                                     | ---                                             |
 | `/question_groups`                      | Retrieves a list of all question groups         |
-| `/question_groups?surveyId=<survey-id>` | Retrieve a list of question groups by survey id |
+| `/question_groups?surveyId=<id>` | Retrieve a list of question groups by survey id |
 
 A question group contains the following data:
 
