@@ -24,4 +24,4 @@ A survey contains the following data:
 | `surveys.sourceId`                    | ?                                             | ?              |
 | `surveys.surveyGroupId`               | The survey group this survey is part of       | Integer        |
 | `surveys.instanceCount`               | ?                                             | ?              |
-| `survey_groups.keyId`			| Survey id                        		| Integer        |
+| `surveys.keyId`			| Survey id                        		| Integer        |
