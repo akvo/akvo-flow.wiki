@@ -1,4 +1,4 @@
-# Retrieving question groups
+
 
 | Endpoint                                | Description                                     |
 | ---                                     | ---                                             |
