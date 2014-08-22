@@ -1,4 +1,3 @@
-# Retrieving survey instances
 
 Retrieve a list of answered surveys (survey instances). 
 
