@@ -35,7 +35,7 @@ The following resources are available:
 * [`/question_groups`](https://github.com/akvo/akvo-flow/wiki/Retrieving-question-groups)
 * [`/questions`](https://github.com/akvo/akvo-flow/wiki/Retrieving-survey-questions)
 * [`/question_answers`](https://github.com/akvo/akvo-flow/wiki/Retrieving-survey-answers)
-* [`/survey_assignments`](https://github.com/akvo/akvo-flow/wiki/Retrieving-survey-assignments
+* [`/survey_assignments`](https://github.com/akvo/akvo-flow/wiki/Retrieving-survey-assignments)
 * [`/surveyed_locales`]()
 * [`/survey_instances`](https://github.com/akvo/akvo-flow/wiki/Retrieving-survey-instances)
 * [`/device_groups`]()
