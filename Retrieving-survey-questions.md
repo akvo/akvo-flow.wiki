@@ -25,7 +25,7 @@ A question contains the following data:
 | `question.localeNameFlag` |determines if the answer to this question will be used to name data points||
 | `question.requireDoubleEntry`|determines if this question needs to be entered twice by the enumerator, for validation||
 |`question.localeLocationFlag`|if this is a GEO question, determines if this location is to be used as the main location of the data point|Boolean|
-|`question.allowDecimal|If this is a number question, determines if the number can contain a decimal point|Boolean|
+|`question.allowDecimal`|If this is a number question, determines if the number can contain a decimal point|Boolean|
 |`question.allowSign`|If this is a number question, determines if this number can contain a minus sign|Boolean|
 |`question.minVal`|if question type is number, this is the minimum number allowed|Number|
 |`question.questionOptions`|A list of questionOptionIds, which are the keyIds of the question options used by this question|List of Integers|
