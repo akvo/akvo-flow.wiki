@@ -1,6 +1,7 @@
 | Endpoint | Description |
 | --- | --- |
 | `/devices` | Retrieves a list of all devices |
+| `/devices/<id>` | Retrieves device by id |
 
 A device contains the following data:
 
