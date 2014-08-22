@@ -36,10 +36,10 @@ The following resources are available:
 * [`/questions`](https://github.com/akvo/akvo-flow/wiki/Retrieving-survey-questions)
 * [`/question_answers`](https://github.com/akvo/akvo-flow/wiki/Retrieving-survey-answers)
 * [`/survey_assignments`](https://github.com/akvo/akvo-flow/wiki/Retrieving-survey-assignments)
-* [`/surveyed_locales`]()
+* [`/surveyed_locales`](https://github.com/akvo/akvo-flow/wiki/Retrieving-surveyed-locales)
 * [`/survey_instances`](https://github.com/akvo/akvo-flow/wiki/Retrieving-survey-instances)
-* [`/device_groups`]()
-* [`/devices`]()
+* [`/device_groups`](https://github.com/akvo/akvo-flow/wiki/Retrieving-device-groups)
+* [`/devices`](https://github.com/akvo/akvo-flow/wiki/Retrieving-devices)
 
 For version 1 of the API the resource must be prefixed with `/api/v1`. A request for all devices would consist of a GET request (with the correct authentication headers) to
 
