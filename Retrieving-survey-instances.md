@@ -2,6 +2,11 @@
 
 Retrieve a list of answered surveys (survey instances). 
 
+| Endpoint                           | Description                           |
+| ---                                | ---                                   |
+| `/survey_instances?surveyId=<id>`  | Retrieves a list of survey instances based on survey id |
+| `/survey_instances?deviceId=<id>` | Retrieves a list of survey instances based on device id |
+
 ## Response fields
 | field | description | type |
 | --- | --- | --- |
