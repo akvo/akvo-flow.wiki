@@ -1,4 +1,3 @@
-# GET: question_answers
 
 Retrieves a list of answers from a selected survey instance
 
