@@ -1,28 +1,6 @@
-# GET: survey_instances
+# Retrieving survey instances
 
-## Details
-Allows you to retrieve a list of answered surveys (survey instances)
-
-## Notes
-Accepts a range of selection criteria, such as survey Id, user Id, device Id or collection dates.
-
-## Endpoint
-http://<<akvoflowdomain>>.appspot.com/rest/survey_instances
-
-
-## Request data
-| parameter    | description    |
-| --- | --- |
-| `surveyId` 	| The Id of the survey of which you want to retrieve the question groups |
-| `deviceId` 	| The Id of the device  |
-| `since` 	| Retrieve all survey instances since a specified date |
-| `beginDate` | Retrieve all survey instances for a specific date range - begin date |
-| `endDate` 	| Retrieve all survey instances for a specific date range - end date |
-| `submitterName` | Retrieve survey instances for a specific submitter |
-| `countryCode`   | Retrieve survey instances for a specific country |
-| `level1` 	| ?? |
-| `level2` 	| ?? |
-
+Retrieve a list of answered surveys (survey instances). 
 
 ## Response fields
 | field | description | type |
@@ -31,29 +9,14 @@ http://<<akvoflowdomain>>.appspot.com/rest/survey_instances
 | `survey_instances.surveyId`	    | survey Id | String  |
 | `survey_instances.submitterName`  | Name of the person who submitted the answers | String  |
 | `survey_instances.deviceIdentifier` | Id of the device through which the survey was submitted | String   |
-| `survey_instances.approximateLocationFlag`	| ??	| |
-| `survey_instances.approvedFlag`	| ??	| |
+| `survey_instances.approximateLocationFlag`	| | |
+| `survey_instances.approvedFlag`	| | |
 | `survey_instances.userID`		| User ID of the person who submitted the answers  | Integer |
 | `survey_instances.collectionDate`         | Date the answers are collected | Unix timestamp|
-| `survey_instances.questionAnswersStore`   	| ??              |  | 
+| `survey_instances.questionAnswersStore`   	|  |  | 
 | `survey_instances.surveyalTime`       	| time (in seconds) it took to collect the answers | Integer | 
 | `survey_instances.keyId`	        | Unique key for this instance | Integer |
+| `survey_instances.surveyedLocaleIdentifier`|||
+| `survey_instances.surveyedLocaleId`|||
+| `survey_instances.surveyedLocaleId`|||
 
-
-## Example request
-
-http://akvoflowsandbox.appspot.com/rest/survey_instances?surveyId=4913002&deviceId=&since=&beginDate=&endDate=&submitterName=&countryCode=&level1=&level2=
-
-    {"survey_instances":
-        [{"surveyCode":"1.6.8 Ruarcc Test Group/1.6.8 All Questions",
-        "surveyId":4913002,
-        "submitterName":"hotfixer",
-        "deviceIdentifier":"hotfixers",
-        "approximateLocationFlag":null,
-        "approvedFlag":null,
-        "userID":1,
-        "collectionDate":1398284542591,
-        "questionAnswersStore":null,
-        "surveyalTime":27,
-        "keyId":8753058
-        }, 
