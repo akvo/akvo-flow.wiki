@@ -2,7 +2,7 @@
 | --- | --- |
 | `/device_groups` | Retrieves a list of device groups |
 
-A surveyed locale contains the following data:
+A device group contains the following data:
 
 | Field | Description | Type |
 | --- | --- | --- |
