@@ -17,7 +17,9 @@ Three parts are needed to compute the signature:
 
 As an example, suppose you want to access the resource `/surveys`, the string to sign will be 
 
-    GET\n1408619129\n/api/v1/surveys
+    GET
+    1408619129
+    /api/v1/surveys
 
 The HTTP request itself must contain two headers:
 
