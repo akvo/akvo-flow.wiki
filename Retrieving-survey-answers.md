@@ -1,5 +1,4 @@
 
-Retrieves a list of answers from a selected survey instance
 
 | Endpoint                           | Description                           |
 | ---                                | ---                                   |
