@@ -68,55 +68,9 @@ More details about creating and using a custom application domain: https://devel
 1. Copy the value for **Access Key ID**, which will become the **awsIdentifier** below.
 1. Copy the value for **Secret Access Key**, which will become the **awsSecretKey** below. You need to click "Show" for the key to be displayed.
 
-### Setup the S3 directory structure
-1. Go to the Amazon [AWS Console for S3](https://console.aws.amazon.com/s3).
-1. Create a new bucket with the instance name as above, e.g. akvoflow-1
-1. Select **Ireland** for the bucket **Region**.
-1. In the bucket, create 7 new folders: **bootstrap, devicezip, helpcontent, images, log, reports, surveys**
-1. **NB** Grant public access to the **images** and **reports** folders:
-   - right-click on the folder and select **Make Public**
+### Create config files
+1. [TBD]
 
-
-### Create dashboard config files
-1. In Eclipse, navigate to src/com/gallatinsystems/instancecreator/app/InstanceConfigurator.java. To use this utility, you must supply all of following values on the command line in order:
-
-* **awsSecretKey** - secret key used when connecting to Amazon S3 (for file uploads)
-* **awsIdentifier**  - the Amazon account identifier for S3
-* **instanceName**  - the name for this flow Instance. This will be used in url formation (so if the value supplied here is "akvoflow-1" then the instance url would be akvoflow-1.appspot.com
-* **directories** - pipe (|) delimited list of S3 sub-directories (within the s3Bucket) for which upload keys should be generated. Usually this is the string `bootstrap|devicezip|helpcontent|images|log|reports|surveys`
-* **s3policyFileTemplateName** - name of the template file to use for the s3 policy file generation. Usually this is s3policy.vm
-* **signingKey** - the secret key used to sign submissions from the Handheld. This can be any unique string though for best results, a large prime number is prefered
-* **storepass** - password for the keystore used to sign the applet jar
-* **keypass** - password for the certificate key in the keystore for signing the applet jar
-* **alias** - certificate alias in the keystore for signing the applet jar
-* **reportsEmailAddress** - email address the system should use as the "from" address when sending notifications. NOTE: this address must be a gmail account that has been set up as an instance developer in the appengine console)
-* **scoreAPFlag** - either true or false (depending on whether the instance should use the scoring module or not)
-* **organization** - name to use for the organization (this will be auto populated on some fields and can show up on the public map)
-* **localLocation** - directory on the local file system to store the files generated from this utility, usually the configuration repository path, which must end in a '/'
-* **keystore** - full path to a java keystore that contains a certificate that will be used to sign the applet jar
-* **mapsApiKey** - a Google Maps API key that has been registered for the new instance's domain
-* **restApiKey** - go to http://randomkeygen.com and select one of the generated **CodeIgniter** encryption keys
- 
-Derived values are: 
-* **s3bucket** - the root directory on S3 for this instance - assumed to be same as instance name
-* **dataUploadUrl** - URL used for data uploads (assumed to be the root of the S3 account ... http://instanceName.s3.amazonaws.com/)
-* **serverBase** - base URL for the instance (assumed to be http://instanceName.appspot.com)
-
-For a typical installation this looks like this:
-
-awsSecretKey awsIdentifier instanceName bootstrap|devicezip|helpcontent|images|log|reports|surveys war/s3policy.vm signingKey storepass keypass alias your_flow_reports@gmail.com true "Your Organization Name" /path/to/config/repo/ /path/to/keystore/your_keystore.keystore mapsApiKey test
-
-2. Right-click on the InstanceConfigurator file and select **Run As**, and then **Run Configurations**
-3. Select the **Java Application** section and create a new configuration
-4. Select the **Main** tab and set the **Main class** to `com.gallatinsystems.instancecreator.app.InstanceConfigurator`
-5. Select the **Arguments** tab and provide the values above.
-6. Click **Run**.
-7. In the console, the utility will output information on the policy files created. You don't need this information.
-8. In the config directory you provided above, there should be 5 files now that contain the settings, keys and other values needed by both the GAE code and the mobile app code:
-    - appengine-web.xml
-    - survey.properties
-    - UploadConstants.properties
-9. **Commit the above config files** to the server config repository as they will be used later on for the APK build and by the reporting and file upload services.
 
 ### Build and deploy the dashboard code
 1. Switch to the **GAE/scripts** directory
