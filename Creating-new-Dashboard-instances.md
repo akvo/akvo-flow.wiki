@@ -47,20 +47,6 @@ This can be setup as follows:
 
 More details about creating and using a custom application domain: https://developers.google.com/appengine/docs/domain
 
-### Set a Google Maps API key
-1. Go to the Google Developer Console at https://cloud.google.com/console/project and log in with your Google Account (e.g. akvo.billing@gmail.com).
-1. Select **Projects** from the left sidebar menu.
-1. Scroll down and select **API Project** from the project list
-    - Note that this is a shared project for all the Dashboard instances so the Google Maps settings below should be set here and **not** on the individual instance project, i.e. not on the akvoflow-nn projects
-1. Select the **APIs & auth** > **APIs** link from the left sidebar menu.
-1. Ensure the **Google Maps API v3** service is activated.
-1. Now select the **APIs & auth** > **Credentials** link from the left sidebar menu.
-1. Select the **Key for browser applications** ending in **...YProuQ**
-1. To specify which Dashboard domains may use this API key:
-    - Click the **Edit allowed referers** button
-    - Add the instance name to the end of the list of referers, e.g. **akvoflow-1**
-
-
 ### Getting the Amazon S3 keys
 1. Go to the Amazon [AWS Console for S3](https://console.aws.amazon.com/s3).
 1. Login with the Akvo Foundation account (akvo.billing@gmail.com).
