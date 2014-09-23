@@ -55,8 +55,13 @@ More details about creating and using a custom application domain: https://devel
 1. Copy the value for **Secret Access Key**, which will become the **awsSecretKey** below. You need to click "Show" for the key to be displayed.
 
 ### Create config files
-1. [TBD]
+1. Checkout the latest released version https://github.com/akvo/akvo-flow/tags
+2. `git pull && git checkout vX.Y.Z`
+3. Move to the `Config/instanceConfigurator`
+4. Build the latest _configurator_ by executing: `ant`
+5. Run the instance configurator: `java -jar dist/instanceConfigurator-vX.Y.Z.jar`
 
+More info at: [Instance Configurator README](https://github.com/akvo/akvo-flow/blob/master/Config/instanceConfigurator/README.md)
 
 ### Build and deploy the dashboard code
 1. Switch to the **GAE/scripts** directory
