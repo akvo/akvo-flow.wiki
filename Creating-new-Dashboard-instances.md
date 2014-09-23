@@ -134,9 +134,3 @@ If you want to load specific country information (which we don't do at the momen
 http://akvoflows-XXXX.appspot.com/ /Users/markwestra/1_Akvo/Software/1.FLOW/OGR/data/IDN_adm/IDN_adm2.shp|LATLONG|29|0.0|ID|SUB_COUNTRY_OTHER
 
 where in this case the path leads to the shapefile info for Indonesia, and the two-letter code ('ID') is placed before 'SUB_COUNTRY_OTHER'
-
-### Reporting and file upload services
-1. Login to the **services.akvoflow.org** server
-1. Check that the server config repo in **/opt/akvo/flow/repo** has the latest instance config files
-1. Update the config repo if needed
-1. Restart the services with: **sudo service flow-services restart**
