@@ -13,7 +13,7 @@ Three parts are needed to compute the signature:
  
 * The HTTP method, which will always be `GET` in our case as we currently only support reading.
 * The [epoch time](http://en.wikipedia.org/wiki/Unix_time) of the request
-* The resource that the application wants to access prefixed with "`/api/v1`" and excluding any query parameters.
+* The resource that the application wants to access prefixed with "`/api/v1`" and **excluding any query parameters**.
 
 As an example, suppose you want to access the resource `/surveys`, the string to sign will be 
 
