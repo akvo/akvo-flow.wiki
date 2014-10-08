@@ -1,3 +1,5 @@
+# NOTE: this document is deprecated
+
 We will use Vagrant & Virtualbox to do local development with a VM..
 
 # Everyday
