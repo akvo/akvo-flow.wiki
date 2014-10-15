@@ -62,7 +62,7 @@ $ for i in $(awk '/^- kind/ {print $3}' config.yml); do ../google_appengine/appc
   --config_file=config.yml \
   --file=$i.csv --kind=$i \
   --url=http://flowdemoenvironment.appspot.com/remote_api \
-  --application=flowdemoenvironment \
+  --application=s~flowdemoenvironment \
   --email=valid.email@gmail.com; done;
 ````
 Where:
