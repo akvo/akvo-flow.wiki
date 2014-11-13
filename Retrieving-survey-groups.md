@@ -15,5 +15,5 @@ A survey group contains the following data:
 | `survey_groups.surveyList`            |                                               |                |
 | `survey_groups.createdDateTime`	| Date survey was created                       | Unix timestamp | 
 | `survey_groups.lastUpdateDateTime`	| Date survey group was last updated	        | Unix timestamp |
-| `survey_groups.newLocaleSurveyId`     |                                               |                |
-| `survey_groups.keyId`			| Survey id                        		| Integer        |
+| `survey_groups.newLocaleSurveyId`     |                                               | Integer        |
+| `survey_groups.keyId`			| Survey group id                      		| Integer        |
