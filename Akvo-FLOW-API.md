@@ -1,6 +1,6 @@
 # Akvo FLOW API
 
-In order to enable third party applications to access the data gathered by Akvo FLOW we expose a simple HTTP API.
+In order to enable third party applications to access the data gathered by Akvo FLOW we expose a simple **read only** HTTP API.
 
 ## Authentication
 
