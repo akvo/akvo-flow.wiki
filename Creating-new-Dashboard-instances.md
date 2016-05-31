@@ -26,6 +26,7 @@ Follow these steps to create a new Dashboard instance:
 
 ### Configure CNAME in PointHQ
 After setting up the custom domain in the google cloud console we also need to set up an entry in PointHQ. To do this:
+
 1. Log in at pointhq.com/login - if you do not yet have an account please contact Lynn or another administrator to request one
 1. Select akvoflow.org from the domain list
 1. Click "Add record"
