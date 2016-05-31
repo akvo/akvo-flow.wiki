@@ -25,7 +25,7 @@ Follow these steps to create a new Dashboard instance:
 1. This next step has only recently become a requirement and might not be required if they change it again. After performing the above steps, sign out of the admin@akvo.org account and sign in with reports@akvoflow.org account. Navigate to the same App Engine settings page, click to Edit, then click to add reports@akvoflow.org as an "Email API authorized sender". This section seems somewhat bugged and you have to click the save option up to three times for it to actually register.
 
 ### Configure CNAME in PointHQ
-After setting up the custom domain in the google cloud console we also need to set up an entry in PointHQ. To do this:
+After setting up the custom domain in the google cloud console we also need to set up an entry in PointHQ
 
 1. Log in at pointhq.com/login - if you do not yet have an account please contact Lynn or another administrator to request one
 1. Select akvoflow.org from the domain list
@@ -34,7 +34,7 @@ After setting up the custom domain in the google cloud console we also need to s
 
 ### Getting the Amazon S3 keys
 1. Go to the Amazon [AWS Console for S3](https://console.aws.amazon.com/s3).
-1. Login with the Akvo Foundation account (akvo.billing@gmail.com).
+1. Login with the Akvo Foundation account (akvo.billing@gmail.com) or the InstanceCreator account
 1. Click on your user name in the top right, and select **Security Credentials**.
 1. Copy the value for **Access Key ID**, which will become the **awsIdentifier** below.
 1. Copy the value for **Secret Access Key**, which will become the **awsSecretKey** below. You need to click "Show" for the key to be displayed.
@@ -51,14 +51,14 @@ After setting up the custom domain in the google cloud console we also need to s
 More info at: [Instance Configurator README](https://github.com/akvo/akvo-flow/blob/master/Config/instanceConfigurator/README.md)
 
 ### Deploy the dashboard
-1. Navigate to wherever you have checke out the akvo-flow repo, then in to the GAE subfolder
-1. Run the following ``command ant copyconfig -Dconfig=/Users/rhubarb/sandbox/Akvo/akvo-flow-server-config/akvoflow-whatever-you-just-created``
-1. Then run ``ant update``
+1. Navigate to wherever you have checked out the akvo-flow repo, then in to the GAE subfolder
+1. Run the following command `ant copyconfig -Dconfig=/Users/rhubarb/sandbox/Akvo/akvo-flow-server-config/akvoflow-whatever-you-just-created`
+1. Then run `ant update`
 
 ### Create the initial admin users
-1. Once the deployment has completed, navigate to ``scripts/data`` in your akvo-flow Checkout
+1. Once the deployment has completed, navigate to `scripts/data` in your akvo-flow Checkout
 1. To create the initial admin users we can make use of AddUsers data script and a csv file containing the users to be added
-1. The command should look something like ``java -cp bin:"lib/*" org.akvo.gae.remoteapi.RemoteAPI AddUsers <instance-id> "<instance-service-account-address>" "<instance-service-account-p12-file-location" "csv file containing users to be added"
+1. The command should look something like `java -cp bin:"lib/*" org.akvo.gae.remoteapi.RemoteAPI AddUsers <instance-id> "<instance-service-account-address>" "<instance-service-account-p12-file-location" "csv file containing users to be added"`
 1. Currently I am using an edited version of the csv file found [here](https://github.com/akvo/akvo-flow-server-config/blob/master/0_instanceCreation/firstUser/User.csv) to populate this
 
 ### (This might no longer be required? Check with MTW) Populate the country data
@@ -95,6 +95,7 @@ After finishing all of the dashboard specific set up we will need to create and 
 
 ### Troubleshooting
 Problems I occasionally see:
+
 1. Initial deployment fails due to index creation errors - attempting to redeploy will fix this
 1. Bucket policy not added correctly which causes the backup task to fail - log in to aws and check it is configured correctly
 1. Config file not correct - compare with older versions to make sure all elements are present
