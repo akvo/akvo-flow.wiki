@@ -1,51 +1,35 @@
 Follow these steps to create a new Dashboard instance:
 
-### Create the application on Google App Engine
-1. Login to the Google App Engine console (https://appengine.google.com) with our GAE account (to ensure we use the Premier billing account).
-1. Click the **Create Application** button at the bottom of the list of existing application instances.
-1. Provide an **Application Identifier**. For Akvo, we use consecutive numbers: akvoflow-1, akvoflow-2, etc.
-1. Provide an **Application Title**, e.g. **SNV Mali - Akvo FLOW** (usually the partner organisation's aid project name with ** - Akvo FLOW** at the end)
-1. In the **Location Options** section click the **Edit** link and select **European Union** to ensure our instances meet Akvo's data privacy requirements.
-1. In the **Authentication Options** section select the default **Open to all Google Accounts users** option. We apply additional security internally.
-1. In the **Storage Options** section select the default **High replication** datastore.
-1. Click the **Create Premier Application** button. (If the button doesn't mention **Premier** then you'll need to login again with the **admin@akvo.org** GAE billing account and start the process again)
+### Create the new project on Google Cloud Console
+1. Log in to https://console.cloud.google.com/iam-admin/projects using the credentials for admin@akvo.org
+1. Click "Create Project"
+1. Fill in the name for the project - note that we use the format akvoflow-x (where x is a sequentially increasing instance number)
+1. Click "Show advanced options..." and change the App Engine location to "europe-west"
 
-### Verify billing status
-Once the GAE application has been created:
+### Add Admin users & Service Account
+1. Once the project has been successfully created you should be taken to the dashboard for it (if not select the one you just created from the all projects list)
+1. Click the menu icon in the top left corner of the screen and select "IAM & Admin" from the list of options
+1. Click "ADD MEMBER" and enter the email addresses of all people who require admin access to the dashboard. This includes people who will be performing deployments etc. Make sure the reports@akvoflow.org account is also present
+1. The permissions list is constantly being updated, but add any relevant looking admin permissions (App Engine Admin, Project Editor, Storage Admin etc etc)
+1. Once these have all been added, click "Service accounts" from the side menu on the IAM & Admin panel
+1. Click "CREATE SERVICE ACCOUNT" and enter a name in the format sa-akvoflow-x (where x is the same instance number you used when creating the project)
+1. Select "Furnish a new private key" and choose P12 as the key type then click "Create"
+1. This should download a .p12 file which you will need to rename to match the project name (i.e. akvoflow-x.p12)
 
-1. Select the new application from the application list at https://appengine.google.com to view the application settings
-1. Select **Billing > Billing Status**, which should mention **Premier Account Billing**
+### App Engine Settings
+1. After adding the users & service accounts, click the menu icon in the top left corner, select "App Engine" from the list, then select "Settings"
+1. The first list of settings that appear should have an "Edit" button at the top, click this and then set a "Daily spending limit" of $10 to ensure no massive overspending via the API or something else unexpected
+1. After saving the spending limit amount you should be taken back to the first screen, click "Custom domains"
+1. As part of the new dashboard request there should be a custom domain specified. Click "Add a custom domain", choose "akvoflow.org" from the drop down, and click "Continue". Enter the domain from the setup request in the text field (should be something like x.akvoflow.org). Currently this screen incorrectly assumes you want www.akvoflow.org and akvoflow.org to point to this new instance also. To workaround this, click the x beside each extra domain before clicking "Save mappings". Then click "done" on the next screen.
+1. After setting up the custom domain, select the "SSL Certificates" tab, from here choose "_fixed_.akvoflow.org", and finally select the custom domain you just configured and click "Save"
+1. This next step has only recently become a requirement and might not be required if they change it again. After performing the above steps, sign out of the admin@akvo.org account and sign in with reports@akvoflow.org account. Navigate to the same App Engine settings page, click to Edit, then click to add reports@akvoflow.org as an "Email API authorized sender". This section seems somewhat bugged and you have to click the save option up to three times for it to actually register.
 
-### Application permissions
-1. Select **Administration > Permissions** from the GAE application settings
-1. Invite additional users to collaborate on this application.  Select the **Developer** role for any users who need to deploy or run the application.
-1. Add the following admin accounts with the **Developer** role:
-    - **admin@akvoflow.org**
-    - **reports@akvoflow.org**
-
-### Set a custom domain
-Most partner organisations will want to use a custom subdomain for their dashboards.  For example, we might wish to redirect **gnwp.akvoflow.org** to the underlying **akvoflow-nn.appspot.com** GAE location
-
-This can be setup as follows:
-
-1. Add the following DNS entry on our **akvoflow.org** domain: (in both Loopia and PointHQ for now)
-    - **Record type**: CNAME
-    - **Subdomain name**: some_partner_project.akvoflow.org (e.g. gnwp.akvoflow.org)
-    - **Host name**: ghs.googlehosted.com. (note the period at the end!)
-    - **TTL**: 3600
-1. Return to GAE and select **Administration > Application Settings** for the new application instance.
-1. Select **Domain Setup > Add Domain** (about 2/3 of the way down the **Application Settings** page).
-1. For the **Domain Name** entry, use **akvoflow.org** and click the **Add Domain** button.
-1. You will be redirected to the Google Apps portal -- login with the **akvo.billing@akvoflow.org** account.
-1. Accept the terms & conditions.
-1. In the **Web address** section check that the expected **akvoflow-nn.appspot.com** domain is displayed.
-1. Click the **Add new URL** link to add the custom subdomain.
-1. Enter the subdomain (e.g. gnwp), select **akvoflow.org** and click the **Add button**.
-1. You'll be presented with steps for adding the CNAME record, which we've already done.
-1. Click the **I've completed these steps** button.
-1. The **Web address** section should now list the new akvoflow.org subdomain.
-
-More details about creating and using a custom application domain: https://developers.google.com/appengine/docs/domain
+### Configure CNAME in PointHQ
+After setting up the custom domain in the google cloud console we also need to set up an entry in PointHQ. To do this:
+1. Log in at pointhq.com/login - if you do not yet have an account please contact Lynn or another administrator to request one
+1. Select akvoflow.org from the domain list
+1. Click "Add record"
+1. Change the "Record type" to "CNAME", enter the required custom domain in the x.akvoflow.org text box, set the host name to ghs.googlehosted.com. (note the period at the end!), and leave the default TTL value, then click "Add record"
 
 ### Getting the Amazon S3 keys
 1. Go to the Amazon [AWS Console for S3](https://console.aws.amazon.com/s3).
@@ -56,67 +40,29 @@ More details about creating and using a custom application domain: https://devel
 
 ### Create config files
 1. Checkout the latest released version https://github.com/akvo/akvo-flow/tags
-2. `git pull && git checkout vX.Y.Z`
-3. Move to the `Config/instanceConfigurator`
-4. Build the latest _configurator_ by executing: `ant`
-5. Run the instance configurator: `java -jar dist/instanceConfigurator-vX.Y.Z.jar`
+1. `git pull && git checkout vX.Y.Z`
+1. Move to the `Config/instanceConfigurator`
+1. Build the latest _configurator_ by executing: `ant`
+1. Run the instance configurator: `java -jar dist/instanceConfigurator-vX.Y.Z.jar`
+1. Included in the above command you will have specified a directory to create the config files in, move the .p12 file you created as part of the service account process earlier to this same directory (ideal you supply the instanceConfigurator with the directory where you have checked out the akvo-flow-server-config repo)
+1. Commit these three newly created files to the repo (akvo-flow-server-config)
 
 More info at: [Instance Configurator README](https://github.com/akvo/akvo-flow/blob/master/Config/instanceConfigurator/README.md)
 
-### Build and deploy the dashboard code
-1. Switch to the **GAE/scripts** directory
-1. Run the **deploy_dashboard.sh** script, e.g.
-   * `deploy_dashboard.sh /path/to/gae_password.txt instance_name`
+### Deploy the dashboard
+1. Navigate to wherever you have checke out the akvo-flow repo, then in to the GAE subfolder
+1. Run the following ``command ant copyconfig -Dconfig=/Users/rhubarb/sandbox/Akvo/akvo-flow-server-config/akvoflow-whatever-you-just-created``
+1. Then run ``ant update``
 
 ### Create the initial admin users
-To create the initial admin users we upload a CSV file with the user details directly to the instance.
+1. Once the deployment has completed, navigate to ``scripts/data`` in your akvo-flow Checkout
+1. To create the initial admin users we can make use of AddUsers data script and a csv file containing the users to be added
+1. The command should look something like ``java -cp bin:"lib/*" org.akvo.gae.remoteapi.RemoteAPI AddUsers <instance-id> "<instance-service-account-address>" "<instance-service-account-p12-file-location" "csv file containing users to be added"
+1. Currently I am using an edited version of the csv file found [here](https://github.com/akvo/akvo-flow-server-config/blob/master/0_instanceCreation/firstUser/User.csv) to populate this
 
-#### Prerequisites
-* [Python SDK](https://www.python.org/downloads) >= 2.7
-* Python [GAE SDK](https://developers.google.com/appengine/downloads)
-* A local clone of the [akvo-flow-data-config](https://github.com/akvo/akvo-flow-server-config) repository
-
-#### Setup instructions
-##### Linux
-* Download and extract the Python GAE SDK
-* Copy the <code>csv_fix.py</code> to the main folder of SDK
-* Use the <code>appcfg.py</code> script to perform actions
-
-##### Mac OS X
-* Download and extract the Python GAE SDK
-* This will put a GoogleAppEngineLauncher.app in your Applications folder
-* Copy the <code>csv_fix.py</code> to the main folder of the SDK 
-  To go to this folder, you will need to right-click on the GoogleAppEngineLauncher.app and select _"Show Package Contents"_
-
-#### Upload the user details
-The required files live in akvo-flow-server-config/createInstance/firstUser
-Open a bash shell in this directory, and run:
-
-````bash
-$ /path/to/google_appengine/appcfg.py upload_data --kind=User --file=User.csv \
-  --url=http://akvoflow-nn.appspot.com/remote_api --email=your-email@gmail.com --config_file=config.yml 
-````
-Where:
-* <code>/google_appengine/appcfg.py</code> is the path to the appcfg.py file in the SDK on your computer. For example on OS X this could be here: <code>/Applications/GoogleAppEngineLauncher.app/Contents/Resources/GoogleAppEngine-default.bundle/Contents/Resources/google_appengine/appcfg.py</code>
-* <code>your-email@gmail.com</code> is the email address that is registered as a developer on the instance you have created
-* <code>--url=http://akvoflow-nn</code> is the URL where the FLOW instance is running
-
-This will upload the super users described in the user.csv file to the instance. You will be prompted for the password of the email address provided.
-
-The process will create 'bulkuploader' files, which can be removed after the process is over.
-
-### Populate the country data
-#### Getting country data
-
-The country data comes from http://www.gadm.org/
-You can get data for the whole world there, or per country.
+### (This might no longer be required? Check with MTW) Populate the country data
 I have also placed the world data in dropbox, at: akvo / Internal_IT / FLOW country data
-
-#### Getting the software
-- In the akvo-flow-data-config repo, there is a pacakge called 'Geotools'. Create an eclipse project out of this. 
-
-
-#### Running the software
+- In the akvo-flow-data-config repo, there is a pacakge called 'Geotools'. Create an eclipse project out of this.
 - In Eclipse, right-click on the GeometryLoader.java file, and select 'Run as', 'Run configurations'
 - click 'java application', and create new configuration by clicking the 'new' icon
 - go to the arguments tab
@@ -134,3 +80,28 @@ If you want to load specific country information (which we don't do at the momen
 http://akvoflows-XXXX.appspot.com/ /Users/markwestra/1_Akvo/Software/1.FLOW/OGR/data/IDN_adm/IDN_adm2.shp|LATLONG|29|0.0|ID|SUB_COUNTRY_OTHER
 
 where in this case the path leads to the shapefile info for Indonesia, and the two-letter code ('ID') is placed before 'SUB_COUNTRY_OTHER'
+
+### Create APK
+After finishing all of the dashboard specific set up we will need to create and deploy an apk version for the new instance. Check the akvo-flow-mobile repo for a guide on how to do this
+
+### Set up partner admin roles
+1. As part of the dashboard set up request there are usually people in the partner organisations who should be added as administrator
+1. Load the dashboard you have just set up (<custom-domain>.akvoflow.org/admin)
+1. Click on the Users tab, then select "Roles & permissions", select "Add new role", then create a role called "Admin" which has every permission selected
+1. Navigate back to the "Dashboard users" tab and add click "Add new user"
+1. Enter the relevant details and click the Admin checkbox
+1. Once the user has been added, go back into their information and add the "Admin" role for all folders
+
+### Troubleshooting
+Problems I occasionally see:
+1. Initial deployment fails due to index creation errors - attempting to redeploy will fix this
+1. Bucket policy not added correctly which causes the backup task to fail - log in to aws and check it is configured correctly
+1. Config file not correct - compare with older versions to make sure all elements are present
+1. Bootstrap files no longer sending - check that reports@akvoflow.org has been adding as an "Email API authorized sender" on the App Engine > Settings screen
+
+### Disabling instances
+1. Load the google cloud admin page for the relevant instance
+1. Click on the menu icon in the top left corner and select "App Engine" from the list
+1. Choose the settings option, then click "Disable application"
+1. You will be required to enter the project id, then the instance will be disabled
+1. This prevents the instance from serving anything - however keeps the datastore etc intact
