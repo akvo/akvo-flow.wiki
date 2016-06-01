@@ -9,8 +9,8 @@
 #### Monitored Surveys
 1. Create a new survey within `<release version> MF Surveys`
 1. Add a form called Registration Form
-1. Add a free text question with use as data point name checked
-1. Add a geolocation question with use as data point location checked
+1. Add a free text question with "use as data point name" checked
+1. Add a geolocation question with "use as data point location" checked
 1. Scroll back up to top of the survey and click show advanced options
 1. Enable monitoring and ensure registration form is set
 1. Add another form with some questions
@@ -48,7 +48,7 @@
 1. Repeat this, but place the copy in a different folder
 1. Visit the messages tab to see when this is complete
 1. When complete, open the copies and confirm everything present - including translations
-1. In on of the copies, copy the entire question group and confirm everything looks as expected
+1. In one of the copies, copy the entire question group and confirm everything looks as expected
 
 #### Deleting
 1. Take the first of the two copies just created
@@ -91,6 +91,8 @@
 1. Enter the id for a random form - select any from the dashboard
 1. Confirm this is fetched
 
+It can be useful to have some sort of fake gps application installed when performing the following steps, as this prevents all map points appearing in the one place
+
 #### Monitored surveys
 1. Select the MF survey which was assigned
 1. Create new data point
@@ -103,7 +105,7 @@
 1. Select the all questions survey
 1. Create a new data point and answer all questions
 1. Submit
-1. Create and submit several more reponses, making sure that a few of them include repeated groups
+1. Create and submit several more responses, making sure that a few of them include repeated groups
 1. Ensure that question types like cascade and signature can not be submitted half completed
 1. Select the dependent questions survey
 1. Create new data point
@@ -115,6 +117,13 @@
 1. Submit
 1. Repeat for mandatory questions 5+ times (at least 5 data points at end)
 
+#### Bootstrap
+1. Remove application and delete the data folders from your SD card
+1. Re-install the application but don't open it
+1. Move a bootstrap file to the inbox folder on your sd card
+1. Put the phone in airplane mode
+1. Open application and confirm surveys are bootstrapped as expected
+
 ## Data Tab
 #### Inspect Data + Monitoring
 1. On the inspect data tab select the non MF surveys
@@ -124,7 +133,7 @@
 1. Ensure edits save
 1. Delete all data for these surveys
 1. Select the monitoring tab, choose the MF survey you created
-1. Ensure responses appear and detailed responses can be viewed1. 
+1. Ensure responses appear and detailed responses can be viewed 
 1. Delete everything
 
 #### Bulk Upload
@@ -142,7 +151,7 @@
 1. Reorder the response rows
 1. Save
 1. Upload this again
-1. Once the messages tab reports the spreadsheet has been processed, redownload the report and confirm responses are updated
+1. Once the messages tab reports the spreadsheet has been processed, re-download the report and confirm responses are updated
 
 #### Cascade Resources
 1. Add three new cascades via the import process - making sure that different separator formats are covered (comma, tab, semi-colon) and that codes are present in one file but not the other 
@@ -161,7 +170,7 @@
 1. Click to export a raw data report (you should receive an email)
 1. Export another report but make use of the date filtering for responses
 1. Export another report but click the check box for external systems under advanced options
-1. Export another report but this time change the report language to spanish
+1. Export another report but this time change the report language to Spanish
 1. Click to export a comprehensive report with and without charts
 1. Select the all questions survey you created earlier
 1. Click to export a geographic shape (you'll have to select the shape question from the drop down) - confirm everything looks as expected
