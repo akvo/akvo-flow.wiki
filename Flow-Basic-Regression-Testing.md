@@ -87,11 +87,11 @@
 
 #### Survey acquisition
 1. If valid assignment created previously, then opening app should fetch all test surveys
-1. Click options and select to download form by ID
+1. Click options and select to download form by id
 1. Enter the id for a random form - select any from the dashboard
 1. Confirm this is fetched
 
-It can be useful to have some sort of fake gps application installed when performing the following steps, as this prevents all map points appearing in the one place
+It can be useful to have some sort of fake GPS application installed when performing the following steps, as this prevents all map points appearing in the one place
 
 #### Monitored surveys
 1. Select the MF survey which was assigned
@@ -118,7 +118,7 @@ It can be useful to have some sort of fake gps application installed when perfor
 1. Repeat for mandatory questions 5+ times (at least 5 data points at end)
 
 #### Bootstrap
-1. Remove application and delete the data folders from your SD card
+1. Remove application and delete the data folders from your sd card
 1. Re-install the application but don't open it
 1. Move a bootstrap file to the inbox folder on your sd card
 1. Put the phone in airplane mode
@@ -198,16 +198,16 @@ It can be useful to have some sort of fake gps application installed when perfor
 1. If second test account is already added to dashboard, remove it and then re-add
 1. Confirm account appears in user list, edit name etc should all work as expected
 1. Go to the Roles and Permissions tab
-1. Add a new role (`Administrator`) with a couple of permissions ticked
+1. Add a new `Administrator` role with a couple of permissions ticked
 1. Save and verify that the role is created with the appropriate list of permissions
 1. Edit the role and tick the rest of the permissions
 1. Save and verify that the list is updated to reflect all permissions
-1. Create a second role (`Administrator2`) with all permissions ticked
+1. Create a second role `Administrator2` with all permissions ticked
 1. Save and verify that the the role is created with the list of permissions
-1. Delete the role (`Administrator2`)
+1. Delete the role `Administrator2`
 1. Verify that the role is correctly deleted from the list
 1. Return to the users tab and select your test user
-1. Assign the `Administrator1` role to this user, against one of the folders you created for this round of testing
+1. Assign the `Administrator` role to this user, against one of the folders you created for this round of testing
 
 #### Test User Admin Tests
 1. Log in as your test user
@@ -215,7 +215,6 @@ It can be useful to have some sort of fake gps application installed when perfor
 1. You should be able to perform all actions in these two folders
 1. Drop down lists on the data tabs etc should only have the two folders 
 1. You should be able to see the Users tab
-1. In a separate browser (or private browsing window), login with the credentials of `TestUser2`.
 
 #### Test User Read Only Tests
 1. Log back in as your regular super admin account
