@@ -48,6 +48,8 @@ After setting up the custom domain in the google cloud console we also need to s
 1. Included in the above command you will have specified a directory to create the config files in, move the .p12 file you created as part of the service account process earlier to this same directory (ideal you supply the instanceConfigurator with the directory where you have checked out the akvo-flow-server-config repo)
 1. Commit these three newly created files to the repo (akvo-flow-server-config)
 
+**note that currently the `<property name="serviceAccountId" value="x"/>` is not automatically added by the instance configurator - this is a straightforward change to make though**
+
 More info at: [Instance Configurator README](https://github.com/akvo/akvo-flow/blob/master/Config/instanceConfigurator/README.md)
 
 ### Deploy the dashboard
