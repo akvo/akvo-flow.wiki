@@ -1,0 +1,226 @@
+## Surveys Tab
+#### Project Structure
+1. Create new folder called `<release version> UAT Folder`
+1. Create three new folders within that one; `<release version> MF Surveys` `<release version> Non MF Surveys` `Test`
+1. Rename `Test`
+1. Move `Test` to another folder
+1. Delete `Test`
+
+#### Monitored Surveys
+1. Create a new survey within `<release version> MF Surveys`
+1. Add a form called Registration Form
+1. Add a free text question with use as data point name checked
+1. Add a geolocation question with use as data point location checked
+1. Scroll back up to top of the survey and click show advanced options
+1. Enable monitoring and ensure registration form is set
+1. Add another form with some questions
+1. Publish survey
+
+#### Non Monitored Surveys
+1. Create three new surveys within `<release version> Non MF Surveys`
+1. Select one and name it `<release version> All questions survey`
+1. Add a form with one question group and then add a question for each question type
+1. Make the group repeatable
+1. Select add translations from the form menu
+1. Add any language, complete translations for all sections and save
+1. Publish
+1. Select another of the created surveys and name it `<release version> mandatory questions survey`
+1. Add a form with one question group
+1. Add a free text question with double entry flag checked
+1. Add a number question with double entry flag checked
+1. Add a picture question
+1. Add a geolocation question
+1. Ensure all four questions have the mandatory flag checked
+1. Add ids for all questions
+1. Publish
+1. Select the last of the created surveys and name it `<release version> dependent questions survey`
+1. Add a form with two question groups
+1. In group one add there option questions with three options (1,2,3)
+1. Create a dependency in question 2, which depends on question 1 option 3
+1. Create a dependency in question 3 which depends on question 2 option 2
+1. In the second question group add two more option questions with the same three options
+1. Create a dependency in question 4 which depends on question 2 option 2
+1. Create a dependency in question 5 which depends on question 3 option 3
+1. Publish
+
+#### Copying
+1. In the folder `<release version> Non MF Surveys`, click to copy the `<release version> All questions survey` and place the copy in the same folder
+1. Repeat this, but place the copy in a different folder
+1. Visit the messages tab to see when this is complete
+1. When complete, open the copies and confirm everything present - including translations
+1. In on of the copies, copy the entire question group and confirm everything looks as expected
+
+#### Deleting
+1. Take the first of the two copies just created
+1. Click to delete each question individually
+1. Confirm you can delete the form once all questions are removed
+1. Confirm you can delete the survey when the form is deleted
+1. Repeat this with the second copy, except delete all the questions in one go by deleting the whole question group
+
+## Devices Tab
+#### Manage Devices
+1. Edit the name of an existing group
+1. Delete an existing group
+1. Create a new group
+1. Assign your test device to this new group
+
+#### Manage assignments
+1. Create new assignment "non MF assignment"
+1. Set the date to the period of testing
+1. Add the three non MF surveys previously created
+1. Add your test device from the previously created group
+1. Save assignment
+1. Create new assignment "MF Assignment" with same dates etc
+1. Add the MF survey
+1. Save
+
+#### Manual transfer tab
+1. Select the three non MF surveys and add their respective forms
+1. Enter your email address and click send
+1. Confirm bootstrap file received
+
+## App
+#### Basic Verification
+1. If old version of app installed, confirm prompt notifies of new version and that it can be installed
+1. If not already installed, confirm the latest version of the apk from /app2 link can be installed
+1. Confirm device id and name set up in preferences correctly
+
+#### Survey acquisition
+1. If valid assignment created previously, then opening app should fetch all test surveys
+1. Click options and select to download form by ID
+1. Enter the id for a random form - select any from the dashboard
+1. Confirm this is fetched
+
+#### Monitored surveys
+1. Select the MF survey which was assigned
+1. Create new data point
+1. Complete the registration forms and submit
+1. Re enter the data point and complete the other form
+1. Submit at least two responses for this form
+1. Create another 2+ data points and repeat process
+
+#### Non Monitored Surveys
+1. Select the all questions survey
+1. Create a new data point and answer all questions
+1. Submit
+1. Create and submit several more reponses, making sure that a few of them include repeated groups
+1. Ensure that question types like cascade and signature can not be submitted half completed
+1. Select the dependent questions survey
+1. Create new data point
+1. Ensure that the dependencies work as expected
+1. Submit
+1. Select the mandatory questions survey
+1. Create new data point
+1. Answer questions, ensuring double entry complains if not matching
+1. Submit
+1. Repeat for mandatory questions 5+ times (at least 5 data points at end)
+
+## Data Tab
+#### Inspect Data + Monitoring
+1. On the inspect data tab select the non MF surveys
+1. Ensure all three surveys have data that appears
+1. Chose to edit some of the responses
+1. Make sure to try and edit cascade questions 
+1. Ensure edits save
+1. Delete all data for these surveys
+1. Select the monitoring tab, choose the MF survey you created
+1. Ensure responses appear and detailed responses can be viewed1. 
+1. Delete everything
+
+#### Bulk Upload
+1. On your test device navigate to the sd card file storage, select the akvo flow folder, and then zip up the data folder within
+1. Transfer this to your computer somehow - emailing it tends to be easiest
+1. Go to bulk upload on the dashboard, select this zip file and upload
+1. Check the messages tab to see when it completes
+1. Once complete the previously deleted responses should be restored
+
+#### Data Cleaning
+1. On the data cleaning tab select the mandatory questions survey you submitted from the drop down
+1. Download the report
+1. Edit all the values from the free text question
+1. Move the free text column one to the right
+1. Reorder the response rows
+1. Save
+1. Upload this again
+1. Once the messages tab reports the spreadsheet has been processed, redownload the report and confirm responses are updated
+
+#### Cascade Resources
+1. Add three new cascades via the import process - making sure that different separator formats are covered (comma, tab, semi-colon) and that codes are present in one file but not the other 
+1. Check cascades look as expected
+1. Delete nodes at various levels, check structure remains as expected
+1. Publish one of the unaltered resources
+1. Check messages tab to see if publish successful
+
+## Reports Tab
+#### Charts
+1. Select one of the recently completed surveys which contains an option question
+1. Check that the various chart types display as expected
+
+#### Export Reports
+1. Select the mandatory questions survey you created earlier
+1. Click to export a raw data report (you should receive an email)
+1. Export another report but make use of the date filtering for responses
+1. Export another report but click the check box for external systems under advanced options
+1. Export another report but this time change the report language to spanish
+1. Click to export a comprehensive report with and without charts
+1. Select the all questions survey you created earlier
+1. Click to export a geographic shape (you'll have to select the shape question from the drop down) - confirm everything looks as expected
+1. Click to export a raw data report - confirm any repeat groups look as expected
+1. Click to export a survey form - confirm everything looks as expected
+
+## Maps Tab
+
+#### Deploy with mapbox
+1. Check points submitted from latest round of testing are present
+1. Check question overlay loads as expected and responses, image questions etc are fine
+
+#### Deploy with cartodb
+1. Check points submitted from latest round of testing appear when selected from the drop downs
+1. Check question overlay loads as expected and responses, image questions, geo shapes, signature
+
+## Users Tab
+
+1. You need two browsers or different sessions to test this
+1. The account you have been using so far should be a super admin
+1. You need an additional test Google account to restrict permissions on
+
+#### Super Admin Tests
+1. User can see and do everything
+1. If second test account is already added to dashboard, remove it and then re-add
+1. Confirm account appears in user list, edit name etc should all work as expected
+1. Go to the Roles and Permissions tab
+1. Add a new role (`Administrator`) with a couple of permissions ticked
+1. Save and verify that the role is created with the appropriate list of permissions
+1. Edit the role and tick the rest of the permissions
+1. Save and verify that the list is updated to reflect all permissions
+1. Create a second role (`Administrator2`) with all permissions ticked
+1. Save and verify that the the role is created with the list of permissions
+1. Delete the role (`Administrator2`)
+1. Verify that the role is correctly deleted from the list
+1. Return to the users tab and select your test user
+1. Assign the `Administrator1` role to this user, against one of the folders you created for this round of testing
+
+#### Test User Admin Tests
+1. Log in as your test user
+1. You should only see the two folders you gave permissions for
+1. You should be able to perform all actions in these two folders
+1. Drop down lists on the data tabs etc should only have the two folders 
+1. You should be able to see the Users tab
+1. In a separate browser (or private browsing window), login with the credentials of `TestUser2`.
+
+#### Test User Read Only Tests
+1. Log back in as your regular super admin account
+1. Remove the `Administrator` role from the test user account
+1. Create a new role `ReadOnly` which only has the view permissions enabled
+1. Assign this to the Test User on the same folders as before
+1. Log in as Test User
+1. Confirm folders and surveys visible but that it's not possible to do anything other than view
+1. Confirm data cleaning etc is not possible, on inspect data you should be able to view but not delete responses
+
+## Translations
+
+Select from the various translations available at the top right of the dashboard and ensure that all elements on all tabs appear to be correctly translated
+
+## Release Issue List
+
+Select the milestone for the release on github (which should contain all the issues which are part of the release candidate). Each issue should have its own test plan, run through this test plan and if everything passes, close the issue.
