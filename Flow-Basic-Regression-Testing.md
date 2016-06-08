@@ -11,6 +11,12 @@
 1. Add a form called Registration Form
 1. Add a free text question with "use as data point name" checked
 1. Add a geolocation question with "use as data point location" checked
+1. Add a number question with "use as data point name" checked
+1. Publish
+1. Go back to folder and open MF Survey again
+1. Edit number question and un-check "use as data point name"
+1. Save and make sure the setting changed
+1. Publish
 1. Scroll back up to top of the survey and click show advanced options
 1. Enable monitoring and ensure registration form is set
 1. Add another form with some questions
@@ -101,6 +107,7 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Select the MF survey which was assigned
 1. Create new data point
 1. Complete the registration forms and submit
+1. Make sure the data point name is only generated from the free text question response and not also from number question
 1. Re enter the data point and complete the other form
 1. Submit at least two responses for this form
 1. Create another 2+ data points and repeat process
@@ -122,6 +129,16 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Answer questions, ensuring double entry complains if not matching
 1. Submit
 1. Repeat for mandatory questions 5+ times (at least 5 data points at end)
+
+#### Form version check
+1. Go to dashboard and open `<release version> mandatory questions survey`
+1. Add two geoshape questions 
+1. Publish and check the version number is updated
+1. Close the app and make sure it is not running in the backend of the phone
+1. Re-open the app and confirm a form is being automatically downloaded
+1. Open `<release version> mandatory questions survey` and create a new point.
+1. Confirm the version of the form is updated in the header and the form holds the 2 new geoshape questions. 
+1. Submit a few new data points  
 
 #### Bootstrap
 1. Remove application and delete the data folders from your sd card
