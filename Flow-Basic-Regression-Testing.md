@@ -18,12 +18,16 @@
 
 #### Non Monitored Surveys
 1. Create three new surveys within `<release version> Non MF Surveys`
-1. Select one and name it `<release version> All questions survey`
+1. Select one and name it `<release version> All questions survey`, change privacy setting from 'private' to 'pubic'
 1. Add a form with one question group and then add a question for each question type
 1. Make the group repeatable
 1. Select add translations from the form menu
 1. Add any language, complete translations for all sections and save
 1. Publish
+1. Go back to the folder, and then select the `<release version> All questions survey` again. 
+1. Open the questions and make sure all question settings (type, options, use as data point name, etc) are set up properly.
+1. Make a change in one of the questions and publish.
+1. Check that the survey was published and version number changed. 
 1. Select another of the created surveys and name it `<release version> mandatory questions survey`
 1. Add a form with one question group
 1. Add a free text question with double entry flag checked
@@ -100,6 +104,8 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Re enter the data point and complete the other form
 1. Submit at least two responses for this form
 1. Create another 2+ data points and repeat process
+1. Check that 'Search' and 'Sort' work properly when looking at the list of data points.
+1. Open the 'Map' tab, check the data points show on the map and click on one of the points, check its 'History'.
 
 #### Non Monitored Surveys
 1. Select the all questions survey
@@ -152,6 +158,11 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Save
 1. Upload this again
 1. Once the messages tab reports the spreadsheet has been processed, re-download the report and confirm responses are updated
+1. Select the MF survey > Registration form and download the report 
+1. Edit the free text question response for a data point by adding in 'NAME CHANGE' 
+1. Add in 3 new data points - add in a response for the free text question 'NEW - name of city/location on the map' and the location info (latitude, longitude, elevation = 1, geocode = leave empty) from the chosen city/location, add in '1' in the repeated column
+1. Save and upload again. 
+1. Once the message tab reports the spreadsheet has been processed, go to Inspect data tab and confirm the new points are added and the change to the existing point is made. Go to Map tab and confirm the new points are added. Go to the app, selected the MF survey and sync the data points. The 3 new points should appear in the list and the existing one should reflect the name change. 
 
 #### Cascade Resources
 1. Add three new cascades via the import process - making sure that different separator formats are covered (comma, tab, semi-colon) and that codes are present in one file but not the other 
@@ -185,7 +196,12 @@ It can be useful to have some sort of fake GPS application installed when perfor
 
 #### Deploy with cartodb
 1. Check points submitted from latest round of testing appear when selected from the drop downs
-1. Check question overlay loads as expected and responses, image questions, geo shapes, signature
+1. Check question overlay loads as expected and responses, image questions, geo shapes (confirm that shapes also render on main map), signature
+
+#### Check public map
+1. Log out of the dashboard
+1. Check that public map shows data points for the 'All questions survey'
+1. Confirm responses are rendered as expected 
 
 ## Users Tab
 
