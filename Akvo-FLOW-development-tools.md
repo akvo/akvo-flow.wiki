@@ -8,10 +8,19 @@
 
 
 ### Tools for development on Linux:
-1. If running on a virtual machine, make sure you have at least 4GB of RAM.
+1. If running on a virtual machine, make sure it has at least 4GB of RAM.
 1. Install a Java 7 runtime, such as OpenJDK or Oracle
-1. Install Eclipse Luna (hhttp://www.eclipse.org/downloads/packages/release/luna/sr2). Later versions should work but has not been tested.
-1. Open Eclipse and install the Google Plugin...
+1. Install Eclipse Luna (http://www.eclipse.org/downloads/packages/release/luna/sr2). Later versions should work but has not been tested.
+1. Run Eclipse to install the Google Plugin and GAE SDK:
+   1. Help->Install software...
+   1. Add the repository "https://dl.google.com/eclipse/plugin/4.4"
+   1. Select "Google Plugin for Eclipse 4.4/4.5" and "Google App Engine Java SDK" (1.9.34 or later)
+   1. Press finish
+1. Download Google Web Toolkit SDK version 2.5.1 (not 2.7) from http://www.gwtproject.org/versions.html
+1. Install bundler
+1. Download and run the leiningen install script as described here: https://github.com/technomancy/leiningen#installation (version 2.6.1 or later)
+
+
    
 
 **Next:** [2. Setup a local development repository](Akvo-FLOW-repository-setup)
