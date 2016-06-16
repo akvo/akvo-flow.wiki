@@ -1,0 +1,1 @@
+This is how to build and run a test Flow server on your Linux machine, after installing the tools and cloning the code repository.
