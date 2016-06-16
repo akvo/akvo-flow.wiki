@@ -10,7 +10,8 @@
 ### Tools for development on Linux:
 1. If running on a virtual machine, make sure it has at least 4GB of RAM.
 1. Install a Java 7 runtime, such as OpenJDK or Oracle
-1. Install Eclipse Luna (http://www.eclipse.org/downloads/packages/release/luna/sr2). Later versions should work but has not been tested.
+1. Download Eclipse Luna, 
+"Eclipse IDE for Java EE Developers"  from http://www.eclipse.org/downloads/packages/release/luna/sr2. Later versions should work but has not been tested.
 1. Run Eclipse to install the Google Plugin and GAE SDK:
    1. Help->Install software...
    1. Add the repository "https://dl.google.com/eclipse/plugin/4.4"
