@@ -1,7 +1,7 @@
 Follow these steps to create a new Dashboard instance:
 
 ### Create the new project on Google Cloud Console
-1. Log in to https://console.cloud.google.com/iam-admin/projects using the credentials for instance administration ad*****.akvo.org
+1. Log in to https://console.cloud.google.com/iam-admin/projects using the credentials for instance administration ad*****@akvo.org
 1. Click "Create Project"
 1. Fill in the name for the project - note that we use the format akvoflow-x (where x is a sequentially increasing instance number)
 1. Click "Show advanced options..." and change the App Engine location to "europe-west"
