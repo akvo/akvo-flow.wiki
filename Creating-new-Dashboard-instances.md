@@ -1,7 +1,7 @@
 Follow these steps to create a new Dashboard instance:
 
 ### Create the new project on Google Cloud Console
-1. Log in to https://console.cloud.google.com/iam-admin/projects using the credentials for admin@akvo.org
+1. Log in to https://console.cloud.google.com/iam-admin/projects using the credentials for instance administration ad*****.akvo.org
 1. Click "Create Project"
 1. Fill in the name for the project - note that we use the format akvoflow-x (where x is a sequentially increasing instance number)
 1. Click "Show advanced options..." and change the App Engine location to "europe-west"
@@ -9,7 +9,7 @@ Follow these steps to create a new Dashboard instance:
 ### Add Admin users & Service Account
 1. Once the project has been successfully created you should be taken to the dashboard for it (if not select the one you just created from the all projects list)
 1. Click the menu icon in the top left corner of the screen and select "IAM & Admin" from the list of options
-1. Click "ADD MEMBER" and enter the email addresses of all people who require admin access to the dashboard. This includes people who will be performing deployments etc. Make sure the reports@akvoflow.org account is also present
+1. Click "ADD MEMBER" and enter the email addresses of all people who require admin access to the dashboard. This includes people who will be performing deployments etc. Make sure the reports@ak***.org account is also present
 1. The permissions list is constantly being updated, but add any relevant looking admin permissions (App Engine Admin, Project Editor, Storage Admin etc etc)
 1. Once these have all been added, click "Service accounts" from the side menu on the IAM & Admin panel
 1. Click "CREATE SERVICE ACCOUNT" and enter a name in the format sa-akvoflow-x (where x is the same instance number you used when creating the project)
@@ -22,7 +22,7 @@ Follow these steps to create a new Dashboard instance:
 1. After saving the spending limit amount you should be taken back to the first screen, click "Custom domains"
 1. As part of the new dashboard request there should be a custom domain specified. Click "Add a custom domain", choose "akvoflow.org" from the drop down, and click "Continue". Enter the domain from the setup request in the text field (should be something like x.akvoflow.org). Currently this screen incorrectly assumes you want www.akvoflow.org and akvoflow.org to point to this new instance also. To workaround this, click the x beside each extra domain before clicking "Save mappings". Then click "done" on the next screen.
 1. After setting up the custom domain, select the "SSL Certificates" tab, from here choose "_fixed_.akvoflow.org", and finally select the custom domain you just configured and click "Save"
-1. This next step has only recently become a requirement and might not be required if they change it again. After performing the above steps, sign out of the admin@akvo.org account and sign in with reports@akvoflow.org account. Navigate to the same App Engine settings page, click to Edit, then click to add reports@akvoflow.org as an "Email API authorized sender". This section seems somewhat bugged and you have to click the save option up to three times for it to actually register.
+1. This next step has only recently become a requirement and might not be required if they change it again. After performing the above steps, sign out of the ad*****@akvo.org account and sign in with reports@ak***.org account. Navigate to the same App Engine settings page, click to Edit, then click to add reports@ak***.org as an "Email API authorized sender". This section seems somewhat bugged and you have to click the save option up to three times for it to actually register.
 
 ### Configure CNAME in PointHQ
 After setting up the custom domain in the google cloud console we also need to set up an entry in PointHQ
@@ -34,7 +34,7 @@ After setting up the custom domain in the google cloud console we also need to s
 
 ### Getting the Amazon S3 keys
 1. Go to the Amazon [AWS Console for S3](https://console.aws.amazon.com/s3).
-1. Login with the Akvo Foundation account (akvo.billing@gmail.com) or the InstanceCreator account
+1. Login with the Akvo Foundation account (ak****ing@gmail.com) or the InstanceCreator account
 1. Click on your user name in the top right, and select **Security Credentials**.
 1. Copy the value for **Access Key ID**, which will become the **awsIdentifier** below.
 1. Copy the value for **Secret Access Key**, which will become the **awsSecretKey** below. You need to click "Show" for the key to be displayed.
@@ -101,7 +101,7 @@ Problems I occasionally see:
 1. Initial deployment fails due to index creation errors - attempting to redeploy will fix this
 1. Bucket policy not added correctly which causes the backup task to fail - log in to aws and check it is configured correctly
 1. Config file not correct - compare with older versions to make sure all elements are present
-1. Bootstrap files no longer sending - check that reports@akvoflow.org has been adding as an "Email API authorized sender" on the App Engine > Settings screen
+1. Bootstrap files no longer sending - check that reports@ak***.org has been adding as an "Email API authorized sender" on the App Engine > Settings screen
 
 ### Disabling instances
 1. Load the google cloud admin page for the relevant instance
