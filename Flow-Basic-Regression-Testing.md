@@ -26,6 +26,7 @@
 1. Create three new surveys within `<release version> Non MF Surveys`
 1. Select one and name it `<release version> All questions survey`, change privacy setting from 'private' to 'pubic'
 1. Add a form with one question group and then add a question for each question type
+1. Make sure you create 2 types of option questions - one where options do not have 'codes' and one where they do have 'codes'
 1. Make the group repeatable
 1. Select add translations from the form menu
 1. Add any language, complete translations for all sections and save
@@ -201,6 +202,9 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Export another report but this time change the report language to Spanish
 1. Click to export a comprehensive report with and without charts
 1. Select the all questions survey you created earlier
+1. Check all data is rendered as expected 
+1. Change option question answers for one submission (for both with codes and withouth codes) via the Data tab in the dashboard and re-download the report. Check that the answers are rendered properly and reflect the change made. 
+1. Re-download the report with 'advanved settings' selected and check for the same.
 1. Click to export a geographic shape (you'll have to select the shape question from the drop down) - confirm everything looks as expected
 1. Click to export a raw data report - confirm any repeat groups look as expected
 1. Click to export a survey form - confirm everything looks as expected
