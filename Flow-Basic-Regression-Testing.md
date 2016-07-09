@@ -183,6 +183,14 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Save and upload again. 
 1. Once the message tab reports the spreadsheet has been processed, go to Inspect data tab and confirm the new points are added and the change to the existing point is made. Go to Map tab and confirm the new points are added. Go to the app, selected the MF survey and sync the data points. The 3 new points should appear in the list and the existing one should reflect the name change. 
 
+1. Go to Inspect data tab and open the Dependency survey 
+1. Edit all submissions so in question one the answer is everywhere '1'
+1. Go to data cleaning and select the Dependency survey and download the file 
+1. Check that the edits are rendered properly
+1. Now change all answers in column for question two into '1' as well and save file 
+1. Upload the file, check that the Messages tab confirms the upload
+1. Go to Inspect data tab and open the Dependency survey and check that both question one and question two have everywhere answer 1 selected 
+
 #### Cascade Resources
 1. Add three new cascades via the import process - making sure that different separator formats are covered (comma, tab, semi-colon) and that codes are present in one file but not the other 
 1. Check cascades look as expected
