@@ -98,14 +98,15 @@ After finishing all of the dashboard specific set up we will need to create and 
 ### Troubleshooting
 Problems I occasionally see:
 
-1. Initial deployment fails due to index creation errors - attempting to redeploy will fix this
-1. Bucket policy not added correctly which causes the backup task to fail - log in to aws and check it is configured correctly
-1. Config file not correct - compare with older versions to make sure all elements are present
-1. Bootstrap files no longer sending - check that reports@ak***.org has been adding as an "Email API authorized sender" on the App Engine > Settings screen
+* Initial deployment fails due to index creation errors - attempting to redeploy will fix this
+* Bucket policy not added correctly which causes the backup task to fail - log in to aws and check it is configured correctly 
+* Config file not correct - compare with older versions to make sure all elements are present
+* Bootstrap files no longer sending - check that reports@ak***.org has been adding as an "Email API authorized sender" on the App Engine > Settings screen
+* The services reload events can be checked at https://github.com/akvo/akvo-flow-server-config/settings/hooks
 
 ### Disabling instances
 1. Load the google cloud admin page for the relevant instance
 1. Click on the menu icon in the top left corner and select "App Engine" from the list
 1. Choose the settings option, then click "Disable application"
 1. You will be required to enter the project id, then the instance will be disabled
-1. This prevents the instance from serving anything - however keeps the datastore etc intact
+1. This prevents the instance from serving anything - however keeps the datastore etc. intact
