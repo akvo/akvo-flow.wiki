@@ -88,10 +88,14 @@ where in this case the path leads to the shapefile info for Indonesia, and the t
 After finishing all of the dashboard specific set up we will need to create and deploy an apk version for the new instance. See the [akvo-flow-mobile](https://github.com/akvo/akvo-flow-mobile) repo for a guide for details.
 
 ### Configuring the GPS app link
-1. Open https://console.cloud.google.com/datastore/entities/query?project=akvoflow-nnn&ns=&kind=DeviceApplication&pli=1 with the appropriate instance number.
-1. Click the **Create Entity** button.
+1. Open the GAE Console > Datastore > Entities (or https://console.cloud.google.com/datastore/entities/query?project=akvoflow-nnn&ns=&kind=DeviceApplication&pli=1 with the appropriate instance number)
+1. Select the **DeviceApplication** kind.
+1. If the **satStat** entity does not yet exist click the **Create Entity** button.
 1. Enter the following properties:
-1. 1. appCode: satStat
+    * appCode: satStat
+    * deviceType: androidPhone
+    * fileName: https://s3-eu-west-1.amazonaws.com/akvoflow/gps/gpsstatus.apk
+    * version: 1.0
 
 ### Set up partner admin roles
 1. As part of the dashboard set up request there are usually people in the partner organisations who should be added as administrator
