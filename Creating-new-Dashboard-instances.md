@@ -96,6 +96,7 @@ After finishing all of the dashboard specific set up we will need to create and 
     * deviceType: androidPhone
     * fileName: https://s3-eu-west-1.amazonaws.com/akvoflow/gps/gpsstatus.apk
     * version: 1.0
+1. Click the **Create** button at the end of the property list to save the new entity.
 
 ### Set up partner admin roles
 1. As part of the dashboard set up request there are usually people in the partner organisations who should be added as administrator
