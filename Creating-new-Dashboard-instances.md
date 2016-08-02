@@ -24,13 +24,14 @@ Follow these steps to create a new Dashboard instance:
 1. After setting up the custom domain, select the "SSL Certificates" tab, from here choose "2018.akvoflow.org", and finally select the custom domain you just configured and click "Save"
 1. This next step has only recently become a requirement and might not be required if they change it again. After performing the above steps, sign out of the ad\*\*\*\*@akvo.org account and sign in with reports@ak\*\*\*.org account. Navigate to the same App Engine settings page, click to Edit, then click to add reports@ak***.org as an "Email API authorized sender". This section seems somewhat bugged and you have to click the save option up to three times for it to actually register.
 
-### Configure CNAME in PointHQ
+### Configure CNAME in PointHQ and Loopia
 After setting up the custom domain in the google cloud console we also need to set up an entry in PointHQ
 
-1. Log in at pointhq.com/login - if you do not yet have an account please contact Lynn or another administrator to request one
+1. Login at https://pointhq.com/login/ - if you do not yet have an account please contact Lynn or another administrator to request one
 1. Select akvoflow.org from the domain list
 1. Click "Add record"
 1. Change the "Record type" to "CNAME", enter the required custom domain in the x.akvoflow.org text box, set the host name to ghs.googlehosted.com. (note the period at the end!), and leave the default TTL value, then click "Add record"
+1. Login at https://www.loopia.com/login/ and add the same CNAME records.
 
 ### Getting the Amazon S3 keys
 1. Go to the Amazon [AWS Console for S3](https://console.aws.amazon.com/s3).
