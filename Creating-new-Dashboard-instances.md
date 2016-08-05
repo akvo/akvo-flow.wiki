@@ -31,7 +31,7 @@ After setting up the custom domain in the google cloud console we also need to s
 1. Select akvoflow.org from the domain list
 1. Click "Add record"
 1. Change the "Record type" to "CNAME", enter the required custom domain in the x.akvoflow.org text box, set the host name to ghs.googlehosted.com. (note the period at the end!), and leave the default TTL value, then click "Add record"
-1. Login at https://www.loopia.com/login/ and add the same CNAME records.
+1. Login at https://www.loopia.com/login/ and add the same CNAME details.
 
 ### Getting the Amazon S3 keys
 1. Go to the Amazon [AWS Console for S3](https://console.aws.amazon.com/s3).
