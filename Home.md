@@ -8,6 +8,7 @@ Visit our Akvo FLOW [support page](http://flowsupport.akvo.org/form) for help re
 Visit our Akvo FLOW [roadmap on Trello](https://trello.com/b/OztlG1N2/flow-development) to see what we are up to.
 
 Here you can read up on our [release notes for the Flow dashboard] (https://github.com/akvo/akvo-flow/blob/master/RELEASE_NOTES.md)
+
 [[Akvo FLOW API]]
 
 [[Akvo FLOW developer guide]]
