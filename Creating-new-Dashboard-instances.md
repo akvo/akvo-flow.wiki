@@ -15,6 +15,7 @@ Follow these steps to create a new Dashboard instance:
 1. Click "CREATE SERVICE ACCOUNT" and enter a name in the format sa-akvoflow-x (where x is the same instance number you used when creating the project)
 1. Select "Furnish a new private key" and choose P12 as the key type then click "Create"
 1. This should download a .p12 file which you will need to rename to match the project name (i.e. akvoflow-x.p12)
+1. Go back to the **IAM and Admin** section and add the service account as a **Project > Editor**
 
 ### App Engine Settings
 1. After adding the users & service accounts, click the menu icon in the top left corner, select "App Engine" from the list, then select "Settings"
