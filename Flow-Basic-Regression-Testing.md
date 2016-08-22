@@ -177,6 +177,17 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Save
 1. Upload this again
 1. Once the messages tab reports the spreadsheet has been processed, re-download the report and confirm responses are updated
+
+1. Select the All questions survey > download the report
+1. Add an extra row in between one of the repeated question groups. Keep the row empty
+1. Add another row in between a repeated group for another submission. Add the answers to the row (as if the submission was made on the phone) for the repeated questions. Add the correct repetition number. 
+1. Repeated the above mentioned step but add a wrong repetition number. 
+1. Save sheet and import back.
+1. Check the messages tab to see if the report has been processed. It should have failed due to missing repeat number.
+1. Open the saved spread sheet, remove the fully empty row, save and upload it again.
+1. Confirm with the messages tab that the spreadsheet was processed. 
+1. Download the report via the Export report option and cross check that the changes are visible and all ok. 
+
 1. Select the MF survey > Registration form and download the report 
 1. Edit the free text question response for a data point by adding in 'NAME CHANGE' 
 1. Add in 3 new data points - add in a response for the free text question 'NEW - name of city/location on the map' and the location info (latitude, longitude, elevation = 1, geocode = leave empty) from the chosen city/location, add in '1' in the repeated column
@@ -187,7 +198,7 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Edit all submissions so in question one the answer is everywhere '1'
 1. Go to data cleaning and select the Dependency survey and download the file 
 1. Check that the edits are rendered properly
-1. Now change all answers in column for question two into '1' as well and save file 
+1. Now (in the spread sheet) change all answers in column for question two into '1' as well and save file 
 1. Upload the file, check that the Messages tab confirms the upload
 1. Go to Inspect data tab and open the Dependency survey and check that both question one and question two have everywhere answer 1 selected 
 
