@@ -45,5 +45,5 @@ The following resources are available:
 
 For version 1 of the API the resource must be prefixed with `/api/v1`. A request for all devices would consist of a GET request (with the correct authentication headers) to
 
-    http://<flow-instance>/api/v1/devices
+    https://<flow-instance>/api/v1/devices
   
