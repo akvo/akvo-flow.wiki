@@ -21,7 +21,8 @@
 1. Install bundler
 1. Download and run the leiningen install script as described here: https://github.com/technomancy/leiningen#installation (version 2.6.1 or later)
 
-
+### Git configuration 
+1. Whitespace detection
    
 
 **Next:** [2. Setup a local development repository](Akvo-FLOW-repository-setup)
