@@ -1,8 +1,6 @@
-**About Akvo Flow** 
-* [Home] (https://github.com/akvo/akvo-flow/wiki)
+[**About Akvo Flow**] (https://github.com/akvo/akvo-flow/wiki)
 * [Roadmap] (https://trello.com/b/3GEROsfG/akvo-products-roadmap)
 * [Release Notes] (https://github.com/akvo/akvo-flow/blob/master/RELEASE_NOTES.md)
-
 
 **Akvo Flow API**
 * [API] (https://github.com/akvo/akvo-flow/wiki/Akvo-FLOW-API)
