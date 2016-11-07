@@ -8,7 +8,7 @@
 * [API] (https://github.com/akvo/akvo-flow/wiki/Akvo-FLOW-API)
 * [API examples] (https://github.com/akvo/akvo-flow-api-examples)
 
-**Developer Guide**
+[**Developer Guide**] (https://github.com/akvo/akvo-flow/wiki/Akvo-FLOW-developer-guide)
 
 **Regression Tests** 
 * [Basic Regression Testing] (https://github.com/akvo/akvo-flow/wiki/Flow-Basic-Regression-Testing)
