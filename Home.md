@@ -1,5 +1,9 @@
 # Welcome to the Akvo Flow GitHub Wiki!
 
+Home 
+About Akvo Flow
+Akvo Flow API 
+Developer Guide 
 
 Visit our Akvo FLOW [documentation page](http://flowsupport.akvo.org/) for documentation and topic-based help.
 
@@ -14,8 +18,3 @@ Here you can read up on our [release notes for the Flow dashboard] (https://gith
 [[Akvo FLOW developer guide]]
 
 [[Archive]]
-
-About Akvo Flow | User Support | Developer Documentation
-:---: | :---: | :---: | :---:
-[About Akvo Flow](http://akvo.org/products/akvoflow/#overview) [Release notes] () | [Akvo Flow Support](http://flowsupport.akvo.org/) |[Developer Documentation]
-An Introduction to Akvo Flow, its features and our services. | The Akvo Flow Support page with manual, tutorials and FAQs | | Detailed information about how to setup and contribute to Akvo Flow
