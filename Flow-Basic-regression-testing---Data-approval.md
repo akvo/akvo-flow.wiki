@@ -76,10 +76,10 @@ to be defined
 You will need to have a survey with a few data points. Data approval must be attached to the survey and the users must have already approved some of the points.
 
 1. In reports select a survey that does NOT have an approval group attached to it and export the raw data sheet
-2. Check in the sheet that there is NO column - data approval status 
-3. In reports select a survey that does have an approval group attached to it and some points are already approved in different steps > export the raw data sheet 
-4. Check in the sheet that there is a column - data approval status and the status is properly indicated per point  
-5. Clean up some data and change all the data approval statuses to 'approved' and via data cleaning import the sheet back 
-7. In Messages check that upload was successful
-8. Check that data was cleaned and uplated properly
-9. Make sure that the approval status did NOT change based on yoru data import
+1. Check in the sheet that there is NO column - data approval status 
+1. In reports select a survey that does have an approval group attached to it and some points are already approved in different steps > export the raw data sheet 
+1. Check in the sheet that there is a column - data approval status and the status is properly indicated per point  
+1. Clean up some data and change all the data approval statuses to 'approved' and via data cleaning import the sheet back 
+1. In Messages check that upload was successful
+1. Check that data was cleaned and uplated properly
+1. Make sure that the approval status did NOT change based on yoru data import
