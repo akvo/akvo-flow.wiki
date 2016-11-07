@@ -52,9 +52,7 @@ Make sure you have collected data for the surveys you have data approval enabled
 ### For ordered approval groups with user limitations 
 
 1. Log in with the user account who is assigned to step 2. In Monitoring subtab of the Data tab select your survey that has an ordered approval group and responsible users per steps assigned to it.
-
-1. The data points are shown on the list of points and for the Approval status they all have 1st step - pending
-
+1. The data points are shown on the list of points and for the Approval status they all have 1st step - pending.
 1. Open a data point, you cannot make any changes - you do not see the dropdown, comment box or submit for the 1st or any steps, not even step 2 that you are responsible for.
 1. Log out of the dashboard and log in with the test user account who is responsible for step 1. Select the survey in the Monitoring tab again. 
 1. Open a data point, you should now be able to change the point status for step 1 
