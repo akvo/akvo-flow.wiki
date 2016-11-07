@@ -1,4 +1,4 @@
-Welcome to the akvo-flow wiki!
+# Welcome to the Akvo Flow GitHub Wiki!
 
 
 Visit our Akvo FLOW [documentation page](http://flowsupport.akvo.org/) for documentation and topic-based help.
