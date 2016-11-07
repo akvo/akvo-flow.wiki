@@ -52,17 +52,29 @@ Make sure you have collected data for the surveys you have data approval enabled
 ### For ordered approval groups with user limitations 
 
 1. Log in with the user account who is assigned to step 2. In Monitoring subtab of the Data tab select your survey that has an ordered approval group and responsible users per steps assigned to it.
+
 1. The data points are shown on the list of points and for the Approval status they all have 1st step - pending.
+
 1. Open a data point, you cannot make any changes - you do not see the dropdown, comment box or submit for the 1st or any steps, not even step 2 that you are responsible for.
+
 1. Log out of the dashboard and log in with the test user account who is responsible for step 1. Select the survey in the Monitoring tab again. 
+
 1. Open a data point, you should now be able to change the point status for step 1 
+
 1. For the 1st data point make the status approved and add a comment > the status change, timestamp and user name are logged down. The 2nd step is now in status 'pending' but there is no submit nor comment box for you open to change it.
+
 1. For the 2nd data point change the status to 'pending'. Change is logged down, and the 1st step is still open while the 2nd step is still closed for editing
+
 1. For the 3rd data point change the status to 'rejected'. Change is logged down and no more changes can be made for this data point. 
+
 1. Log out of the dashboard and log in with the test user who is responsible for the 2nd step of the approval group.
+
 1. Select the survey in the Monitored tab and you should see the changed statuses for the 3 data points. 
+
 1. Open the point where the status is now in the 2nd step - pending. You cannot make any changes to the 1st step but only to the 2nd step. Approve the 2nd step. Now the status is in the 3rd step - pending, but you cannot edit it. 
+
 1. Open the point where the status is in the 1st step - pending. You cannot make changes to the step. 
+
 1. Open the point where the status is in the 1st step - rejected. You cannot make changes to the step. 
 
 ### For unordered approval groups with no user limitations 
