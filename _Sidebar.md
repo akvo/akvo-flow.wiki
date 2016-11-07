@@ -13,6 +13,6 @@
 * [Testing Data Approval] (https://github.com/akvo/akvo-flow/wiki/Flow-Basic-regression-testing---Data-approval) 
 
 **Archive**
-[Akvo FLOW version 1.0 technical overview wiki](http://code.google.com/p/fieldleveloperationswatch/wiki/TechnicalOverview) 
-[[FLOW technical specification]]
-[[Calabash testing]]
+* [Akvo FLOW version 1.0 technical overview wiki](http://code.google.com/p/fieldleveloperationswatch/wiki/TechnicalOverview) 
+* [[FLOW technical specification]]
+* [[Calabash testing]]
