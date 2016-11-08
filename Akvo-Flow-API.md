@@ -1,13 +1,12 @@
-# Akvo FLOW API
+# Akvo Flow API
 
-In order to enable third party applications to access the data gathered by Akvo FLOW we expose a simple **read only** HTTP API.
+In order to enable third party applications to access the data gathered by Akvo Flow we expose a simple **read only** HTTP API.
 
 ## Authentication
 
-Before an application can communicate with the Akvo FLOW API proper credentials are needed. The credentials consists of a pair of keys: one secret key and one access key. It is important to keep the secret key private, otherwise unauthorized access to the FLOW instance is a possibility. The credentials can created by a user with 'Admin' role in the FLOW dashboard.
+Before an application can communicate with the Akvo Flow API proper credentials are needed. The credentials consists of a pair of keys: one secret key and one access key. It is important to keep the secret key private, otherwise unauthorized access to the FLOW instance is a possibility. The credentials can created by a user with 'Admin' role in the FLOW dashboard.
 
-Authentication with the server is handled via [HMAC](http://en.wikipedia.org/wiki/Hash-based_message_authentication_code). A similar approach to authentication is used by [Amazon Web Services](http://docs.aws.amazon.com/AmazonS3/latest/dev/RESTAuthentication.html
-). The idea of HMAC authentication is that the client computes a signature based on the HTTP request with the secret key. The server can access the secret key given an access key and can therefore calculate a signature the same way as the client did. If the resulting signature is the same as the one which was sent by the client the server can be certain of the origin of the request and the client is assumed to be authenticated. 
+Authentication with the server is handled via [HMAC](http://en.wikipedia.org/wiki/Hash-based_message_authentication_code). A similar approach to authentication is used by [Amazon Web Services](http://docs.aws.amazon.com/AmazonS3/latest/dev/RESTAuthentication.html). The idea of HMAC authentication is that the client computes a signature based on the HTTP request with the secret key. The server can access the secret key given an access key and can therefore calculate a signature the same way as the client did. If the resulting signature is the same as the one which was sent by the client the server can be certain of the origin of the request and the client is assumed to be authenticated. 
 
 Three parts are needed to compute the signature:
  
