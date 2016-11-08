@@ -1,12 +1,14 @@
 [**About Akvo Flow**] (https://github.com/akvo/akvo-flow/wiki)
 * [Roadmap] (https://trello.com/b/3GEROsfG/akvo-products-roadmap)
+* [Planning] (https://waffle.io/akvo/akvo-flow)
 * [Release Notes] (https://github.com/akvo/akvo-flow/blob/master/RELEASE_NOTES.md)
 
 **Akvo Flow API**
 * [API] (https://github.com/akvo/akvo-flow/wiki/Akvo-FLOW-API)
 * [API examples] (https://github.com/akvo/akvo-flow-api-examples)
 
-[**Developer Guide**] (https://github.com/akvo/akvo-flow/wiki/Akvo-FLOW-developer-guide)
+**Developer Guides** 
+* [Developer Guide] (https://github.com/akvo/akvo-flow/wiki/Akvo-FLOW-developer-guide)
 
 **Regression Tests** 
 * [Basic Regression Testing] (https://github.com/akvo/akvo-flow/wiki/Flow-Basic-Regression-Testing)
