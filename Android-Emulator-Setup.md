@@ -1,4 +1,4 @@
-This page will describe the steps necessary to create an Android emulator to test a version of FLOW.
+This page will describe the steps necessary to create an Android emulator to test a version of Flow.
  
 ## General Steps to Complete
 
