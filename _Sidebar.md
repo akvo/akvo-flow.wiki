@@ -9,7 +9,7 @@
 
 **Developer Guides** 
 * [Developer Guide] (https://github.com/akvo/akvo-flow/wiki/Akvo-FLOW-developer-guide)
-* [Android emulator setup] (https://github.com/akvo/akvo-flow/wiki/Akvo-flow-emulator-setup)
+* [Android emulator setup] (https://github.com/akvo/akvo-flow/wiki/Android-Emulator-Setup)
 * [Data connection] (https://github.com/akvo/akvo-flow/wiki/Akvo-flow-data-connection)
 * [Export/Import data] (https://github.com/akvo/akvo-flow/wiki/Akvo-FLOW-export-import-data)
 
