@@ -1,4 +1,4 @@
-The FLOW system consists of a visual javascript frontend, which connects through REST calls to a data server. There are two ways to use a data server:
+The Flow system consists of a visual javascript frontend, which connects through REST calls to a data server. There are two ways to use a data server:
 
 1. Run the data server locally using Eclipse and the Google App Engine plugin
 1. Run the data server on Google App Engine
