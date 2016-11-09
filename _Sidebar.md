@@ -8,8 +8,15 @@
 * [API examples] (https://github.com/akvo/akvo-flow-api-examples)
 
 **Developer Guides** 
-* [Developer Guide] (https://github.com/akvo/akvo-flow/wiki/Akvo-FLOW-developer-guide)
+* [Development tools] (https://github.com/akvo/akvo-flow/wiki/Development-Tools)
+* [Local Development Repository Setup]
 * [Android emulator setup] (https://github.com/akvo/akvo-flow/wiki/Android-Emulator-Setup)
+* [Building and Running Flow locally] (https://github.com/akvo/akvo-flow/wiki/Building-and-running-Flow-locally)
+* [Creating New Dashboard Instances]
+* [Disabling Dashboard Instances]
+* [Adding Translations to Dashboards] (https://github.com/akvo/akvo-flow/wiki/Adding-Translations-to-Dashboards)
+
+**Technical Specification**
 * [Data connection] (https://github.com/akvo/akvo-flow/wiki/Akvo-flow-data-connection)
 * [Export/Import data] (https://github.com/akvo/akvo-flow/wiki/Akvo-FLOW-export-import-data)
 * [Retrieving] (https://github.com/akvo/akvo-flow/wiki/Retrieving)
