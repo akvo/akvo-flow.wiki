@@ -12,6 +12,7 @@
 * [Android emulator setup] (https://github.com/akvo/akvo-flow/wiki/Android-Emulator-Setup)
 * [Data connection] (https://github.com/akvo/akvo-flow/wiki/Akvo-flow-data-connection)
 * [Export/Import data] (https://github.com/akvo/akvo-flow/wiki/Akvo-FLOW-export-import-data)
+* [Retrieving] (https://github.com/akvo/akvo-flow/wiki/Retrieving)
 
 **Regression Tests** 
 * [Basic Regression Testing] (https://github.com/akvo/akvo-flow/wiki/Flow-Basic-Regression-Testing)
