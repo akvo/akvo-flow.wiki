@@ -7,7 +7,7 @@ To learn more about Akvo Flow, its features and the services we provide around o
 
 We work on Akvo Flow in three repositories at this moment: 
 - [Akvo Flow] (https://github.com/akvo/akvo-flow)
-- [Akvo Flow mobile for the Android app] (https://github.com/akvo/akvo-flow-mobile)
+- [Akvo Flow mobile] (https://github.com/akvo/akvo-flow-mobile) for the Android app
 - [Akvo Flow services] (https://github.com/akvo/akvo-flow-services) for an external service that runs our data export 
 
 # Get in touch 
