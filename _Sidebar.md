@@ -22,7 +22,7 @@
 * [Retrieving] (https://github.com/akvo/akvo-flow/wiki/Retrieving)
 
 **Regression Tests** 
-* [Basic Regression Testing] (https://github.com/akvo/akvo-flow/wiki/Flow-Basic-Regression-Testing)
+* [Basic Regression Testing] (https://github.com/akvo/akvo-flow/wiki/Basic-Regression-Testing)
 * [Testing Data Approval] (https://github.com/akvo/akvo-flow/wiki/Flow-Basic-regression-testing---Data-approval) 
 
 [**Archive**] (https://github.com/akvo/akvo-flow/wiki/Archive)
