@@ -2,7 +2,7 @@
 
 2. Install google web toolkit SDK version 2.5.1
 http://www.gwtproject.org/versions.html
-links may be broken, here it is:
+link may be broken, here it is:
 https://storage.googleapis.com/gwt-releases/gwt-2.8.0.zip
 
 3. Follow instructions here:
