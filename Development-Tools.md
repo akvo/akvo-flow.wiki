@@ -24,5 +24,6 @@
 ### Git configuration 
 1. Whitespace detection
    
-
+### IntelliJ
+For using intelliJ instead of eclipse, please follow `[these instructions](https://github.com/akvo/akvo-flow/wiki/Setup-your-development-environment-with-Intellij)`.
 **Next:** [2. Setup a local development repository](Akvo-FLOW-repository-setup)
