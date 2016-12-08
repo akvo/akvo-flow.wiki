@@ -34,7 +34,7 @@ un-select all the libraries
  * war/WEB_INFO/lib
  * gwtlibs
 
-10. Press F4 on project name. You will see ** Problems** in the problems section, use intellij tool to fix them by adding all the libs to the artifact.
+10. Press F4 on project name. You will see **Problems** in the problems section, use intellij tool to fix them by adding all the libs to the artifact.
 
 At this point if you press rebuild the project it should compile without errors.
 
