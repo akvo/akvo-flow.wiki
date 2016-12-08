@@ -38,7 +38,7 @@ un-select all the libraries
 
 At this point if you press rebuild the project it should compile without errors.
 
-10. Press Run ->  Edit configuration
+11. Press Run ->  Edit configuration
 Add, Google App Engine development server, give it a name.
 
 In open browser replace http://localhost:8080 by http://localhost:8888/_ah/admin
