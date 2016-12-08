@@ -14,7 +14,7 @@ chose an option [here](https://confluence.jetbrains.com/display/IDEADEV/EAP).
    You still need to download and install 
      * the cloud SDK https://cloud.google.com/sdk/docs/
             run `gcloud components install app-engine-java`
-     * and the App Engine SDK for java: https://cloud.google.com/appengine/docs/java/download
+     * the App Engine SDK for java https://cloud.google.com/appengine/docs/java/download
 
 4. Once the project cloned: create and configue GAE/build.properties
 5. Create and configure GAE/war/WEB-INFO/appengine-web.xml
