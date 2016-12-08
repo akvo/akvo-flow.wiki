@@ -13,6 +13,7 @@ chose an option [here](https://confluence.jetbrains.com/display/IDEADEV/EAP).
 
    You still need to download and install 
      * the cloud SDK https://cloud.google.com/sdk/docs/
+
             run `gcloud components install app-engine-java`
      * the App Engine SDK for java https://cloud.google.com/appengine/docs/java/download
 
