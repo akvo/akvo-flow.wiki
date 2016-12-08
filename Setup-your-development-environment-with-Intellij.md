@@ -34,19 +34,18 @@ un-select all the libraries
  * war/WEB_INFO/lib
  * gwtlibs
 
-10. Press F4 on project name. You will see Problems in the problems section, use intellij tool to fix them by adding all the libs to the artifact
+10. Press F4 on project name. You will see** Problems** in the problems section, use intellij tool to fix them by adding all the libs to the artifact.
 
 At this point if you press rebuild the project it should compile without errors.
 
 10. Press Run ->  Edit configuration
-Add, Google App Engine development server, give it a name
+Add, Google App Engine development server, give it a name.
 
 In open browser replace http://localhost:8080 by http://localhost:8888/_ah/admin
 
 Go to Startup/Connection tab
 
-for startup script unselect use default
-select start.sh for start script
+for startup script un-select use default and select start.sh for start script
 Accept and Save
 
 Press run
