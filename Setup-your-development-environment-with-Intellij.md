@@ -9,7 +9,7 @@ https://storage.googleapis.com/gwt-releases/gwt-2.8.0.zip
 https://cloud.google.com/appengine/docs/java/tools/setting-up-intellij
 and setup intelliJ. The community edition does not work so you have to use the Ultimate paid version (there is a free trial).
 I used the Early Access Program:
-chose an option [here](https://confluence.jetbrains.com/display/IDEADEV/EAP)
+chose an option [here](https://confluence.jetbrains.com/display/IDEADEV/EAP).
 
 You still need to download and install 
 * the cloud SDK https://cloud.google.com/sdk/docs/
