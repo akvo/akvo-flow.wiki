@@ -53,5 +53,6 @@ un-select all the libraries
     You should sucessfully be able to go to http://localhost:8888/_ah/admin
 
 13. Code formatting
-Use this link to import eclipse code formatting file: Config/ide/eclipse/eclipse-preferences.xml
-https://blog.jetbrains.com/idea/2014/01/intellij-idea-13-importing-code-formatter-settings-from-eclipse/
+
+    Use this link to import eclipse code formatting file: `Config/ide/eclipse/eclipse-preferences.xml`
+[https://blog.jetbrains.com/idea/2014/01/intellij-idea-13-importing-code-formatter-settings-from-eclipse/](https://blog.jetbrains.com/idea/2014/01/intellij-idea-13-importing-code-formatter-settings-from-eclipse/)
