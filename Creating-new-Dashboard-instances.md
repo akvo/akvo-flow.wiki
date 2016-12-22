@@ -1,7 +1,7 @@
 Follow these steps to create a new Dashboard instance:
 
 ### Create the new project on Google Cloud Console
-1. Open https://console.cloud.google.com/projectselector/appengine/ and login using the credentials for instance administration ad*****@akvo.org
+1. Open https://console.cloud.google.com/projectselector/appengine/ and login using the credentials for instance administration `ad*****@akvo.org`
 1. This should take you to the **App Engine > Dashboard** page
 1. Click the **Create a project** button
 1. Enter the **Project name** in the format **akvoflow-x** (where x is a sequentially increasing instance number) and click the **CREATE** button, which will create the project after a short wait.  Note that this is only a project folder and the App Engine app will need to be created separately as below (as of 1 Dec 2016 Google separated the App Engine app setup from the project folder creation).  You can see the progress by clicking the **Notifications** icon (the bell) in the top right part of the blue header banner.
@@ -15,7 +15,7 @@ Follow these steps to create a new Dashboard instance:
 ### Add GAE admin users
 1. Click the menu icon in the top left corner of the screen and select **IAM & Admin** from the list of options
 1. Click the **ADD** button to open the **Add members** panel
-1. Enter the reports*****@akvoflow.org account, which is used by the reporting services component.  For the permissions select **Project > Editor**, **Project > Browser**, **App Engine Admin** and **Logging > Viewer** and click the **ADD** button on the panel to save the user permissions.
+1. Enter the `rep*****@akvoflow.org` account, which is used by the reporting services component.  For the permissions select **Project > Editor**, **Project > Browser**, **App Engine Admin** and **Logging > Viewer** and click the **ADD** button on the panel to save the user permissions.
 1. Enter the email addresses for any Dev Team members who require GAE access to the App Engine console for performing deployments and any instance admin. (Note that this access is not the same as "super admin access", which is only for Partner team and partner organisation admins, as setup below).
 1. The permissions list is constantly being updated, but add any relevant looking admin permissions (App Engine Admin, Project Editor, Storage Admin etc etc)
 
