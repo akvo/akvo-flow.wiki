@@ -43,13 +43,22 @@ Follow these steps to create a new Dashboard instance:
 1. Ensure that the `rep****@akvoflow.org` account is now listed -- if not, the Flow report generation and processing will not function!
 1. Close that browser tab and return to the tab signed-in as the `ad***@akvo.org` account or select that account from the user account icon in the top right of the blue header banner again.
 
-### Setup the custom domain
+### Setup the custom subdomain and enable SSL
+1. As part of the new dashboard request there should be a custom domain specified, e.g. **organisation.akvoflow.org**.
 1. Navigate to the **App Engine > Settings** section again.
 1. Select the **Custom domains** tab and click the **Add a custom domain** button.
-1. As part of the new dashboard request there should be a custom domain specified. Click "Add a custom domain", choose "akvoflow.org" from the drop down, and click "Continue". Enter the domain from the setup request in the text field (should be something like x.akvoflow.org). Currently this screen incorrectly assumes you want www.akvoflow.org and akvoflow.org to point to this new instance also. To workaround this, click the x beside each extra domain before clicking "Save mappings". Then click "done" on the next screen.
-1. After setting up the custom domain, select the "SSL Certificates" tab, from here choose "2018.akvoflow.org", and finally select the custom domain you just configured and click "Save"
+1. Select **akvoflow.org** from the list of domains and click the **Continue** button.
+1. Next, delete both the automatically generated mappings for **www.akvoflow.org** and **akvoflow.org** -- these must not be used as we already have them configured elsewhere in our DNS records with Loopia and PointHQ.
+1. Enter the domain from the setup request in the subdomain mapping text field, e.g. **organisation.akvoflow.org** and click the **Save mappings** button.
+1. Only that subdomain mapping should now be listed along with a green tick in the **Status** column.
+1. Click the **Continue** button and some sample DNS record details will then be displayed.
+1. Click the **Done** button at the end of that section to complete the subdomain configuration.
+1. You should then be returned to the **Custom domains** list and the subdomain should be listed with the **Data** field having **ghs.googlehosted.com** if correctly configured.
+1. Select the **SSL Certificates** tab and click on the **2018.akvoflow.org** link.
+1. Tick the custom subdomain you just configured above click the **Save** button.
+1. Select the **Custom domains** tab again and ensure that the **SSL support** field displays the configured **2018.akvoflow.org** certificate as expected.
 
-### Configure CNAME in PointHQ and Loopia
+### Configure subdomain CNAME in PointHQ and Loopia DNS providers
 After setting up the custom domain in the google cloud console we also need to set up an entry in PointHQ
 
 1. Login at https://pointhq.com/login/ - if you do not yet have an account please contact Lynn or another administrator to request one
