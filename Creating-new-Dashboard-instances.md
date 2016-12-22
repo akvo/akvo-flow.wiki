@@ -10,7 +10,7 @@ Follow these steps to create a new Dashboard instance:
 1. The application **Location** selection page is then displayed -- select **europe-west** from the list and click the **Next** button
 1. You should now see a **Preparing your App Engine services...** message and you can view progress in the **Notifications** section as before.
 1. When this is done, the **Notifications** list should have a step for the project creation with the selected **akvoflow-x** name and another step for the App Engine app creation with the selected location.
-1. The setup process now display a tutorial for deploying App Engine apps but this can be cancelled as we'll deploy via a scripted GAE deployment process below.
+1. The setup process will now display a tutorial for deploying App Engine apps but this can be cancelled as we'll deploy via a scripted GAE deployment process below.
 
 ### Add GAE admin users
 1. Click the menu icon in the top left corner of the screen and select **IAM & Admin** from the list of options
