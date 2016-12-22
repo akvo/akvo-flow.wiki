@@ -12,11 +12,14 @@ Follow these steps to create a new Dashboard instance:
 1. When this is done, the **Notifications** list should have a step for the project creation with the selected **akvoflow-x** name and another step for the App Engine app creation with the selected location.
 1. The setup process now display a tutorial for deploying App Engine apps but this can be cancelled as we'll deploy via a scripted GAE deployment process below.
 
-### Add Admin users & Service Account
-1. Once the project has been successfully created you should be taken to the dashboard for it (if not select the one you just created from the all projects list)
-1. Click the menu icon in the top left corner of the screen and select "IAM & Admin" from the list of options
-1. Click "ADD MEMBER" and enter the email addresses of all people who require admin access to the dashboard. This includes people who will be performing deployments etc. Make sure the reports@ak***.org account is also present
+### Add GAE admin users
+1. Click the menu icon in the top left corner of the screen and select **IAM & Admin** from the list of options
+1. Click the **ADD** button to open the **Add members** panel
+1. Enter the ** reports@ak***.org ** account, which is used by the reporting services component.  For the permissions select **Project > Editor**, **Project > Browser**, **App Engine Admin** and **Logging > Viewer** and click the **ADD** button on the panel to save the user permissions.
+1. Enter the email addresses for any Dev Team members who require GAE access to the App Engine console for performing deployments and any instance admin. (Note that this access is not the same as "super admin access", which is only for Partner team and partner organisation admins, as setup below).
 1. The permissions list is constantly being updated, but add any relevant looking admin permissions (App Engine Admin, Project Editor, Storage Admin etc etc)
+
+### Create the Service Account
 1. Once these have all been added, click "Service accounts" from the side menu on the IAM & Admin panel
 1. Click "CREATE SERVICE ACCOUNT" and enter a name in the format sa-akvoflow-x (where x is the same instance number you used when creating the project)
 1. For the **Role** select **Project > Editor**
