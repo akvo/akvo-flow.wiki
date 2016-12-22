@@ -15,7 +15,7 @@ Follow these steps to create a new Dashboard instance:
 ### Add GAE admin users
 1. Click the menu icon in the top left corner of the screen and select **IAM & Admin** from the list of options
 1. Click the **ADD** button to open the **Add members** panel
-1. Enter the `rep*****@akvoflow.org` account, which is used by the reporting services component.  For the permissions select **Project > Editor**, **Project > Browser**, **App Engine Admin** and **Logging > Viewer** and click the **ADD** button on the panel to save the user permissions.
+1. Enter the `rep****@akvoflow.org` account, which is used by the reporting services component.  For the permissions select **Project > Editor**, **Project > Browser**, **App Engine Admin** and **Logging > Viewer** and click the **ADD** button on the panel to save the user permissions.
 1. Enter the email addresses for any Dev Team members who require GAE access to the App Engine console for performing deployments and any instance admin. (Note that this access is not the same as "super admin access", which is only for Partner team and partner organisation admins, as setup below).
 1. The permissions list is constantly being updated, but add any relevant looking admin permissions (App Engine Admin, Project Editor, Storage Admin etc etc)
 
@@ -32,7 +32,7 @@ Follow these steps to create a new Dashboard instance:
 1. After saving the spending limit amount you should be taken back to the first screen, click "Custom domains"
 1. As part of the new dashboard request there should be a custom domain specified. Click "Add a custom domain", choose "akvoflow.org" from the drop down, and click "Continue". Enter the domain from the setup request in the text field (should be something like x.akvoflow.org). Currently this screen incorrectly assumes you want www.akvoflow.org and akvoflow.org to point to this new instance also. To workaround this, click the x beside each extra domain before clicking "Save mappings". Then click "done" on the next screen.
 1. After setting up the custom domain, select the "SSL Certificates" tab, from here choose "2018.akvoflow.org", and finally select the custom domain you just configured and click "Save"
-1. This next step has only recently become a requirement and might not be required if they change it again. After performing the above steps, sign out of the ad\*\*\*\*@akvo.org account and sign in with reports@ak\*\*\*.org account. Navigate to the same App Engine settings page, click to Edit, then click to add reports@ak***.org as an "Email API authorized sender". This section seems somewhat bugged and you have to click the save option up to three times for it to actually register.
+1. This next step has only recently become a requirement and might not be required if they change it again. After performing the above steps, sign out of the `ad***@akvo.org` account and sign in with `rep****@akvoflow.org` account. Navigate to the same App Engine settings page, click to Edit, then click to add `rep****@akvoflow.org` as an "Email API authorized sender". This section seems somewhat bugged and you have to click the save option up to three times for it to actually register.
 
 ### Configure CNAME in PointHQ and Loopia
 After setting up the custom domain in the google cloud console we also need to set up an entry in PointHQ
@@ -123,6 +123,6 @@ Problems I occasionally see:
 * Initial deployment fails due to index creation errors - attempting to redeploy will fix this
 * Bucket policy not added correctly which causes the backup task to fail - log in to aws and check it is configured correctly 
 * Config file not correct - compare with older versions to make sure all elements are present
-* Bootstrap files no longer sending - check that reports@ak***.org has been adding as an "Email API authorized sender" on the App Engine > Settings screen
+* Bootstrap files no longer sending - check that the `rep****@akvoflow.org` has been adding as an "Email API authorized sender" on the App Engine > Settings screen
 * The services reload events can be checked at https://github.com/akvo/akvo-flow-server-config/settings/hooks
 
