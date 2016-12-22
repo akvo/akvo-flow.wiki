@@ -58,14 +58,28 @@ Follow these steps to create a new Dashboard instance:
 1. Tick the custom subdomain you just configured above click the **Save** button.
 1. Select the **Custom domains** tab again and ensure that the **SSL support** field displays the configured **2018.akvoflow.org** certificate as expected.
 
-### Configure subdomain CNAME in PointHQ and Loopia DNS providers
-After setting up the custom domain in the google cloud console we also need to set up an entry in PointHQ
+### Add subdomain DNS records
+We now need to direct our DNS providers to Google's App Engine infrastructure with the following configuration:
 
-1. Login at https://pointhq.com/login/ - if you do not yet have an account please contact Lynn or another administrator to request one
-1. Select akvoflow.org from the domain list
-1. Click "Add record"
-1. Change the "Record type" to "CNAME", enter the required custom domain in the x.akvoflow.org text box, set the host name to ghs.googlehosted.com. (note the period at the end!), and leave the default TTL value, then click "Add record"
-1. Login at https://www.loopia.com/login/ and add the same CNAME details.
+1. Login at https://pointhq.com/login/ (contact Lynn or another administrator to request an account if necessary).
+1. Select **akvoflow.org** from the list of Akvo domains.
+1. Click the **Add record** button just below the chart.
+1. Set the following DNS values:
+   * Record type: **CNAME**
+   * Name: the custom subdomain configured in the previous section (e.g. **organisation.akvoflow.org**)
+   * Hostname: **ghs.googlehosted.com.** (note the period at the end!)
+   * TTL: 3600
+1. Click the **Add record** button and check that the new subdomain is now displayed in the list.
+1. Login at https://www.loopia.com/login/ (contact Lynn for the account details).
+1. Under the list of **Domain names** click **Show all** and select the **akvoflow.org** domain.
+1. Scroll down the page to the **Additional settings for akvoflow.org** and click the **DNS editor** button.
+1. Click the **Add subdomain** button below the warning box.
+1. Set the DNS values as above:
+   * Subdomain: e.g. **organisation.akvoflow.org**
+   * Type: **CNAME**
+   * TTL: 3600
+   * Data: **ghs.googlehosted.com.** (note the period at the end!)
+1. Click the **Add** button and check that the new subdomain is now displayed in the list.
 
 ### Getting the Amazon S3 keys
 1. Go to the Amazon [AWS Console for S3](https://console.aws.amazon.com/s3).
