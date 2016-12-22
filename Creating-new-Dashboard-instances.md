@@ -68,7 +68,7 @@ We now need to direct our DNS providers to Google's App Engine infrastructure wi
    * Record type: **CNAME**
    * Name: the custom subdomain configured in the previous section (e.g. **organisation.akvoflow.org**)
    * Hostname: **ghs.googlehosted.com.** (note the period at the end!)
-   * TTL: 3600
+   * TTL: **3600**
 1. Click the **Add record** button and check that the new subdomain is now displayed in the list.
 1. Login at https://www.loopia.com/login/ (contact Lynn for the account details).
 1. Under the list of **Domain names** click **Show all** and select the **akvoflow.org** domain.
@@ -77,16 +77,9 @@ We now need to direct our DNS providers to Google's App Engine infrastructure wi
 1. Set the DNS values as above:
    * Subdomain: e.g. **organisation.akvoflow.org**
    * Type: **CNAME**
-   * TTL: 3600
+   * TTL: **3600**
    * Data: **ghs.googlehosted.com.** (note the period at the end!)
 1. Click the **Add** button and check that the new subdomain is now displayed in the list.
-
-### Getting the Amazon S3 keys
-1. Go to the Amazon [AWS Console for S3](https://console.aws.amazon.com/s3).
-1. Login with the Akvo Foundation account (ak****ing@gmail.com) or the InstanceCreator account
-1. Click on your user name in the top right, and select **Security Credentials**.
-1. Copy the value for **Access Key ID**, which will become the **awsIdentifier** below.
-1. Copy the value for **Secret Access Key**, which will become the **awsSecretKey** below. You need to click "Show" for the key to be displayed.
 
 ### Create config files
 1. Checkout the latest released version https://github.com/akvo/akvo-flow/tags
