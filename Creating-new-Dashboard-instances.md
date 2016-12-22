@@ -1,7 +1,7 @@
 Follow these steps to create a new Dashboard instance:
 
 ### Create the new project on Google Cloud Console
-1. Open https://console.cloud.google.com/projectselector/appengine/ and login using the credentials for instance administration `ad*****@akvo.org`
+1. Open https://console.cloud.google.com/projectselector/appengine/ and login using the credentials for instance administration `ad***@akvo.org`
 1. This should take you to the **App Engine > Dashboard** page
 1. Click the **Create a project** button
 1. Enter the **Project name** in the format **akvoflow-x** (where x is a sequentially increasing instance number) and click the **CREATE** button, which will create the project after a short wait.  Note that this is only a project folder and the App Engine app will need to be created separately as below (as of 1 Dec 2016 Google separated the App Engine app setup from the project folder creation).  You can see the progress by clicking the **Notifications** icon (the bell) in the top right part of the blue header banner.
