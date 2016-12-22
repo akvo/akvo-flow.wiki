@@ -16,8 +16,11 @@ Follow these steps to create a new Dashboard instance:
 1. Click the menu icon in the top left corner of the screen and select **IAM & Admin** from the list of options
 1. Click the **ADD** button to open the **Add members** panel
 1. Enter the `rep****@akvoflow.org` account, which is used by the reporting services component.  For the permissions select **Project > Editor**, **Project > Browser**, **App Engine Admin** and **Logging > Viewer** and click the **ADD** button on the panel to save the user permissions.
-1. Enter the email addresses for any Dev Team members who require GAE access to the App Engine console for performing deployments and any instance admin. (Note that this access is not the same as "super admin access", which is only for Partner team and partner organisation admins, as setup below).
-1. The permissions list is constantly being updated, but add any relevant looking admin permissions (App Engine Admin, Project Editor, Storage Admin etc etc)
+1. The created user account should now be displayed in the **IAM** list of members.
+1. Repeat the **Add members** steps to enter the email addresses and permissions for any Dev Team members who require GAE access to the App Engine console for performing deployments, support tasks and any other instance admin. (Note that this access is not the same as "super admin access", which is only for Partner team and partner organisation admins, as setup below).
+1. The permissions list is constantly being updated but the following permissions are usually sufficient:
+   * For support tasks, select the **Project > Editor** permission, which is normally sufficient for most support duties (any others can be added later, like **Logging > Private Logs Viewer** for example)
+   * For app deployers, select the **Project > Editor**, **Project > Browser**, **App Engine Admin**, **App Engine Deployer** and **Logging > Viewer** permissions
 
 ### Create the Service Account
 1. Once these have all been added, click "Service accounts" from the side menu on the IAM & Admin panel
