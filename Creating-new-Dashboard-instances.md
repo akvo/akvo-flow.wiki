@@ -48,7 +48,7 @@ Follow these steps to create a new Dashboard instance:
 1. Navigate to the **App Engine > Settings** section again.
 1. Select the **Custom domains** tab and click the **Add a custom domain** button.
 1. Select **akvoflow.org** from the list of domains and click the **Continue** button.
-1. Next, delete both the automatically generated mappings for `www.akvoflow.org` and `akvoflow.org` -- these must not be used as we already have them configured elsewhere in our DNS records with Loopia and PointHQ.
+1. Next, delete both the automatically generated mappings for `www.akvoflow.org` and `akvoflow.org` (click the X next to each of them).  These **must not be used** as we already have them configured elsewhere in our DNS records with Loopia and PointHQ.
 1. Enter the domain from the setup request in the subdomain mapping text field, e.g. **organisation.akvoflow.org** and click the **Save mappings** button.
 1. Only that subdomain mapping should now be listed along with a green tick in the **Status** column.
 1. Click the **Continue** button and some sample DNS record details will then be displayed.
