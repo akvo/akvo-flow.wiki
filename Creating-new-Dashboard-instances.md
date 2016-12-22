@@ -1,10 +1,16 @@
 Follow these steps to create a new Dashboard instance:
 
 ### Create the new project on Google Cloud Console
-1. Log in to https://console.cloud.google.com/iam-admin/projects using the credentials for instance administration ad*****@akvo.org
-1. Click "Create Project"
-1. Fill in the name for the project - note that we use the format akvoflow-x (where x is a sequentially increasing instance number)
-1. Click "Show advanced options..." and change the App Engine location to "europe-west"
+1. Open https://console.cloud.google.com/projectselector/appengine/ and login using the credentials for instance administration ad*****@akvo.org
+1. This should take you to the **App Engine > Dashboard** page
+1. Click the **Create a project** button
+1. Enter the **Project name** in the format **akvoflow-x** (where x is a sequentially increasing instance number) and click the **CREATE** button, which will create the project after a short wait.  Note that this is only a project folder and the App Engine app will need to be created separately as below (as of 1 Dec 2016 Google separated the App Engine app setup from the project folder creation).  You can see the progress by clicking the **Notifications** icon (the bell) in the top right part of the blue header banner.
+1. You should then see a **Welcome to App Engine** page
+1. In the **Your first app** panel expand the **Select a language** section and click **Java**
+1. The application **Location** selection page is then displayed -- select **europe-west** from the list and click the **Next** button
+1. You should now see a **Preparing your App Engine services...** message and you can view progress in the **Notifications** section as before.
+1. When this is done, the **Notifications** list should have a step for the project creation with the selected **akvoflow-x** name and another step for the App Engine app creation with the selected location.
+1. The setup process now display a tutorial for deploying App Engine apps but this can be cancelled as we'll deploy via a scripted GAE deployment process below.
 
 ### Add Admin users & Service Account
 1. Once the project has been successfully created you should be taken to the dashboard for it (if not select the one you just created from the all projects list)
