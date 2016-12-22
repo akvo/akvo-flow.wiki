@@ -1,20 +1,20 @@
 Follow these steps to create a new Dashboard instance:
 
 ### Create the new project on Google Cloud Console
-1. Open https://console.cloud.google.com/projectselector/appengine/ and login using the credentials for instance administration `ad***@akvo.org`
-1. This should take you to the **App Engine > Dashboard** page
-1. Click the **Create a project** button
+1. Open https://console.cloud.google.com/projectselector/appengine/ and login using the credentials for instance administration `ad***@akvo.org`.
+1. This should take you to the **App Engine > Dashboard** page.
+1. Click the **Create a project** button.
 1. Enter the **Project name** in the format **akvoflow-x** (where x is a sequentially increasing instance number) and click the **CREATE** button, which will create the project after a short wait.  Note that this is only a project folder and the App Engine app will need to be created separately as below (as of 1 Dec 2016 Google separated the App Engine app setup from the project folder creation).  You can see the progress by clicking the **Notifications** icon (the bell) in the top right part of the blue header banner.
-1. You should then see a **Welcome to App Engine** page
-1. In the **Your first app** panel expand the **Select a language** section and click **Java**
-1. The application **Location** selection page is then displayed -- select **europe-west** from the list and click the **Next** button
+1. You should then see a **Welcome to App Engine** page.
+1. In the **Your first app** panel expand the **Select a language** section and click **Java**.
+1. The application **Location** selection page is then displayed -- select **europe-west** from the list and click the **Next** button.
 1. You should now see a **Preparing your App Engine services...** message and you can view progress in the **Notifications** section as before.
 1. When this is done, the **Notifications** list should have a step for the project creation with the selected **akvoflow-x** name and another step for the App Engine app creation with the selected location.
 1. The setup process will now display a tutorial for deploying App Engine apps but this can be cancelled as we'll deploy via a scripted GAE deployment process below.
 
 ### Add GAE admin users
-1. Click the menu icon in the top left corner of the screen and select **IAM & Admin** from the list of options
-1. Click the **ADD** button to open the **Add members** panel
+1. Click the menu icon in the top left corner of the screen and select **IAM & Admin** from the list of options.
+1. Click the **ADD** button to open the **Add members** panel.
 1. Enter the `rep****@akvoflow.org` account, which is used by the reporting services component.  For the permissions select **Project > Editor**, **Project > Browser**, **App Engine Admin** and **Logging > Viewer** and click the **ADD** button on the panel to save the user permissions.
 1. The created user account should now be displayed in the **IAM** list of members.
 1. Repeat the **Add members** steps to enter the email addresses and permissions for any Dev Team members who require GAE access to the App Engine console for performing deployments, support tasks and any other instance admin. (Note that this access is not the same as "super admin access", which is only for Partner team and partner organisation admins, as setup below).
@@ -23,21 +23,31 @@ Follow these steps to create a new Dashboard instance:
    * For app deployers, select the **Project > Editor**, **Project > Browser**, **App Engine Admin**, **App Engine Deployer** and **Logging > Viewer** permissions
 
 ### Create the Service Account
-1. Select the **IAM & Admin > Service accounts** section from the side menu
-1. Click the **CREATE SERVICE ACCOUNT** button and enter a service account name in the format of **sa-akvoflow-x** (where x is the same instance number you used when creating the project)
-1. For the **Role** select **Project > Editor**
-1. Select the **Furnish a new private key** option and choose **P12** as the **Key type** then click the **CREATE** button
+1. Select the **IAM & Admin > Service accounts** section from the Products & Services side menu.
+1. Click the **CREATE SERVICE ACCOUNT** button and enter a service account name in the format of **sa-akvoflow-x** (where x is the same instance number you used when creating the project).
+1. For the **Role** select **Project > Editor**.
+1. Select the **Furnish a new private key** option and choose **P12** as the **Key type** then click the **CREATE** button.
 1. Ensure that the generated **P12** file is **saved** to a local folder.  Rename the file to match the project name (i.e. **akvoflow-x.p12**)
-1. Create a new project folder in your local copy of the **akvo-flow-server-config** repository and name the folder **akvoflow-x** to match the project name
+1. Create a new project folder in your local copy of the **akvo-flow-server-config** repository and name the folder **akvoflow-x** to match the project name.
 1. Move the P12 file to this new project folder.  More dashboard config files will be added in further steps below.
 
-### App Engine Settings
-1. After adding the users & service accounts, click the menu icon in the top left corner, select "App Engine" from the list, then select "Settings"
-1. The first list of settings that appear should have an "Edit" button at the top, click this and then set a "Daily spending limit" of $10 to ensure no massive overspending via the API or something else unexpected
-1. After saving the spending limit amount you should be taken back to the first screen, click "Custom domains"
+### App Engine application settings
+1. After adding the admin user and service accounts, click the menu icon in the top left corner and select the **App Engine** section then select the **Settings** subsection.
+1. In the **Application settings** tab click the **Edit** button and set a **Daily spending limit** of **USD $10** to ensure no massive overspending for new dashboard instances.  Click the **Save** button.
+1. To set the **Email API authorized senders** we need to login as the user being added due to GAE security restrictions.
+1. Click the user account icon in the top right part of the blue header bar and sign in with `rep****@akvoflow.org` account or click the **Add account** button if it's not listed.
+1. The **Dashboard Home** page will be displayed for the last viewed project with the `rep****@akvoflow.org` account.  Select the newly created **akvoflow-x** project from the project selector next to the **Google Cloud Platform** heading.
+1. Navigate to the **App Engine > Settings** section again.
+1. Click the **Edit** button in the **Application settings** tab as before.
+1. Enter the `rep****@akvoflow.org` account in the **Email API authorized senders** list and press the **Enter key** and then also the **Save** button. (The UI can sometimes not save the sender email if the Enter key isn't pressed...)  You should see a **Saving settings** alert in the botton left.
+1. Ensure that the `rep****@akvoflow.org` account is now listed -- if not, the Flow report generation and processing will not function!
+1. Close that browser tab and return to the tab signed-in as the `ad***@akvo.org` account or select that account from the user account icon in the top right of the blue header banner again.
+
+### Setup the custom domain
+1. Navigate to the **App Engine > Settings** section again.
+1. Select the **Custom domains** tab and click the **Add a custom domain** button.
 1. As part of the new dashboard request there should be a custom domain specified. Click "Add a custom domain", choose "akvoflow.org" from the drop down, and click "Continue". Enter the domain from the setup request in the text field (should be something like x.akvoflow.org). Currently this screen incorrectly assumes you want www.akvoflow.org and akvoflow.org to point to this new instance also. To workaround this, click the x beside each extra domain before clicking "Save mappings". Then click "done" on the next screen.
 1. After setting up the custom domain, select the "SSL Certificates" tab, from here choose "2018.akvoflow.org", and finally select the custom domain you just configured and click "Save"
-1. This next step has only recently become a requirement and might not be required if they change it again. After performing the above steps, sign out of the `ad***@akvo.org` account and sign in with `rep****@akvoflow.org` account. Navigate to the same App Engine settings page, click to Edit, then click to add `rep****@akvoflow.org` as an "Email API authorized sender". This section seems somewhat bugged and you have to click the save option up to three times for it to actually register.
 
 ### Configure CNAME in PointHQ and Loopia
 After setting up the custom domain in the google cloud console we also need to set up an entry in PointHQ
