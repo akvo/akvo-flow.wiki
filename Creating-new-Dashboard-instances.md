@@ -81,7 +81,7 @@ We now need to direct our DNS providers to Google's App Engine infrastructure wi
    * Data: **ghs.googlehosted.com.** (note the period at the end!)
 1. Click the **Add** button and check that the new subdomain is now displayed in the list.
 
-### Create config files
+### Generate instance config files
 1. Checkout the latest released version https://github.com/akvo/akvo-flow/tags
 1. `git pull && git checkout vX.Y.Z`
 1. Move to the `Config/instanceConfigurator`
@@ -89,8 +89,6 @@ We now need to direct our DNS providers to Google's App Engine infrastructure wi
 1. Run the instance configurator: `java -jar dist/instanceConfigurator-vX.Y.Z.jar`
 1. Included in the above command you will have specified a directory to create the config files in, move the .p12 file you created as part of the service account process earlier to this same directory (ideal you supply the instanceConfigurator with the directory where you have checked out the akvo-flow-server-config repo)
 1. Commit these three newly created files to the repo (akvo-flow-server-config)
-
-**note that currently the `<property name="serviceAccountId" value="x"/>` is not automatically added by the instance configurator - this is a straightforward change to make though**
 
 More info at: [Instance Configurator README](https://github.com/akvo/akvo-flow/blob/master/Config/instanceConfigurator/README.md)
 
