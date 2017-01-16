@@ -17,7 +17,9 @@ Currently we have two data approval types in place, ordered and unordered. Only 
 1. Refresh Flow dashboard and cross check that the deleted group is still deleted, that the ordered and unordered groups have all settings still properly set
 
 ## Adding an ordered approval group to a survey 
+
 To run this test you need to have a few test user accounts in place.
+
 1. Open a survey on the dashboard 
 1. Go to Survey basics > Advanced Settings - you should see two unchecked boxes, one for enabling monitoring and one for enabling data approval
 1. Enable monitoring on the survey if it is not monitored (you should select a survey that has some data already collected)
