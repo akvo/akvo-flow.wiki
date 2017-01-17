@@ -139,7 +139,7 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Go to dashboard and open `<release version> mandatory questions survey`
 1. Add two geoshape questions 
 1. Publish and check the version number is updated
-1. Close the app and make sure it is not running in the backend of the phone
+1. Close the app and make sure it is not running in the background of the phone
 1. Re-open the app and confirm a form is being automatically downloaded
 1. Open `<release version> mandatory questions survey` and create a new point.
 1. Confirm the version of the form is updated in the header and the form holds the 2 new geoshape questions. 
