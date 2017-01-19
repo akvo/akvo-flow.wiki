@@ -24,6 +24,7 @@
 
 **Regression Tests** 
 * [Basic Regression Testing] (https://github.com/akvo/akvo-flow/wiki/Basic-Regression-Testing)
-* [Testing Data Approval] (https://github.com/akvo/akvo-flow/wiki/Flow-Basic-regression-testing---Data-approval) 
+* [Testing Data Approval] (https://github.com/akvo/akvo-flow/wiki/Flow-Basic-regression-testing---Data-approval)
+* [Manual Integration Testing Plan](https://github.com/akvo/akvo-flow/wiki/Manual-Integration-Testing-Plan) 
 
 [**Archive**] (https://github.com/akvo/akvo-flow/wiki/Archive)
