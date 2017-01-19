@@ -20,7 +20,7 @@ Global admin user permissions are now set at the organisation level as below.
    * **Other > Editor**
    * **Other > Viewer**
    * **Other > App Engine Admin**
-1. Ensure any regular support and Dev team admins are listed and have appropriate permissions.
+1. Ensure any regular Support and Dev team admins are listed and have appropriate permissions.
 1. The permissions list is constantly being updated but the following permissions are usually sufficient:
    * For support tasks, select the **Other > Editor** permission
    * For app deployers, select the following:
