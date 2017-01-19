@@ -292,3 +292,6 @@ Select from the various translations available at the top right of the dashboard
 ## Release Issue List
 
 Select the milestone for the release on github (which should contain all the issues which are part of the release candidate). Each issue should have its own test plan, run through this test plan and if everything passes, close the issue.
+
+## Manual Testing Plan
+https://github.com/akvo/akvo-flow/wiki/Manual-Integration-Testing-Plan
