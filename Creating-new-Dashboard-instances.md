@@ -12,15 +12,23 @@ Follow these steps to create a new Dashboard instance:
 1. When this is done, the **Notifications** list should have a step for the project creation with the selected **akvoflow-x** name and another step for the App Engine app creation with the selected location.
 1. The setup process will now display a tutorial for deploying App Engine apps but this can be cancelled as we'll deploy via a scripted GAE deployment process below.
 
-### Add GAE admin users
-1. Click the menu icon in the top left corner of the screen and select **IAM & Admin** from the list of options.
-1. Click the **ADD** button to open the **Add members** panel.
-1. Enter the `rep****@akvoflow.org` account, which is used by the reporting services component.  For the permissions select **Project > Editor**, **Project > Browser**, **App Engine Admin** and **Logging > Viewer** and click the **ADD** button on the panel to save the user permissions.
-1. The created user account should now be displayed in the **IAM** list of members.
-1. Repeat the **Add members** steps to enter the email addresses and permissions for any Dev Team members who require GAE access to the App Engine console for performing deployments, support tasks and any other instance admin. (Note that this access is not the same as "super admin access", which is only for Partner team and partner organisation admins, as setup below).
+### Ensure GAE admin users are configured
+Global admin user permissions are now set at the organisation level as below.
+
+1. Click the organisation list in the blue header bar and hover over **Akvo Foundation** then click the **gear icon** to the right of Akvo Foundation and select **IAM/Permissions**.
+1. Ensure that the `rep****@akvoflow.org` account, which is used by the reporting services component, is listed and has these permissions:
+   * **Other > Editor**
+   * **Other > Viewer**
+   * **Other > App Engine Admin**
+1. Ensure any regular support and Dev team admins are listed and have appropriate permissions.
 1. The permissions list is constantly being updated but the following permissions are usually sufficient:
-   * For support tasks, select the **Project > Editor** permission, which is normally sufficient for most support duties (any others can be added later, like **Logging > Private Logs Viewer** for example)
-   * For app deployers, select the **Project > Editor**, **Project > Browser**, **App Engine Admin**, **App Engine Deployer** and **Logging > Viewer** permissions
+   * For support tasks, select the **Other > Editor** permission
+   * For app deployers, select the following:
+      * **Other > Editor**
+      * **Other > App Engine Admin**
+      * **IAM > Security Reviewer**
+      * **Service Management > Quota Administrator**
+      * **Storage > Storage Admin**
 
 ### Create the Service Account
 1. Select the **IAM & Admin > Service accounts** section from the Products & Services side menu.
