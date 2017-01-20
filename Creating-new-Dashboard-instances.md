@@ -1,10 +1,21 @@
 Follow these steps to create a new Dashboard instance:
 
+### Instance naming conventions (from 2017)
+* Live instances for partner organisations: **akvoflow-1..n**
+* Dev Team instances: **akvoflow-dev1..n**, **akvoflow-uat1..n**, **akvoflow-beta1..n**
+* Partner team instances for hubs: **akvoflow-hub1..n**
+* Other instances for internal use: **akvoflow-internal1..n** (e.g. for Pilots, Trial, Training, etc.)
+
+**Notes:**
+
+1. This naming scheme takes into account a limit on the **service account names**, since we use **sa-akvoflow-x** for the service account associated with a given instance named **akvoflow-x**.  The aim is to have a naming scheme that's compact but still sufficiently descriptive to reduce any confusion for Support and DevOps work.
+1. When convenient, any of the **older internal instances** that still use to general akvoflow-1..n name format should be renamed accordingly when they're upgraded or rebuilt please.
+
 ### Create the new project on Google Cloud Console
 1. Open https://console.cloud.google.com/projectselector/appengine/ and login using the credentials for instance administration `ad***@akvo.org`.
 1. This should take you to the **App Engine > Dashboard** page.
 1. Click the **Create a project** button.
-1. Enter the **Project name** in the format **akvoflow-x** (where x is a sequentially increasing instance number) and click the **CREATE** button, which will create the project after a short wait.  Note that this is only a project folder and the App Engine app will need to be created separately as below (as of 1 Dec 2016 Google separated the App Engine app setup from the project folder creation).  You can see the progress by clicking the **Notifications** icon (the bell) in the top right part of the blue header banner.
+1. Enter the **Project name**, e.g. **akvoflow-x** (see naming conventions above) and click the **CREATE** button, which will create the project after a short wait.  Note that this is only a project folder and the App Engine app will need to be created separately as below (as of 1 Dec 2016 Google separated the App Engine app setup from the project folder creation).  You can see the progress by clicking the **Notifications** icon (the bell) in the top right part of the blue header banner.
 1. You should then see a **Welcome to App Engine** page.
 1. In the **Your first app** panel expand the **Select a language** section and click **Java**.
 1. The application **Location** selection page is then displayed -- select **europe-west** from the list and click the **Next** button.
