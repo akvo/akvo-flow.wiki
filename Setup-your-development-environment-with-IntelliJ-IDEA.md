@@ -56,3 +56,6 @@ un-select all the libraries
 
     Use this link to import eclipse code formatting file: `Config/ide/eclipse/eclipse-preferences.xml`
 [https://blog.jetbrains.com/idea/2014/01/intellij-idea-13-importing-code-formatter-settings-from-eclipse/](https://blog.jetbrains.com/idea/2014/01/intellij-idea-13-importing-code-formatter-settings-from-eclipse/)
+
+14. Use Cursive plugin to view clojure files in IntelliJ Idea
+https://cursive-ide.com/userguide/
