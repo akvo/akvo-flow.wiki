@@ -5,6 +5,8 @@
 1. Rename `Test`
 1. Move `Test` to another folder
 1. Delete `Test`
+1. Known issues and bugs:
+   * A folder can be moved onto itself [#1367]
 
 #### Monitored Surveys
 1. Create a new survey within `<release version> MF Surveys`
