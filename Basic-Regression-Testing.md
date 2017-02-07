@@ -6,7 +6,7 @@
 1. Move `Test` to another folder
 1. Delete `Test`
 1. Known issues and bugs:
-   * A folder can be moved onto itself [#1367](https://github.com/akvo/akvo-flow/issues/1367)
+   * [#1367](https://github.com/akvo/akvo-flow/issues/1367): A folder can be moved onto itself
 
 #### Monitored Surveys
 1. Create a new survey within `<release version> MF Surveys`
