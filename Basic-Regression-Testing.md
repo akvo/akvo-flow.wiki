@@ -8,7 +8,8 @@
 1. Rename `Test`
 1. Move `Test` to another folder
 1. Delete `Test`
-1. Known issues and bugs:
+
+* Known issues and bugs:
    * [#1367](https://github.com/akvo/akvo-flow/issues/1367): A folder can be moved onto itself
 
 #### Monitored Surveys
