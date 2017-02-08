@@ -1,7 +1,10 @@
 ## Surveys Tab
 #### Project Structure
 1. Create new folder called `<release version> UAT Folder`
-1. Create three new folders within that one; `<release version> MF Surveys` `<release version> Non MF Surveys` `Test`
+1. Create three new folders within that one:
+   * `<release version> MF Surveys`
+   * `<release version> Non MF Surveys`
+   * `Test`
 1. Rename `Test`
 1. Move `Test` to another folder
 1. Delete `Test`
