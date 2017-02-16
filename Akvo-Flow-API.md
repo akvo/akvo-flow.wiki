@@ -45,4 +45,6 @@ The following resources are available:
 For version 1 of the API the resource must be prefixed with `/api/v1`. A request for all devices would consist of a GET request (with the correct authentication headers) to
 
     https://<flow-instance>/api/v1/devices
+## Examples
+You can find all the examples in the [Flow API Examples repository](https://github.com/akvo/akvo-flow-api-examples).
   
