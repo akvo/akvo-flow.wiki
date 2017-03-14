@@ -8,7 +8,7 @@ Follow these steps to create a new Dashboard instance:
 
 **Notes:**
 
-1. This naming scheme takes into account a limit on the **service account names**, since we use **sa-akvoflow-x** for the service account associated with a given instance named **akvoflow-x**.  The aim is to have a naming scheme that's compact but still sufficiently descriptive to reduce any confusion for Support and DevOps work.
+1. This naming scheme takes into account a character limit on the **service account names**, since we use **sa-akvoflow-x** for the service account associated with a given instance named **akvoflow-x**.  The aim is to have a naming scheme that's compact but still sufficiently descriptive to reduce any confusion for Support and DevOps work.
 1. When convenient, any of the **older internal instances** that still use to general akvoflow-1..n name format should be renamed accordingly when they're upgraded or rebuilt please.
 
 ### Create the new project on Google Cloud Console
