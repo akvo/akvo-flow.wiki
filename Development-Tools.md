@@ -28,4 +28,4 @@
 For using intelliJ instead of eclipse, please follow [these instructions](https://github.com/akvo/akvo-flow/wiki/Setup-your-development-environment-with-IntelliJ-IDEA).
 
 
-**Next:** [2. Setup a local development repository](Akvo-FLOW-repository-setup)
+**Next:** [2. Setup a local development repository](Local-Development-Repository-Setup)
