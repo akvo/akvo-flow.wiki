@@ -4,7 +4,7 @@
         cd ~/Dropbox/dev/akvo/repos
         git clone https://github.com/akvo/akvo-flow.git
 
-   If you get any permissions errors, ensure you've followed the [Akvo FLOW development tools guide](Akvo-FLOW-development-tools)
+   If you get any permissions errors, ensure you've followed the [Akvo FLOW development tools guide](Development-Tools)
 1. Once you've cloned the repository, initialise it with [git flow](http://nvie.com/posts/a-successful-git-branching-model/):
 
         cd akvo-flow
