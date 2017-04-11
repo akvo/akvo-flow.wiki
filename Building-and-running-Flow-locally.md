@@ -3,7 +3,7 @@ This is how to build and run a test Flow server on your Linux machine, after ins
 inside akvo-flow/GAE
 create build.properties with `sdk.dir=/path/to/appengine-java-sdk`
 
-* deploy to localhost
+* **deploy to localhost**
 
 `./start.sh`
 
@@ -12,7 +12,7 @@ Create one with this command:
 `java -cp bin:"lib/*" org.akvo.gae.remoteapi.RemoteAPI org.akvo.gae.remoteapi.AddUsers localhost /path/to/users.csv`
 Here is an example of usrs.csv https://github.com/akvo/akvo-flow-server-config/blob/master/0_instanceCreation/firstUser/super_admins.csv
 
-* deploy to live instance
+* **deploy to live instance**
 
 You need to configure GAE/war/WEB-INF/appengine-web.xml with all the configuration for the instance you want to use, see https://github.com/akvo/akvo-flow-server-config.
 
