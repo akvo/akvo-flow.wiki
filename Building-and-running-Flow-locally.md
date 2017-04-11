@@ -18,4 +18,5 @@ You need to configure GAE/war/WEB-INF/appengine-web.xml with all the configurati
 
 `cd GAE`
 `ant update -Dpwd pwd=/path/to/password/file/GAE/pwd.txt`
+
 The password is the one for your admin account. 
