@@ -1,7 +1,7 @@
 This is how to build and run a test Flow server on your Linux machine, after installing the tools and cloning the code repository.
 
 inside akvo-flow/GAE
-use build.properties.template to create build.properties with the correct values.
+Create build.properties with sdk.dir=/path/to/appengine-java-sdk
 
 * deploy to localhost
 
