@@ -17,6 +17,7 @@ Here is an example of usrs.csv https://github.com/akvo/akvo-flow-server-config/b
 You need to configure GAE/war/WEB-INF/appengine-web.xml with all the configuration for the instance you want to use, see https://github.com/akvo/akvo-flow-server-config.
 
 `cd GAE`
+
 `ant update -Dpwd pwd=/path/to/password/file/GAE/pwd.txt`
 
 The password is the one for your admin account. 
