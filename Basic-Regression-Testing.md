@@ -23,7 +23,7 @@
 1. Edit number question and un-check "use as data point name"
 1. Save and make sure the setting changed
 1. Publish
-1. Scroll back up to top of the survey and click show advanced options
+1. Scroll back up to top of the survey
 1. Enable monitoring and ensure registration form is set
 1. Add another form with some questions
 1. Publish survey
