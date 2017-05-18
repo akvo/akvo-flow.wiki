@@ -57,8 +57,8 @@
 1. Create a dependency in question 2, which depends on question 1 option 3
 1. Create a dependency in question 3 which depends on question 2 option 2
 1. In the second question group add two more option questions with the same three options
-1. Create a dependency in question 4 which depends on question 2 option 2
-1. Create a dependency in question 5 which depends on question 3 option 3
+1. Create a dependency in question 1 which depends on question 2 option 2 from group one
+1. Create a dependency in question 2 which depends on question 3 option 3 from group one
 1. Publish
 
 #### Copying
