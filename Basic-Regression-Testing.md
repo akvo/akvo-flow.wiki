@@ -35,7 +35,7 @@
 1. Make sure you create 2 types of option questions - one where options do not have 'codes' and one where they do have 'codes'
 1. Make the group repeatable
 1. Create a group with Caddisfly questions. One for EC and at least one for strip tests. 
-1. Select add translations from the form menu
+1. Select 'manage translations' from the form menu
 1. Add any language, complete translations for all sections and save
 1. Publish
 1. Go back to the folder, and then select the `<release version> All questions survey` again. 
