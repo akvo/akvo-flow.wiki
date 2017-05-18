@@ -35,7 +35,6 @@
 1. Make sure you create 2 types of option questions - one where options do not have 'codes' and one where they do have 'codes'
 1. Make the group repeatable
 1. Create a group with Caddisfly questions. One for EC and at least one for strip tests. 
-1. Add another free text question, enable external sources on this question and add the code STRIP to the question name (old Caddisfly implementation) 
 1. Select add translations from the form menu
 1. Add any language, complete translations for all sections and save
 1. Publish
