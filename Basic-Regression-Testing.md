@@ -206,13 +206,13 @@ It can be useful to have some sort of fake GPS application installed when perfor
 
      -> Known issue on device: [#1843](https://github.com/akvo/akvo-flow/issues/1843) Data imported via bulk import does not show on device
 
-1. Go to Inspect data tab and open the Dependency survey 
+1. Go to Inspect data tab and open the dependent questions survey 
 1. Edit all submissions so in question one the answer is everywhere '1'
-1. Go to data cleaning and select the Dependency survey and download the file 
+1. Go to data cleaning and select the dependent questions survey and download the file 
 1. Check that the edits are rendered properly
 1. Now (in the spread sheet) change all answers in column for question two into '1' as well and save file 
 1. Upload the file, check that the Messages tab confirms the upload
-1. Go to Inspect data tab and open the Dependency survey and check that both question one and question two have everywhere answer 1 selected 
+1. Go to Inspect data tab and open the dependent questions survey and check that both question one and question two have everywhere answer 1 selected 
 
 #### Cascade Resources
 1. Add three new cascades via the import process - making sure that different separator formats are covered (comma, tab, semi-colon) and that codes are present in one file but not the other 
