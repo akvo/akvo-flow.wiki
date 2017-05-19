@@ -177,7 +177,7 @@ It can be useful to have some sort of fake GPS application installed when perfor
 
 #### Data Cleaning
 1. On the data cleaning tab select the mandatory questions survey you submitted from the drop down
-1. Download the report
+1. Once you receive the email, download the report
 1. Edit all the values from the free text question
 1. Move the free text column one to the right
 1. Reorder the response rows
