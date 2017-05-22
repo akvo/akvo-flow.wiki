@@ -269,8 +269,6 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Go to the Roles and Permissions tab
 1. Add a new `Administrator` role with a couple of permissions ticked
 1. Save and verify that the role is created with the appropriate list of permissions
-1. Edit the role and tick the rest of the permissions
-1. Save and verify that the list is updated to reflect all permissions
 1. Create a second role `Administrator2` with all permissions ticked
 1. Save and verify that the the role is created with the list of permissions
 1. Delete the role `Administrator2`
