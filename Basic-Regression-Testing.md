@@ -267,11 +267,11 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. If second test account is already added to dashboard, remove it and then re-add
 1. Confirm account appears in user list, edit name etc should all work as expected
 1. Go to the Roles and Permissions tab
-1. Add a new `Administrator` role with a couple of permissions ticked
-1. Save and verify that the role is created with the appropriate list of permissions
-1. Create a second role `Administrator2` with all permissions ticked
+1. Add a new `Administrator` role and assign a folder
+1. Save and verify that the role is created 
+1. Create a second role `Administrator` with a diferent folder
 1. Save and verify that the the role is created with the list of permissions
-1. Delete the role `Administrator2`
+1. Delete the second role `Administrator`
 1. Verify that the role is correctly deleted from the list
 1. Return to the users tab and select your test user
 1. Assign the `Administrator` role to this user, against one of the folders you created for this round of testing
@@ -286,7 +286,7 @@ It can be useful to have some sort of fake GPS application installed when perfor
 #### Test User Read Only Tests
 1. Log back in as your regular super admin account
 1. Remove the `Administrator` role from the test user account
-1. Create a new role `ReadOnly` which only has the view permissions enabled
+1. Create a new role `View forms, folders and data` which only has the view permissions enabled
 1. Assign this to the Test User on the same folders as before
 1. Log in as Test User
 1. Confirm folders and surveys visible but that it's not possible to do anything other than view
