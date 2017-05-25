@@ -33,7 +33,7 @@
 
 #### Non Monitored Surveys
 1. Create three new surveys within `<release version> Non MF Surveys`
-1. Select one and name it `<release version> All questions survey`, change privacy setting from 'private' to 'pubic'
+1. Select one and name it `<release version> All questions survey`, change privacy setting from 'private' to 'public'
 1. Add a form with one question group and then add a question for each question type
 1. Make sure you create 2 types of option questions - one where options do not have 'codes' and one where they do have 'codes'
 1. Make the group repeatable
