@@ -28,6 +28,9 @@
 1. Add another form with some questions
 1. Publish survey
 
+* Known issues and bugs:
+   * [#1929](https://github.com/akvo/akvo-flow/issues/1929): Pressing Enter key in title fields causes page refresh
+
 #### Non Monitored Surveys
 1. Create three new surveys within `<release version> Non MF Surveys`
 1. Select one and name it `<release version> All questions survey`, change privacy setting from 'private' to 'pubic'
