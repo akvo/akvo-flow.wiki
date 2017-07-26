@@ -24,7 +24,8 @@ Follow these steps to create a new Dashboard instance:
 1. The setup process will now display a tutorial for deploying App Engine apps but this can be cancelled as we'll deploy via a scripted GAE deployment process below.
 
 ### Ensure GAE admin users are configured
-Global admin user permissions are now set at the organisation level as below.
+* Global admin user permissions are now set at the organisation level as below.
+* These steps only need to be followed when Flow developers join or leave the team.
 
 1. Click the organisation list in the blue header bar and hover over **Akvo Foundation** then click the **gear icon** to the right of Akvo Foundation and select **IAM/Permissions**.
 1. Ensure that the `rep****@akvoflow.org` account, which is used by the reporting services component, is listed and has these permissions:
