@@ -43,6 +43,7 @@ Global admin user permissions are now set at the organisation level as below.
 
 ### Create the Service Account
 1. Select the **IAM & Admin > Service accounts** section from the Products & Services side menu.
+1. If needed, first select the previously created project (akvoflow-x**)
 1. Click the **CREATE SERVICE ACCOUNT** button and enter a service account name in the format of **sa-akvoflow-x** (where x is the same instance number you used when creating the project).
 1. For the **Role** select **Project > Editor**.
 1. Select the **Furnish a new private key** option and choose **P12** as the **Key type** then click the **CREATE** button.
