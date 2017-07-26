@@ -128,29 +128,22 @@ More info at: [Instance Configurator README](https://github.com/akvo/akvo-flow/b
     * e.g. `add_initial_admin_users.sh "akvoflow-999"`
 1. The script will list the number of users created as well as the user data file path should this need to be edited in future.
 
-### (This might no longer be required? Check with MTW) Populate the country data
-I have also placed the world data in dropbox, at: akvo / Internal_IT / FLOW country data
-- In the akvo-flow-data-config repo, there is a pacakge called 'Geotools'. Create an eclipse project out of this.
-- In Eclipse, right-click on the GeometryLoader.java file, and select 'Run as', 'Run configurations'
-- click 'java application', and create new configuration by clicking the 'new' icon
-- go to the arguments tab
-- for world borders, enter this in the Program arguments:
-
-http://akvoflow-XXXX.appspot.com/ /Users/markwestra/1_Akvo/Software/1.FLOW/OGR/data/TM_WORLD_BORDERS-0.3/TM_WORLD_BORDERS-0.3.shp|LATLONG|29|0.0|null|COUNTRY
-
-where akvoflow-XXXX in the first argument is the name of the instance, and the second argument is the path to the shapefile, plus some other stuff.
-
-- click 'run'
-- The program will make rest calls to the instance, delivering the content. It will upload about 267 countries.
-- In the backend, it will populate three things: the OGRFeatures kind, the Country kind, and the Geometry kind.
-
-If you want to load specific country information (which we don't do at the moment), run this instead:
-http://akvoflows-XXXX.appspot.com/ /Users/markwestra/1_Akvo/Software/1.FLOW/OGR/data/IDN_adm/IDN_adm2.shp|LATLONG|29|0.0|ID|SUB_COUNTRY_OTHER
-
-where in this case the path leads to the shapefile info for Indonesia, and the two-letter code ('ID') is placed before 'SUB_COUNTRY_OTHER'
+### Populate the country data
+1. Navigate to the `akvo-flow-data-config` repo or clone it as needed.
+1. Open the Eclipse IDE and open or import the **Geotools** project as needed.
+1. If a run configuration has not yet been created right-click on the **Geotools** project and select *Run as > Run configurations...*
+    1. In the **Main** tab set the following parameters:
+        * **Project:** Geotools
+        * **Main class:** GeometryLoader
+    1. In the **Arguments** tab set the following parameters:
+        * **Program arguments:** http://akvoflow-999.appspot.com/ /path/to/repos/akvo-flow-data-config/countryData/TM_WORLD_BORDERS-0.3/TM_WORLD_BORDERS-0.3.shp|LATLONG|29|0.0|null|COUNTRY
+        * **VM arguments:** -Xmx2048m
+    * Ensure the correct instance name and config repo path are specified in the **program arguments** above otherwise this could create problems if executed more than once for an existing dashboard instance!
+1. Click the **Apply** button then the **Run** button.
+1. The program will make various REST calls to the existing instance and upload geoshape data for around 246 countries.
 
 ### Create APK
-After finishing all of the dashboard specific set up we will need to create and deploy an apk version for the new instance. See the [akvo-flow-mobile](https://github.com/akvo/akvo-flow-mobile) repo for a guide for details.
+After finishing all of the dashboard specific set up we will need to create and deploy an APK version for the new instance. See the [akvo-flow-mobile](https://github.com/akvo/akvo-flow-mobile) repo for a guide.
 
 ### Configuring the GPS app link
 1. Open the GAE Console > Datastore > Entities (or https://console.cloud.google.com/datastore/entities/query?project=akvoflow-nnn&ns=&kind=DeviceApplication&pli=1 with the appropriate instance number)
