@@ -122,11 +122,11 @@ More info at: [Instance Configurator README](https://github.com/akvo/akvo-flow/b
     * e.g. `deploy_dash.sh /full/path/to/gae_password_file "akvoflow-999"`
 1. The script uses the instance config files created above to build and deploy the dashboard application to GAE.
 
-### Create the initial admin users
-1. Once the deployment has completed, navigate to `scripts/data` in your akvo-flow Checkout
-1. To create the initial admin users we can make use of AddUsers data script and a csv file containing the users to be added
-1. The command should look something like `java -cp bin:"lib/*" org.akvo.gae.remoteapi.RemoteAPI AddUsers <instance-id> "<instance-service-account-address>" "<instance-service-account-p12-file-location" "csv file containing users to be added"`
-1. Currently I am using an edited version of the csv file found [here](https://github.com/akvo/akvo-flow-server-config/blob/master/0_instanceCreation/firstUser/User.csv) to populate this
+### Create the instance super users
+1. When the deployment has finished, navigate to `scripts/data` in your `akvo-flow` repo
+1. Run the `add_initial_admin_users.sh` script with the instance name as a parameter:
+    * e.g. `add_initial_admin_users.sh "akvoflow-999"`
+1. The script will list the number of users created as well as the user data file path should this need to be edited in future.
 
 ### (This might no longer be required? Check with MTW) Populate the country data
 I have also placed the world data in dropbox, at: akvo / Internal_IT / FLOW country data
