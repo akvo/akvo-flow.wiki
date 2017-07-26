@@ -103,13 +103,16 @@ We now need to direct our DNS providers to Google's App Engine infrastructure wi
 1. Click the **Add** button and check that the new subdomain is now displayed in the list.
 
 ### Generate instance config files
-1. Checkout the latest released version https://github.com/akvo/akvo-flow/tags
-1. `git pull && git checkout vX.Y.Z`
-1. Move to the `Config/instanceConfigurator`
-1. Build the latest _configurator_ by executing: `ant`
-1. Run the instance configurator: `java -jar dist/instanceConfigurator-vX.Y.Z.jar`
-1. Included in the above command you will have specified a directory to create the config files in, move the .p12 file you created as part of the service account process earlier to this same directory (ideal you supply the instanceConfigurator with the directory where you have checked out the akvo-flow-server-config repo)
-1. Commit these three newly created files to the repo (akvo-flow-server-config)
+1. Switch to the `akvo-flow` repo and check out the master branch:
+    * `git checkout master && git pull && git remote update`
+1. Change to the `Config/instanceConfigurator` directory.
+1. Build the latest configurator by executing: `ant`
+1. Switch to the `akvo-flow-server-config` repo and change to the `0_instanceCreation/scripts` directory.
+1. Run the `create_config.sh` script with the given instance configuration parameters
+   * e.g. `create_config.sh "akvoflow-152" "abc_partner" "ABC Partner"`
+1. The script will use the previously created .p12 file to create the AWS S3 storage bucket for the instance as well as the GAE configuration files and place these in an **akvoflow-x** directory in the config repo.
+1. Ensure the .p12 file created earlier is in the new configuration directory.
+1. Commit both the newly created configuration files and the .p12 file to the `akvo-flow-server-config` repo.
 
 More info at: [Instance Configurator README](https://github.com/akvo/akvo-flow/blob/master/Config/instanceConfigurator/README.md)
 
