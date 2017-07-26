@@ -120,6 +120,7 @@ More info at: [Instance Configurator README](https://github.com/akvo/akvo-flow/b
 1. Navigate to the `akvo-flow` repo again and switch to the **master branch** (or a particular release branch if necessary).
 1. Change to the `GAE/scripts` directory and run the `deploy_dash.sh` script.  The script parameters are (a) the path to a plain text file on your local file system that contains your GAE account password and (b) the instance name
     * e.g. `deploy_dash.sh /full/path/to/gae_password_file "akvoflow-999"`
+1. The script uses the instance config files created above to build and deploy the dashboard application to GAE.
 
 ### Create the initial admin users
 1. Once the deployment has completed, navigate to `scripts/data` in your akvo-flow Checkout
