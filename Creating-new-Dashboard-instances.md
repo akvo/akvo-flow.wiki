@@ -109,7 +109,7 @@ We now need to direct our DNS providers to Google's App Engine infrastructure wi
 1. Build the latest configurator by executing: `ant`
 1. Switch to the `akvo-flow-server-config` repo and change to the `0_instanceCreation/scripts` directory.
 1. Run the `create_config.sh` script with the given instance configuration parameters
-   * e.g. `create_config.sh "akvoflow-152" "abc_partner" "ABC Partner"`
+   * e.g. `create_config.sh "akvoflow-999" "partner_domain_alias" "ABC Partner Name"`
 1. The script will use the previously created .p12 file to create the AWS S3 storage bucket for the instance as well as the GAE configuration files and place these in an **akvoflow-x** directory in the config repo.
 1. Ensure the .p12 file created earlier is in the new configuration directory.
 1. Commit both the newly created configuration files and the .p12 file to the `akvo-flow-server-config` repo.
