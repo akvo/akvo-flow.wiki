@@ -103,7 +103,7 @@ We now need to direct our DNS providers to Google's App Engine infrastructure wi
 1. Click the **Add** button and check that the new subdomain is now displayed in the list.
 
 ### Generate instance config files
-1. Switch to the `akvo-flow` repo and check out the master branch:
+1. Navigate to the `akvo-flow` repo and check out the master branch:
     * `git checkout master && git pull && git remote update`
 1. Change to the `Config/instanceConfigurator` directory.
 1. Build the latest configurator by executing: `ant`
@@ -117,9 +117,9 @@ We now need to direct our DNS providers to Google's App Engine infrastructure wi
 More info at: [Instance Configurator README](https://github.com/akvo/akvo-flow/blob/master/Config/instanceConfigurator/README.md)
 
 ### Deploy the dashboard
-1. Navigate to wherever you have checked out the akvo-flow repo, then in to the GAE subfolder
-1. Run the following command `ant copyconfig -Dconfig=/Users/rhubarb/sandbox/Akvo/akvo-flow-server-config/akvoflow-whatever-you-just-created`
-1. Then run `ant update`
+1. Navigate to the `akvo-flow` repo again and switch to the **master branch** (or a particular release branch if necessary).
+1. Change to the `GAE/scripts` directory and run the `deploy_dash.sh` script.  The script parameters are (a) the path to a plain text file on your local file system that contains your GAE account password and (b) the instance name
+    * e.g. `deploy_dash.sh /full/path/to/gae_password_file "akvoflow-999"`
 
 ### Create the initial admin users
 1. Once the deployment has completed, navigate to `scripts/data` in your akvo-flow Checkout
