@@ -131,7 +131,7 @@ More info at: [Instance Configurator README](https://github.com/akvo/akvo-flow/b
 ### Populate the country data
 1. Navigate to the `akvo-flow-data-config` repo or clone it as needed.
 1. Open the Eclipse IDE and open or import the **Geotools** project as needed.
-1. If a run configuration has not yet been created right-click on the **Geotools** project and select *Run as > Run configurations...*
+1. If a run configuration has not yet been created right-click on the **Geotools** project and select **Run as > Run configurations...**
     1. In the **Main** tab set the following parameters:
         * **Project:** Geotools
         * **Main class:** GeometryLoader
