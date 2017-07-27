@@ -179,6 +179,5 @@ After finishing all of the dashboard specific set up we will need to create and 
 * **Scenario:** Config file errors or misconfiguration
     * Compare the affected instance config file with older versions to ensure all elements are present and configured with expected values.
 * **Scenario:** Bootstrap files no longer sending
-    * Check that the `rep****@akvoflow.org` has been added as an **Email API authorized sender** in the GAE console **App Engine > Application settings**
+    * Check that the `rep****@akvoflow.org` has been added as an **Email API authorized sender** in the GAE console **App Engine > Settings**
 * **Events:** The services reload events can be checked at https://github.com/akvo/akvo-flow-server-config/settings/hooks
-
