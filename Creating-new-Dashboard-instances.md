@@ -157,15 +157,20 @@ After finishing all of the dashboard specific set up we will need to create and 
 1. Click the **Create** button at the end of the property list to save the new entity.
 
 ### Set up partner admin roles
-1. As part of the dashboard set up request there are usually people in the partner organisations who should be added as administrator
-1. Load the dashboard you have just set up (<custom-domain>.akvoflow.org/admin)
-1. Click on the Users tab, then select "Roles & permissions", select "Add new role", then create a role called "Admin" which has every permission selected
-1. Navigate back to the "Dashboard users" tab and add click "Add new user"
-1. Enter the relevant details and click the Admin checkbox
-1. Once the user has been added, go back into their information and add the "Admin" role for all folders
+1. The dashboard setup request usually includes a list of admin users from the partner organisation and the Akvo Partner team.
+1. Open the dashboard you've just setup (e.g. `<custom-domain>.akvoflow.org/admin`)
+1. Select the **Users** tab, then **Roles & permissions**
+1. Click the **Add new role** button on the far right then create a role called **Full Admin**
+1. Enable every permission listed then click the **Save permissions set** button at the end of the list.
+1. Scroll to the top of the page and select the **Dashboard users** tab.
+1. Click the **Add new user** button, enter the user's name and email address details, enable the **Administrator** option and click the **Save user info** button.
+1. Once the user has been added, return to the user list and select the **Edit** action for the newly created user.
+1. Scroll down to the **Roles & permissions** section.
+1. Select the **Full Admin** role you created earlier and **All folders** from the list of folders and click the **Add** button to enable the role.
+1. Return to the top of the user info and click the **Go back** button.
+1. Repeat these steps as needed for any additional admin users.
 
 ### Troubleshooting
-Problems I occasionally see:
 
 * Initial deployment fails due to index creation errors - attempting to redeploy will fix this
 * Bucket policy not added correctly which causes the backup task to fail - log in to aws and check it is configured correctly 
