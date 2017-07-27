@@ -172,9 +172,13 @@ After finishing all of the dashboard specific set up we will need to create and 
 
 ### Troubleshooting
 
-* Initial deployment fails due to index creation errors - attempting to redeploy will fix this
-* Bucket policy not added correctly which causes the backup task to fail - log in to aws and check it is configured correctly 
-* Config file not correct - compare with older versions to make sure all elements are present
-* Bootstrap files no longer sending - check that the `rep****@akvoflow.org` has been adding as an "Email API authorized sender" on the App Engine > Settings screen
-* The services reload events can be checked at https://github.com/akvo/akvo-flow-server-config/settings/hooks
+* **Scenario:** Initial deployment fails due to index creation errors
+    * Another deployment attempt will usually fix this.
+* **Scenario:** Bucket policy not added correctly which causes the backup task to fail
+    * Ensure the `add_initial_admin_users.sh` script was executed without any errors, which also creates the AWS S3 bucket and associated folders needed.
+* **Scenario:** Config file errors or misconfiguration
+    * Compare the affected instance config file with older versions to ensure all elements are present and configured with expected values.
+* **Scenario:** Bootstrap files no longer sending
+    * Check that the `rep****@akvoflow.org` has been added as an **Email API authorized sender** in the GAE console **App Engine > Application settings**
+* **Events:** The services reload events can be checked at https://github.com/akvo/akvo-flow-server-config/settings/hooks
 
