@@ -124,6 +124,7 @@ More info at: [Instance Configurator README](https://github.com/akvo/akvo-flow/b
 
 ### Create the instance super users
 1. When the deployment has finished, navigate to `scripts/data` in your `akvo-flow` repo
+1. Run `ant` to ensure the API tools are built.
 1. Run the `add_initial_admin_users.sh` script with the instance name as a parameter:
     * e.g. `add_initial_admin_users.sh "akvoflow-999"`
 1. The script will list the number of users created as well as the user data file path should this need to be edited in future.
