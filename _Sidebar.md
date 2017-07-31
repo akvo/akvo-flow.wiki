@@ -1,6 +1,6 @@
 **About Akvo Flow** 
 * [Home](https://github.com/akvo/akvo-flow/wiki)
-* [Roadmap](https://trello.com/b/3GEROsfG/akvo-products-roadmap)
+* [Roadmap](https://app.productplan.com/p/1vITLiNZkRWNCIiBI51KFQesKxnwe3TB)
 * [Planning](https://waffle.io/akvo/akvo-flow)
 * [Release Notes](https://github.com/akvo/akvo-flow/releases)
 
