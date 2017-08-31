@@ -1,15 +1,11 @@
-As part of the retrospective after the Jubilant Jaguar release, we have decided to do manual testing every week for the flow app and the dashboard.
+As part of the retrospective after the Jubilant Jaguar release, we have decided to do manual testing every week for the Flow app and the dashboard. Each week the week's changes will be tested by Jana. The week of the release a regression round of tests will take place where Jana will test with one more member of the team.  
 http://www.ideaboardz.com/for/Retrospective%20Flow%20Jubilant%20Jaguar/2501563
 
 Participants
 * Emmanuel
-* Oliver 
 * Stellan
 * Valeria
-* Melik
-* Magnus
-* Charles? 
-* Anyone else?
+* Charles 
 
 Test planning initial order
 * 06/01/2017 Valeria
