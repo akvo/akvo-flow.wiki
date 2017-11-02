@@ -1,6 +1,15 @@
-# Akvo Flow API
+# Akvo Flow API v1
 
-In order to enable third party applications to access the data gathered by Akvo Flow we expose a simple **read only** HTTP API.
+In order to enable third party applications to access the data gathered by Akvo Flow we expose a simple **read only** HTTP API. This documentation refers to v1 of Flow's API. We currently have v2 in production. For more details on v2 check our [Flow API repo here](https://github.com/akvo/akvo-flow-api/wiki)
+
+# Deprecating Akvo Flow API v1 
+
+Having v2 of Flow’s API, however, means that v1 will no longer be available. As of **30th June 2018**, v1 of Flow’s API will be removed and support will not longer be provided by our team. During the sunset period, we will not make any updates or provide support for setting up v1 of Flow’s API. If you want to continue using your Flow data in another system via the API, you’ll need to switch your implementation and reconfigure it to be based on v2 of the API.
+
+For more details on the sunset period and deprecation of v1 check [here](http://flowsupport.akvo.org/article/show/35524-deprecating-akvo-flow-v1-api)
+
+# Archived documentation 
+Here you can find the documentation for v1 of Flow's API. **Please note that the v1 will no longer be supported from 30 June 2018 onwards.** 
 
 ## Authentication
 
