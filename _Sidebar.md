@@ -6,7 +6,7 @@
 
 **Akvo Flow API**
 * [API v2](https://github.com/akvo/akvo-flow-api/wiki)
-* [API v1](https://github.com/akvo/akvo-flow/wiki/Akvo-FLOW-API)
+* [API v1](https://github.com/akvo/akvo-flow/wiki/Akvo-Flow-API-v1)
 
 **Developer Guides** 
 * [Development tools](https://github.com/akvo/akvo-flow/wiki/Development-Tools)
