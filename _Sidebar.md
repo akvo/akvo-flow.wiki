@@ -17,6 +17,7 @@
 * [Disabling Dashboard Instances](https://github.com/akvo/akvo-flow/wiki/Disabling-Dashboard-Instances)
 * [Adding Translations to Dashboards](https://github.com/akvo/akvo-flow/wiki/Adding-Translations-to-Dashboards)
 * [Setup your development environment with IntelliJ IDEA](https://github.com/akvo/akvo-flow/wiki/Setup-your-development-environment-with-IntelliJ-IDEA)
+* [Setup your development environment on Windows OS](https://github.com/akvo/akvo-flow/wiki/Setup-your-development-environment-on-Windows-OS)
 
 **Technical Specification**
 * [Data connection](https://github.com/akvo/akvo-flow/wiki/Akvo-flow-data-connection)
