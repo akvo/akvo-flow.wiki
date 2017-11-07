@@ -60,8 +60,8 @@ Follow these steps to create a new Dashboard instance:
 1. Click the user account icon in the top right part of the blue header bar and sign in with `rep****@akvoflow.org` account or click the **Add account** button if it's not listed.
 1. The **Dashboard Home** page will be displayed for the last viewed project with the `rep****@akvoflow.org` account.  Select the newly created **akvoflow-x** project from the project selector next to the **Google Cloud Platform** heading.
 1. Navigate to the **App Engine > Settings** section again.
-1. Click the **Edit** button in the **Application settings** tab as before.
-1. Enter the `rep****@akvoflow.org` account in the **Email API authorized senders** list and press the **Enter key** and then also the **Save** button. (The UI can sometimes not save the sender email if the Enter key isn't pressed...)  You should see a **Saving settings** alert in the botton left.
+1. Go to the **Email senders** tab and press **Add authorized email senders**.
+1. Enter the `rep****@akvoflow.org` account in the dialog and press **ADD**.
 1. Ensure that the `rep****@akvoflow.org` account is now listed -- if not, the Flow report generation and processing will not function!
 1. Close that browser tab and return to the tab signed-in as the `ad***@akvo.org` account or select that account from the user account icon in the top right of the blue header banner again.
 
