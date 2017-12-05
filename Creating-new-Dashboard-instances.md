@@ -16,7 +16,7 @@ Follow these steps to create a new Dashboard instance:
 1. This should take you to the **App Engine > Dashboard** page.
 1. Click the **Create a project** button.
 1. Enter the **Project name**, e.g. **akvoflow-x** (see naming conventions above) and click the **CREATE** button, which will create the project after a short wait.  Note that this is only a project folder and the App Engine app will need to be created separately as below (as of 1 Dec 2016 Google separated the App Engine app setup from the project folder creation).  You can see the progress by clicking the **Notifications** icon (the bell) in the top right part of the blue header banner.
-1. Select **Getting Started > Deploy a Hello World app**
+1. Select **App Engine > Dashboard**
 1. You should then see a **Welcome to App Engine** page.
 1. In the **Your first app** panel expand the **Select a language** section and click **Java**.
 1. The application **Location** selection page is then displayed -- select **europe-west** from the list and click the **Next** button.
