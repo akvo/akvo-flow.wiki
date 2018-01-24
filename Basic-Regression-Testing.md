@@ -9,9 +9,6 @@
 1. Move `Test` to another folder
 1. Delete `Test`
 
-* Known issues and bugs:
-   * [#1367](https://github.com/akvo/akvo-flow/issues/1367): A folder can be moved onto itself
-
 #### Monitored Surveys
 1. Create a new survey within `<release version> MF Surveys`
 1. Add a form called Registration Form
