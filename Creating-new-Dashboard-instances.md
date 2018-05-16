@@ -51,7 +51,8 @@ Follow these steps to create a new Dashboard instance:
 1. Select the **Furnish a new private key** option and choose **P12** as the **Key type** then click the **CREATE** button.
 1. Ensure that the generated **P12** file is **saved** to a local folder.  Rename the file to match the project name (i.e. **akvoflow-x.p12**)
 1. Create a new project folder in your local copy of the **akvo-flow-server-config** repository and name the folder **akvoflow-x** to match the project name.
-You can do this with `mkdir akvoflow-$(($(ls -ad akvoflow-[0-9][0-9][0-9] | tail -1| grep -oP '(?<=akvoflow-)\w+')+1))`
+You can do this with 
+`mkdir akvoflow-$(($(ls -ad akvoflow-[0-9][0-9][0-9] | tail -1| grep -oP '(?<=akvoflow-)\w+')+1))`
 1. Move the P12 file to this new project folder.  More dashboard config files will be added in further steps below.
 
 ### App Engine application settings
