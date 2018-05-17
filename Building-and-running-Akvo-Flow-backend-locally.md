@@ -1,4 +1,4 @@
-**Update: this is no longer valid: use https://github.com/akvo/akvo-flow readme**
+**Update: this is no longer valid: use https://github.com/akvo/akvo-flow README**
 
 ## Building Akvo Flow backend
 
