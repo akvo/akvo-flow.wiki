@@ -2,6 +2,9 @@ Follow these steps to create a new Dashboard instance:
 
 ### Instance naming conventions (from 2017)
 * Live instances for partner organisations: **akvoflow-1..n**
+You can find out the latest akvoflow-xx to use by navigating to the `akvo-flow-server-config` repo and typing:
+`ls -ad akvoflow-[0-9][0-9][0-9] | tail -1
+`
 * Dev Team instances: **akvoflow-dev1..n**, **akvoflow-uat1..n**, **akvoflow-beta1..n**
 * Partner team instances for hubs: **akvoflow-hub1..n**
 * Other instances for internal use: **akvoflow-internal1..n** (e.g. for Pilots, Trial, Training, etc.)
