@@ -1,3 +1,5 @@
+Update: this is no longer valid: use https://github.com/akvo/akvo-flow readme
+
 ## Building Akvo Flow backend
 
 1. Ensure that you have maven (3.5+) installed 
