@@ -98,6 +98,10 @@
 1. Confirm bootstrap file received
 
 ## App
+#### App betas
+In order to get the latest app beta build, follow the instructions here:
+https://github.com/akvo/akvo-flow-mobile/wiki/Testing-the-flow-app
+
 #### Basic Verification
 1. If old version of app installed, confirm prompt notifies of new version and that it can be installed
 1. If not already installed, confirm the latest version of the apk from /app2 link can be installed
