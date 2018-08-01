@@ -105,7 +105,7 @@ https://github.com/akvo/akvo-flow-mobile/wiki/Testing-the-flow-app
 #### Basic Verification
 1. If old version of app installed, confirm prompt notifies of new version and that it can be installed
 1. If not already installed, confirm the latest version of the apk from /app2 link can be installed
-1. Confirm device id and name set up in preferences correctly
+1. Confirm device identifier and instance name set up in preferences correctly (they are located at the bottom). Instance name is the dashboard url, for example https://uat1.akvoflow.org
 
 #### Survey acquisition
 1. If valid assignment created previously, then opening app should fetch all test surveys
