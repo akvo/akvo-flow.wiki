@@ -207,7 +207,8 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Add in 3 new data points - add in a response for the free text question 'NEW - name of city/location on the map' and the location info (latitude, longitude, elevation = 1, geocode = leave empty) from the chosen city/location, add in '1' in the repeated column
 1. Save and upload again. 
 1. Once the message tab reports the spreadsheet has been processed, go to Inspect data tab and confirm the new points are added and the change to the existing point is made. Go to Map tab and confirm the new points are added. Go to the app, selected the MF survey and download the data points. The 3 new points should appear in the list and the existing one should reflect the name change.
-    -> Known issue https://github.com/akvo/akvo-flow/issues/2643 related to datapoints not showing on maps
+* Known issues and bugs:
+    * [#2643](https://github.com/akvo/akvo-flow/issues/2643) After importing in new data, they do not show on the map or app map
 
 1. Go to Inspect data tab and open the dependent questions survey 
 1. Edit all submissions so in question one the answer is everywhere '1'
