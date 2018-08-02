@@ -304,4 +304,4 @@ Select from the various translations available at the top right of the dashboard
 
 ## Release Issue List
 
-Select the milestone for the release on github (which should contain all the issues which are part of the release candidate). Each issue should have its own test plan, run through this test plan and if everything passes, Mark the issue with the "Ready for release" label.
+Select the milestone for the release on github (which should contain all the issues which are part of the release candidate). Each issue should have its own test plan, run through this test plan and if everything passes, mark the issue with the "Ready for release" label.
