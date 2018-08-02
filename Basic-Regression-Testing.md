@@ -208,8 +208,6 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Save and upload again. 
 1. Once the message tab reports the spreadsheet has been processed, go to Inspect data tab and confirm the new points are added and the change to the existing point is made. Go to Map tab and confirm the new points are added. Go to the app, selected the MF survey and sync the data points. The 3 new points should appear in the list and the existing one should reflect the name change.
 
-     -> Known issue on device: [#1843](https://github.com/akvo/akvo-flow/issues/1843) Data imported via bulk import does not show on device
-
 1. Go to Inspect data tab and open the dependent questions survey 
 1. Edit all submissions so in question one the answer is everywhere '1'
 1. Go to data cleaning and select the dependent questions survey and download the file 
