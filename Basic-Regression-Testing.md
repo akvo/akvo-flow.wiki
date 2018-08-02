@@ -49,7 +49,7 @@
 1. Add a picture question
 1. Add a geolocation question
 1. Ensure all four questions have the mandatory flag checked
-1. Add ids for all questions
+1. Add `Variable name` for all questions
 1. Publish
 1. Select the last of the created surveys and name it `<release version> dependent questions survey`
 1. Add a form with two question groups
