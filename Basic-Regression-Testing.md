@@ -268,7 +268,7 @@ It can be useful to have some sort of fake GPS application installed when perfor
 
 #### Super Admin Tests
 1. User can see and do everything
-1. If second test account is already added to dashboard, remove it and then re-add
+1. If second test account is already added to dashboard, remove it and then re-add with the `Administrator - Create, Modify and Delete Users` checkbox ticked
 1. Confirm account appears in user list, edit name etc should all work as expected
 1. Go to the Roles and Permissions tab
 1. Add a new `Administrator` role with a couple of permissions ticked
