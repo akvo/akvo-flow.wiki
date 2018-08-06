@@ -179,14 +179,11 @@ It can be useful to have some sort of fake GPS application installed when perfor
 #### Exports
 1. `Data / Exports / New export`
 1. Select the mandatory questions survey you created earlier
-1. Click to export a raw data report (you should receive an email)
+1. Click generate on `Comprehensive report` to export a raw data report (you should receive an email)
 1. Export another report but make use of the date filtering for responses
-1. Export another report but click the check box for external systems under advanced options
-1. Export another report but this time change the report language to Spanish
-1. Click to export a comprehensive report with and without charts
 1. Select the all questions survey you created earlier
 1. Check all data is rendered as expected 
-1. Change option question answers for one submission (for both with codes and withouth codes) via the Data tab in the dashboard and re-download the report. Check that the answers are rendered properly and reflect the change made. 
+1. Change option question answers for one submission (for both with codes and without codes) via the Data tab in the dashboard and re-download the report. Check that the answers are rendered properly and reflect the change made. 
 1. Re-download the report with 'advanved settings' selected and check for the same.
 1. Click to export a geographic shape (you'll have to select the shape question from the drop down) - confirm everything looks as expected
 1. Click to export a raw data report - confirm any repeat groups look as expected
