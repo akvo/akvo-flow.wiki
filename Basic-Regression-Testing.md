@@ -193,8 +193,8 @@ It can be useful to have some sort of fake GPS application installed when perfor
 
 #### Bulk Upload
 1. On your test device within the flow app go to Settings and publish data. Navigate to the SD Card file storage `Android/data/org.akvo.flow/files`, select the `published` folder, and then zip it
-1. Transfer this to your computer by connecting via usb cable or emailing the zip file.
-1. Go to `Data / bulk upload` on the dashboard, select this zip file and upload
+1. Transfer this to your computer by connecting via usb cable or emailing the zip file
+1. Go to `Data / Bulk upload data` on the dashboard, select this zip file and upload
 1. Check the messages tab to see when it completes
 1. Once complete the previously deleted responses should be restored
 
