@@ -176,6 +176,21 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Select one of the recently completed surveys which contains an option question
 1. Check that the various chart types display as expected
 
+#### Exports
+1. Select the mandatory questions survey you created earlier
+1. Click to export a raw data report (you should receive an email)
+1. Export another report but make use of the date filtering for responses
+1. Export another report but click the check box for external systems under advanced options
+1. Export another report but this time change the report language to Spanish
+1. Click to export a comprehensive report with and without charts
+1. Select the all questions survey you created earlier
+1. Check all data is rendered as expected 
+1. Change option question answers for one submission (for both with codes and withouth codes) via the Data tab in the dashboard and re-download the report. Check that the answers are rendered properly and reflect the change made. 
+1. Re-download the report with 'advanved settings' selected and check for the same.
+1. Click to export a geographic shape (you'll have to select the shape question from the drop down) - confirm everything looks as expected
+1. Click to export a raw data report - confirm any repeat groups look as expected
+1. Click to export a survey form - confirm everything looks as expected
+
 #### Bulk Upload
 1. On your test device within the flow app go to Settings and publish data. Navigate to the SD Card file storage `Android/data/org.akvo.flow/files`, select the `published` folder, and then zip it
 1. Transfer this to your computer by connecting via usb cable or emailing the zip file.
@@ -224,29 +239,14 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Upload the file, check that the Messages tab confirms the upload
 1. Go to Inspect data tab and open the dependent questions survey and check that both question one and question two have everywhere answer 1 selected 
 
-#### Cascade Resources
+## Resources Tab
+
+#### Cascade resources
 1. Add three new cascades via the import process - making sure that different separator formats are covered (comma, tab, semi-colon) and that codes are present in one file but not the other 
 1. Check cascades look as expected
 1. Delete nodes at various levels, check structure remains as expected
 1. Publish one of the unaltered resources
 1. Check messages tab to see if publish successful
-
-## Reports Tab
-
-#### Export Reports
-1. Select the mandatory questions survey you created earlier
-1. Click to export a raw data report (you should receive an email)
-1. Export another report but make use of the date filtering for responses
-1. Export another report but click the check box for external systems under advanced options
-1. Export another report but this time change the report language to Spanish
-1. Click to export a comprehensive report with and without charts
-1. Select the all questions survey you created earlier
-1. Check all data is rendered as expected 
-1. Change option question answers for one submission (for both with codes and withouth codes) via the Data tab in the dashboard and re-download the report. Check that the answers are rendered properly and reflect the change made. 
-1. Re-download the report with 'advanved settings' selected and check for the same.
-1. Click to export a geographic shape (you'll have to select the shape question from the drop down) - confirm everything looks as expected
-1. Click to export a raw data report - confirm any repeat groups look as expected
-1. Click to export a survey form - confirm everything looks as expected
 
 ## Maps Tab
 
