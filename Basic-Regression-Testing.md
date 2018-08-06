@@ -172,6 +172,10 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Ensure responses appear and detailed responses can be viewed 
 1. Delete everything
 
+#### Charts
+1. Select one of the recently completed surveys which contains an option question
+1. Check that the various chart types display as expected
+
 #### Bulk Upload
 1. On your test device within the flow app go to Settings and publish data. Navigate to the SD Card file storage `Android/data/org.akvo.flow/files`, select the `published` folder, and then zip it
 1. Transfer this to your computer by connecting via usb cable or emailing the zip file.
@@ -228,9 +232,6 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Check messages tab to see if publish successful
 
 ## Reports Tab
-#### Charts
-1. Select one of the recently completed surveys which contains an option question
-1. Check that the various chart types display as expected
 
 #### Export Reports
 1. Select the mandatory questions survey you created earlier
