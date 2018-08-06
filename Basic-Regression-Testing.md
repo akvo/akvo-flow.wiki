@@ -180,7 +180,7 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. `Data / Exports / New export`
 1. Select the mandatory questions survey you created earlier
 1. Click generate on `Comprehensive report` to export a raw data report (you should receive an email)
-1. Export another report but make use of the date filtering for responses
+1. Export another report but make use of the date filtering for responses, the `Most recent submissions` radio button should only be clickable when a monitoring form is selected for export.
 1. Select the all questions survey you created earlier
 1. Check all data is rendered as expected 
 1. Change option question answers for one submission (for both with codes and without codes) via the Data tab in the dashboard and re-download the report. Check that the answers are rendered properly and reflect the change made. 
