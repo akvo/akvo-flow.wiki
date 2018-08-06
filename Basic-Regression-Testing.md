@@ -177,6 +177,7 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Check that the various chart types display as expected
 
 #### Exports
+1. `Data / Exports / New export`
 1. Select the mandatory questions survey you created earlier
 1. Click to export a raw data report (you should receive an email)
 1. Export another report but make use of the date filtering for responses
