@@ -95,6 +95,7 @@
 1. Select the three non MF surveys and add their respective forms
 1. Enter your email address and click send
 1. Confirm bootstrap file received
+* Known issue: [#2804](https://github.com/akvo/akvo-flow/issues/2804) Manual survey transfer pre-selected forms
 
 ## App
 #### App betas
