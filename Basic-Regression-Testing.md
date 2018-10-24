@@ -37,6 +37,7 @@
 1. Publish
 1. Go back to the folder, and then select the `<release version> All questions survey` again. 
 1. Open the questions and make sure all question settings (type, options, use as data point name, etc) are set up properly.
+1. Make sure the publish button of the survey is disabled, if not check the messages tab and make sure publish has succeeded.
 1. Make a change in one of the questions and publish.
 1. Check that the survey was published and version number changed. 
 1. Select another of the created surveys and name it `<release version> mandatory questions survey`
