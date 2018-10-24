@@ -70,7 +70,7 @@
 #### Deleting
 1. Take the first of the two copies just created
 1. Click to delete each question individually
-1. Confirm you can delete the form once all questions are removed
+1. Confirm you can delete the form
 1. Confirm you can delete the survey when the form is deleted
 1. Repeat this with the second copy, except delete all the questions in one go by deleting the whole question group
 
