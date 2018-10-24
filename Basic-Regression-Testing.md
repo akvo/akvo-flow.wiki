@@ -202,7 +202,7 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. On `Data / Exports / New export`, select the mandatory questions survey you submitted from the drop down and then the `Data cleaning export`.
 1. Once you receive the email, download the report from the exports tab.
 1. Edit all the values from the free text question
-1. Move the free text column one to the right
+1. Move the free text column one to the right (but do not leave and empty column)
 1. Reorder the response rows
 1. Save
 1. Upload this again
