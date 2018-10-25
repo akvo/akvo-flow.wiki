@@ -250,11 +250,6 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Check points submitted from latest round of testing are present
 1. Check question overlay loads as expected and responses, image questions etc are fine
 
-#### Check public map
-1. Log out of the dashboard
-1. Check that public map shows data points for the 'All questions survey'
-1. Confirm responses are rendered as expected 
-
 ## Users Tab
 
 1. You need two browsers or different sessions to test this
