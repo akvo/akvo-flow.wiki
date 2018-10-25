@@ -247,13 +247,8 @@ It can be useful to have some sort of fake GPS application installed when perfor
 
 ## Maps Tab
 
-#### Deploy with mapbox
 1. Check points submitted from latest round of testing are present
 1. Check question overlay loads as expected and responses, image questions etc are fine
-
-#### Deploy with cartodb
-1. Check points submitted from latest round of testing appear when selected from the drop downs
-1. Check question overlay loads as expected and responses, image questions, geo shapes (confirm that shapes also render on main map), signature
 
 #### Check public map
 1. Log out of the dashboard
