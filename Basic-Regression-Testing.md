@@ -51,7 +51,7 @@
 1. Publish
 1. Select the last of the created surveys and name it `<release version> dependent questions survey`
 1. Add a form with two question groups
-1. In group one add there option questions with three options (1,2,3)
+1. In group one add three option questions with three options (1,2,3)
 1. Create a dependency in question 2, which depends on question 1 option 3
 1. Create a dependency in question 3 which depends on question 2 option 2
 1. In the second question group add two more option questions with the same three options
