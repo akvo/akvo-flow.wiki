@@ -289,7 +289,7 @@ It can be useful to have some sort of fake GPS application installed when perfor
 
 ## Translations
 
-Select from the various translations available at the top right of the dashboard and ensure that all elements on all tabs appear to be correctly translated
+Select from the various translations available at the bottom right of the dashboard and ensure that all elements on all tabs appear to be correctly translated
 
 ## Release Issue List
 
