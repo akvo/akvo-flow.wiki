@@ -156,7 +156,7 @@ It can be useful to have some sort of fake GPS application installed when perfor
 #### Bootstrap
 1. On your test device within the flow app go to Settings and publish data. Navigate to the SD Card file storage `Android/data/org.akvo.flow/files`, select the `published` folder, and then zip it
 1. Transfer this to your computer by connecting via usb cable or emailing the zip file, you will need it for Bulk Upload
-1. Remove application and delete the ```akvoflow````folder from your sd card
+1. Remove application and delete the `akvoflow`folder from your sd card
 1. Re-install the application but don't open it
 1. Move a bootstrap file to the inbox folder on your sd card
 1. Put the phone in airplane mode
