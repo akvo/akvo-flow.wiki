@@ -173,6 +173,7 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Select the monitoring tab, choose the MF survey you created
 1. Ensure responses appear and detailed responses can be viewed 
 1. Delete everything
+     * Known issue: https://github.com/akvo/akvo-flow/issues/3021
 
 #### Charts
 1. Select one of the recently completed surveys which contains an option question
