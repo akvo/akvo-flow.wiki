@@ -136,12 +136,12 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Create and submit several more responses, making sure that a few of them include repeated groups
 1. Ensure that question types like cascade and signature can not be submitted half completed
 1. Check that translations can be selected and are properly shown on the screen (multiple langugages at once, oswitch languages) 
-
 ##### dependent questions survey
 1. Select the dependent questions survey
 1. Create new data point
 1. Ensure that the dependencies work as expected
 1. Submit
+##### mandatory questions survey
 1. Select the mandatory questions survey
 1. Create new data point
 1. Answer questions, ensuring double entry complains if not matching
