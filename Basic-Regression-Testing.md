@@ -149,7 +149,7 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Repeat for mandatory questions 5+ times (at least 5 data points at end)
 
 #### Form version check
-1. Go to dashboard and open `<release version> mandatory questions survey`
+1. Go to dashboard, refresh the survey tab and open `<release version> mandatory questions survey`
 1. Add two geoshape questions 
 1. Publish and check the version number is updated
 1. Close the app and make sure it is not running in the background of the phone
