@@ -234,7 +234,7 @@ It can be useful to have some sort of fake GPS application installed when perfor
     * Known issues and bugs:
        * [#2643](https://github.com/akvo/akvo-flow/issues/2643) After importing in new data, they do not show on the map 
 
-
+##### Dependent questions survey
 1. Go to Inspect data tab and open the dependent questions survey 
 1. Edit all submissions so in question one the answer is everywhere '1'
 1. Go to data cleaning and select the dependent questions survey and download the file 
