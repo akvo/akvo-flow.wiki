@@ -215,7 +215,7 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Click to export a survey form - confirm everything looks as expected
 
 ##### Repeated question groups cleaning
-1. Select the `All questions survey` > `Data cleaning export`
+1. Inside Exports tab -> New export, select the `All questions survey` > `Data cleaning export` > `Generate`
 1. Add an extra row in between one of the repeated question groups. Keep the row empty
 1. Add another row in between a repeated group for another submission. Add the answers to the row (as if the submission was made on the phone) for the repeated questions. Add the correct repetition number. 
 1. Repeated the above mentioned step but add a wrong repetition number. 
