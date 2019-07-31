@@ -26,6 +26,7 @@
 1. Publish survey
 
 #### Non Monitored Surveys
+##### All questions
 1. Create three new surveys within `<release version> Non MF Surveys`
 1. Select one and name it `<release version> All questions survey`, change privacy setting from 'private' to 'public'
 1. Add a form with one question group and then add a question for each question type
@@ -40,6 +41,7 @@
 1. Make sure the publish button of the survey is disabled, if not check the messages tab and make sure publish has succeeded.
 1. Make a change in one of the questions and publish.
 1. Check that the survey was published and version number changed. 
+##### Mandatory questions
 1. Select another of the created surveys and name it `<release version> mandatory questions survey`
 1. Add a form with one question group
 1. Add a free text question with double entry flag checked
@@ -49,6 +51,7 @@
 1. Ensure all four questions have the mandatory flag checked
 1. Add `Variable name` for all questions
 1. Publish
+##### Dependent questions
 1. Select the last of the created surveys and name it `<release version> dependent questions survey`
 1. Add a form with two question groups
 1. In group one add three option questions with three options (1,2,3)
