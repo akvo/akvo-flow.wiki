@@ -68,7 +68,6 @@
 1. Visit the messages tab to see when this is complete
 1. When complete, open the copies and confirm everything present - including translations
 1. In one of the copies, copy the entire question group and confirm everything looks as expected
-* Known issue about group copying endless "copying" [#2802](https://github.com/akvo/akvo-flow/issues/2802)
 
 #### Deleting
 1. Take the first of the two copies just created
