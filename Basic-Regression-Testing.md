@@ -214,8 +214,8 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Click to export a data analysis export - confirm any repeat groups look as expected
 1. Click to export a survey form - confirm everything looks as expected
 
-
-1. Select the All questions survey > download the report
+##### Repeated question groups cleaning
+1. Select the `All questions survey` > `Data cleaning export`
 1. Add an extra row in between one of the repeated question groups. Keep the row empty
 1. Add another row in between a repeated group for another submission. Add the answers to the row (as if the submission was made on the phone) for the repeated questions. Add the correct repetition number. 
 1. Repeated the above mentioned step but add a wrong repetition number. 
@@ -224,7 +224,7 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Open the saved spread sheet, remove the fully empty row, save and upload it again.
 1. Confirm with the messages tab that the spreadsheet was processed. 
 1. Download the report via the Export report option and cross check that the changes are visible and all ok. 
-
+##### Registration form data cleaning
 1. Select the MF survey > Registration form and download the report 
 1. Edit the free text question response for a data point by adding in 'NAME CHANGE' 
 1. Add in 3 new data points - add in a response for the free text question 'NEW - name of city/location on the map' and the location info (latitude, longitude, elevation = 1, geocode = leave empty) from the chosen city/location, add in '1' in the repeated column
