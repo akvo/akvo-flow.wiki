@@ -212,12 +212,13 @@ The data cleaning can be done either via the dashboard `Inspect data` tab or exp
 1. Confirm with the messages tab that the spreadsheet was processed. 
 1. Download the report via the Export report option and cross check that the changes are visible and all ok. 
 
-##### Registration form data cleaning
-1. Select the MF survey > Registration form > Data Cleaning and download the report when it's ready.
+##### MF survey (Registration form)
+1. Create and download the Data cleaning export for the `MF survey > Registration form`.
 1. Edit the free text question response for a data point by adding in 'NAME CHANGE' 
 1. Add in 3 new data points - add in a response for the free text question 'NEW - name of city/location on the map' and the location info (latitude, longitude, elevation = 1, geocode = leave empty) from the chosen city/location, add in '1' in the repeated column
 1. Save and upload again. 
-1. Once the message tab reports the spreadsheet has been processed, go to Inspect data tab and confirm the new points are added and the change to the existing point is made. Go to Map tab and confirm the new points are added. Go to the app, selected the MF survey and download the data points. The 3 new points should appear in the list and the existing one should reflect the name change.
+1. Once the message tab reports the spreadsheet has been processed, go to Inspect data tab and confirm the new points are added and the change to the existing point is made. 
+1. Go to Map tab and confirm the new points are added. Go to the app, selected the MF survey and download the data points. The 3 new points should appear in the list and the existing one should reflect the name change.
 
     * Known issues and bugs:
        * [#2643](https://github.com/akvo/akvo-flow/issues/2643) After importing in new data, they do not show on the map 
@@ -225,9 +226,9 @@ The data cleaning can be done either via the dashboard `Inspect data` tab or exp
 ##### Dependent questions survey
 1. Go to Inspect data tab and open the dependent questions survey 
 1. Edit all submissions so in question one the answer is everywhere '1'
-1. Go to data cleaning and select the dependent questions survey and download the file 
+1. Create and download the data cleaning export for the `dependent questions survey` 
 1. Check that the edits are rendered properly
-1. Now (in the spread sheet) change all answers in column for question two into '1' as well and save file 
+1. In the spread sheet, change all answers in column for question two into '1' as well and save file 
 1. Upload the file, check that the Messages tab confirms the upload
 1. Go to Inspect data tab and open the dependent questions survey and check that both question one and question two have everywhere answer 1 selected 
 
