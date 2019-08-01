@@ -203,7 +203,6 @@ The data cleaning can be done either via the dashboard `Inspect data` tab or exp
 
 ##### All questions survey (repeated groups) 
 1. Create and download the Data cleaning export for the `all questions survey`.
-1. Add an extra row in between one of the repeated question groups. Keep the row empty
 1. Add another row in between a repeated group for another submission. Add the answers to the row (as if the submission was made on the phone) for the repeated questions. Add the correct repetition number. 
 1. Repeated the above mentioned step but add a wrong repetition number. 
 1. Save sheet and import back.
