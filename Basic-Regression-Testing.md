@@ -1,4 +1,4 @@
-* ## Surveys Tab
+## Surveys Tab
 #### Project Structure
 1. Create new folder called `<release version> UAT Folder`
 1. Create three new folders within that one:
@@ -168,7 +168,31 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Open application and confirm surveys are bootstrapped as expected
 
 ## Data Tab
+#### Charts
+1. Select one of the recently completed surveys which contains an option question
+1. Check that the various chart types display as expected
+
+#### Exports (all export types except data cleaning)
+Here we will test the `Data analysis export`, the `Comprehensive report`, the `geoshape data` and the `survey form`.
+1. `Data / Exports / New export`
+1. Select the mandatory questions survey you created earlier
+1. Click generate on `Comprehensive report` to export a raw data report (you should receive an email)
+1. Export another report but make use of the date filtering for responses, the `Most recent submissions` radio button should only be clickable when a monitoring form is selected for export.
+1. Select the all questions survey you created earlier
+1. Check all data is rendered as expected 
+1. Change option question answers for one submission (for both with codes and without codes) via the `Inspect data` tab in the dashboard and re-download the report. Check that the answers are rendered properly and reflect the change made. 
+1. Click to export a geographic shape (you'll have to select the shape question from the drop down) - confirm everything looks as expected
+1. Click to export a data analysis export - confirm any repeat groups look as expected
+1. Click to export a survey form - confirm everything looks as expected
+
 #### Data Cleaning
+The data cleaning can be done either via the dashboard `Inspect data` tab or exporting and importing a spreadsheet. To tests data cleaning the steps are:
+
+    * Data -> Exports -> New export -> select the folder/survey/form -> Data cleaning export
+    * Once the report is ready download the spreadsheet
+    * Make the edits and save the file
+    * Data -> Data cleaning tab -> select the folder/survey/form -> select the spreadsheet to upload -> import
+
 1. On `Data / Exports / New export`, select the mandatory questions survey you submitted from the drop down and then the `Data cleaning export`.
 1. Once you receive the email, download the report from the exports tab.
 1. Edit all the values from the free text question
@@ -177,22 +201,6 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Save
 1. Upload this again
 1. Once the `Messages` tab reports the spreadsheet has been processed, re-download the export and confirm responses are updated
-#### Charts
-1. Select one of the recently completed surveys which contains an option question
-1. Check that the various chart types display as expected
-
-#### Exports
-1. `Data / Exports / New export`
-1. Select the mandatory questions survey you created earlier
-1. Click generate on `Comprehensive report` to export a raw data report (you should receive an email)
-1. Export another report but make use of the date filtering for responses, the `Most recent submissions` radio button should only be clickable when a monitoring form is selected for export.
-1. Select the all questions survey you created earlier
-1. Check all data is rendered as expected 
-1. Change option question answers for one submission (for both with codes and without codes) via the Data tab in the dashboard and re-download the report. Check that the answers are rendered properly and reflect the change made. 
-1. Click to export a geographic shape (you'll have to select the shape question from the drop down) - confirm everything looks as expected
-1. Click to export a data analysis export - confirm any repeat groups look as expected
-1. Click to export a survey form - confirm everything looks as expected
-
 ##### Repeated question groups cleaning
 1. Inside Exports tab -> New export, select the `All questions survey` > `Data cleaning export` > `Generate`
 1. Add an extra row in between one of the repeated question groups. Keep the row empty
