@@ -193,16 +193,16 @@ The data cleaning can be done either via the dashboard `Inspect data` tab or exp
     * Make the edits and save the file
     * Data -> Data cleaning tab -> select the folder/survey/form -> select the spreadsheet to upload -> import
 
-1. On `Data / Exports / New export`, select the mandatory questions survey you submitted from the drop down and then the `Data cleaning export`.
-1. Once you receive the email, download the report from the exports tab.
+##### Mandatory questions survey
+1. Create and download the Data cleaning export for the `mandatory questions survey`.
 1. Edit all the values from the free text question
 1. Move the free text column one to the right (but do not leave an empty column)
 1. Reorder the response rows
-1. Save
-1. Upload this again
-1. Once the `Messages` tab reports the spreadsheet has been processed, re-download the export and confirm responses are updated
-##### Repeated question groups cleaning
-1. Inside Exports tab -> New export, select the `All questions survey` > `Data cleaning export` > `Generate`
+1. Save and Upload
+1. Once the `Messages` tab reports the spreadsheet has been processed, re-download the export and confirm responses were updated
+
+##### All questions survey (repeated groups) 
+1. Create and download the Data cleaning export for the `all questions survey`.
 1. Add an extra row in between one of the repeated question groups. Keep the row empty
 1. Add another row in between a repeated group for another submission. Add the answers to the row (as if the submission was made on the phone) for the repeated questions. Add the correct repetition number. 
 1. Repeated the above mentioned step but add a wrong repetition number. 
@@ -211,6 +211,7 @@ The data cleaning can be done either via the dashboard `Inspect data` tab or exp
 1. Open the saved spread sheet, remove the fully empty row, save and upload it again.
 1. Confirm with the messages tab that the spreadsheet was processed. 
 1. Download the report via the Export report option and cross check that the changes are visible and all ok. 
+
 ##### Registration form data cleaning
 1. Select the MF survey > Registration form > Data Cleaning and download the report when it's ready.
 1. Edit the free text question response for a data point by adding in 'NAME CHANGE' 
