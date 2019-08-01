@@ -186,7 +186,7 @@ Here we will test the `Data analysis export`, the `Comprehensive report`, the `g
 1. Click to export a survey form - confirm everything looks as expected
 
 #### Data Cleaning
-The data cleaning can be done either via the dashboard `Inspect data` tab or exporting and importing a spreadsheet. To tests data cleaning the steps are:
+The data cleaning can be done either via the dashboard `Inspect data` tab or exporting and importing a spreadsheet. To test the data cleaning using the spreadsheet, the steps are:
 
     * Data -> Exports -> New export -> select the folder/survey/form -> Data cleaning export
     * Once the report is ready download the spreadsheet
