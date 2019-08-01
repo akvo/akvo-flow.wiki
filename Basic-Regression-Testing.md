@@ -222,14 +222,16 @@ It can be useful to have some sort of fake GPS application installed when perfor
 1. Upload the file, check that the Messages tab confirms the upload
 1. Go to Inspect data tab and open the dependent questions survey and check that both question one and question two have everywhere answer 1 selected 
 
-#### Inspect Data + Monitoring
-1. On the inspect data tab select the non MF surveys
+#### Inspect data Tab
+1. On the `Inspect data` tab select the `non MF surveys`
 1. Ensure all three surveys have data that appears
 1. Chose to edit some of the responses
 1. Make sure to try and edit cascade questions 
 1. Ensure edits save
 1. Delete all data for these surveys
-1. Select the monitoring tab, choose the MF survey you created
+
+#### Monitoring Tab
+1. Select the `Monitoring tab`, choose the `MF survey` you created
 1. Ensure responses appear and detailed responses can be viewed 
 1. Delete everything
      * Known issue: https://github.com/akvo/akvo-flow/issues/3021
