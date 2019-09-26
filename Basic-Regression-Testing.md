@@ -101,8 +101,7 @@
 
 ## App
 #### App betas
-In order to get the latest app beta build, follow the instructions here:
-https://github.com/akvo/akvo-flow-mobile/wiki/Testing-the-flow-app
+In order to get the latest app beta build, open this link https://uat1.akvoflow.org/app2 on your Android device.
 
 #### Basic Verification
 1. If old version of app installed, confirm prompt notifies of new version and that it can be installed
