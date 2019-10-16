@@ -179,7 +179,10 @@ Here we will test the `Data analysis export`, the `Comprehensive report`, the `g
 1. Export another report but make use of the date filtering for responses, the `Most recent submissions` radio button should only be clickable when a monitoring form is selected for export.
 1. Select the all questions survey you created earlier
 1. Check all data is rendered as expected 
-1. Change option question answers for one submission (for both with codes and without codes) via the `Inspect data` tab in the dashboard and re-download the report. Check that the answers are rendered properly and reflect the change made. 
+1. Change option question answers for one submission (for both with codes and without codes) via the `Inspect data` tab in the dashboard and re-download the report. Check that the answers are rendered properly and reflect the change made.
+1. Check that the questions in the report are the same as those in the survey.
+1. Add a question to the form but do _not_ publish it.
+1. Export the report again. There should _not_ be a column for the added question.
 1. Click to export a geographic shape (you'll have to select the shape question from the drop down) - confirm everything looks as expected
 1. Click to export a data analysis export - confirm any repeat groups look as expected
 1. Click to export a survey form - confirm everything looks as expected
