@@ -90,9 +90,9 @@
 1. Save assignment
 
 #### Manual transfer tab
-1. Select the three non MF surveys and add their respective forms
+1. Select the three non MF surveys and add their respective forms one by one
 1. Enter your email address and click send
-1. Confirm bootstrap file received
+1. Confirm bootstrap email received and file can be downloaded
 * Known issue: [#2804](https://github.com/akvo/akvo-flow/issues/2804) Manual survey transfer pre-selected forms
 
 ## App
