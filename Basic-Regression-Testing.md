@@ -36,7 +36,7 @@
 1. Select 'manage translations' from the form menu
 1. Add any language, complete translations for all sections and save
 1. Publish
-1. Go back to the folder, and then select the `<release version> All questions survey` again. 
+1. Refresh the page (with F5 for example). Go back to the folder, and then select the `<release version> All questions survey` again. 
 1. Open the questions and make sure all question settings (type, options, use as data point name, etc) are set up properly.
 1. Make sure the publish button of the survey is disabled, if not check the messages tab and make sure publish has succeeded.
 1. Make a change in one of the questions and publish.
