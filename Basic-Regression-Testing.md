@@ -84,14 +84,10 @@
 1. Assign your test device to this new group
 
 #### Manage assignments
-1. Create new assignment "non MF assignment"
+1. Create new assignment for each of the 4 created surveys and add all the forms of that survey.
 1. Set the date to the period of testing
-1. Add the three non MF surveys previously created
 1. Add your test device from the previously created group
 1. Save assignment
-1. Create new assignment "MF Assignment" with same dates etc
-1. Add the MF survey
-1. Save
 
 #### Manual transfer tab
 1. Select the three non MF surveys and add their respective forms
