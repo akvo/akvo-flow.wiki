@@ -1,3 +1,7 @@
+# Basic Data Model 
+
+[[images/FlowDataModel.jpg]]
+
 # Common fields
 ### BaseDomain common fields
 * Key key
