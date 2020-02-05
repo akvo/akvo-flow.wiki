@@ -2,15 +2,21 @@
 
 ## 
 
+***
+
 # Backend 
 ## Replace 
+
+***
 
 # Database
 ## Rewrite database layer to change from NoSQL to SQL database
 
+***
+
 # Android
 
-## GPS Tracks
+## Idea: GPS Tracks
 ### Overview:
 Our [data collection app](https://github.com/akvo/akvo-flow-mobile) features the possibility to define the [types of questions](https://akvoflow.supporthero.io/article/show/30111-question-types) that are asked.  The app UI then presents the user with a different interface for the user to enter a response accordingly.  One of the types of questions is a geoshape question, that enables a user to define points, lines or polygons based on the gps location of the devices.  These elements can represent for example, a specific water point, or a path or a plot of a farmer.  
 
