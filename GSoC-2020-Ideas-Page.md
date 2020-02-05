@@ -23,7 +23,16 @@ In addition we do not have the possibility to share a link to an internal page i
 ***
 
 # Database
-## Rewrite database layer to change from NoSQL to SQL database
+## Idea: Convert database access layer from NoSQL to SQL.
+**Overview:** We currently use a NoSQL datastore to persist data.  However, our data model and the data integrity requirements are better served with a relational database.  We would like to progressively migrate the database access layer from the current one to a SQL database.
+
+**Aims:**
+* Rewrite the database access layer from NoSQL to SQL. 
+* Migrate existing data to a relational database
+
+**Difficulty:** Hard
+
+**Mentors:** Ivan, Emmanuel
 
 ***
 
