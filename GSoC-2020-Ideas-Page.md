@@ -1,6 +1,19 @@
 # Frontend
 
-## 
+## Idea: State management and routing on the frontend
+**Overview:** The frontend of our data collection web application, Akvo Flow, is build as a single page application (SPA) primarily using the emberjs framework, and following the MVC pattern.  Over time, however, we have experienced a number of problems regarding how we manage the state and routing.
+
+We are using controllers to manage the state of the application but this often leads us to having to constantly have checks and safeguards for possible scenarios where there is data that we do not expect or expect but is missing.
+
+In addition we do not have the possibility to share a link to an internal page in the application because we do not have routing setup to change the browser URL depending on the application page being viewed.
+
+**Aims:**
+* Eliminate and/or isolate frontend state as much as possible
+* Implement routing in the application to enable sharing URL links that deep link straight to a specific section of the application.
+
+**Difficulty:** Hard
+
+**Mentors:** Ivan, Emmanuel 
 
 ***
 
