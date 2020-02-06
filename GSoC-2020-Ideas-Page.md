@@ -63,3 +63,9 @@ Our [data collection app](https://github.com/akvo/akvo-flow-mobile) has a stable
 * More confidence in the code
 * Make sure translations fit well in the UI
 * Validate manual testing which can lead to human mistakes
+
+**Difficulty:** Medium
+
+**Mentors:** Valeria
+
+***
