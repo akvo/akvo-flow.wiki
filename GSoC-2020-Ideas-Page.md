@@ -51,3 +51,15 @@ When defining a polygon or line, the current functionality of the question requi
 **Difficulty:** Hard
 
 **Mentors:** Valeria
+
+***
+
+## Idea: Add Screenshot Testing
+**Overview:**
+Our [data collection app](https://github.com/akvo/akvo-flow-mobile) has a stable UI which does not change frequently. It would benefit from [Screenshot Tests] http://facebook.github.io/screenshot-tests-for-android/. Screenshot tests simplify UI testing by tracking UI changes between different app changes. Here is a plugin library which simplifies running the screenshot tests https://github.com/Karumi/Shot and can be used for out case. Any other suggested plugin/library proposals can also be considered.
+
+**Aims:**
+* Prevent UI regressions
+* More confidence in the code
+* Make sure translations fit well in the UI
+* Validate manual testing which can lead to human mistakes
