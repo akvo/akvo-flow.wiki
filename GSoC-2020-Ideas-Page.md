@@ -69,3 +69,17 @@ Our [data collection app](https://github.com/akvo/akvo-flow-mobile) has a stable
 **Mentors:** Valeria
 
 ***
+
+## Idea: Refactor from using sqlbrite library
+**Overview:**
+Our [data collection app](https://github.com/akvo/akvo-flow-mobile) uses the [sqlbrite library](https://github.com/square/sqlbrite) for sqlite access. The library has been archived by its creator and we would need to move to another library. A good option is to migrate to [Room](https://developer.android.com/training/data-storage/room). Moreover we also use SQLITE directly so this also should be migrated to Room. In the application we have 2 databases: one which is used for the cascade question type [see](https://akvoflow.supporthero.io/article/show/30111-question-types). That read only database is created by an external tool. It could be a good starting point for for using Room as it contains only one table. The second database contains all the user data, collected data... etc and is used almost everywhere in the app so it should be migrated in parts.
+
+**Aims:**
+* Stop using no longer maintained sqlbrite library
+* Unify database access throughout the whole app instead of using sqlbrite and direct SQLITE access.
+
+**Difficulty:** Hard
+
+**Mentors:** Valeria
+
+***
