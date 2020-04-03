@@ -9,6 +9,7 @@
 * [API v1](https://github.com/akvo/akvo-flow/wiki/Akvo-Flow-API-v1)
 
 **Developer Guides** 
+* [Deployments](https://github.com/akvo/akvo-flow/wiki/Akvo-Flow-deployments)
 * [Development tools](https://github.com/akvo/akvo-flow/wiki/Development-Tools)
 * [Local Development Repository Setup](https://github.com/akvo/akvo-flow/wiki/Local-Development-Repository-Setup)
 * [Android emulator setup](https://github.com/akvo/akvo-flow/wiki/Android-Emulator-Setup)
