@@ -6,32 +6,32 @@ We're using [trunk based development](https://trunkbaseddevelopment.com/) with s
 
 A deployed version can be _live_ or _dark_.
 
-A _live_ version is a version that is serving our users when they visit `https://<org>.akvoflow.org`
+A _live_ version is the one that is serving our users when they visit `https://<org>.akvoflow.org`
 
-A _dark_ version is a deployed version that does *not* get traffic, unless its accessed via a different URL. A dark URL follows this pattern `https://VERSION_ID-dot-SERVICE_ID-dot-PROJECT_ID.REGION_ID.r.appspot.com`. Akvo Flow uses only 1 service (`default`).
+A _dark_ version is a deployed version that does *not* get traffic, unless it was accessed via a different URL. A dark URL follows this pattern `https://VERSION_ID-dot-SERVICE_ID-dot-PROJECT_ID.REGION_ID.r.appspot.com`. Akvo Flow uses only 1 service (`default`).
 
 More info at: [Google App Engine Overview](https://cloud.google.com/appengine/docs/standard/java/an-overview-of-app-engine)
 
 ## Git operations
 
-Our [CI](https://akvo.semaphoreci.com/projects/akvo-flow) pipeline follows the following logic in reaction to changes pushed our git repository:
+Our [CI](https://akvo.semaphoreci.com/projects/akvo-flow) pipeline follows the reaction to changes pushed to our git repository:
 
 ### Commits to feature branches
 
-Any commit made to a feature branch gets build and tested.  We deploy
+Any commit made to a feature branch is built and tested.  We deploy
 Akvo Flow core classes to
 [Clojars](https://clojars.org/org.akvo.flow/akvo-flow) in order to
 have them available for testing Flow services.
 
 ### Merge to master
 
-When a feature branch gets merged to master our CI pipeline:
+When a feature branch is merged into master branch our CI pipeline will be:
 
-* Build and tests
+* Build and test
 * Deploy core classes to Clojars
 * Deploy the built version to UAT2 _live_, accessible via: https://uat2.akvoflow.org
 
-This instance can be used for developer testing integrated with all the rest of changes
+This instance can be used for the developer to integration testing with all the rest of the changes
 
 ### Tag a version in master
 
@@ -39,7 +39,7 @@ A tagged version is a _candidate_ version. Similar to other services
 we're using the tag name scheme `YYYYMMDD-HHmmSS`
 (e.g. `20200403-073034`).
 
-The CI pipeline do:
+The CI pipeline will be:
 
 * Build and test
 * Deploy core classes to Clojars
@@ -49,27 +49,27 @@ The CI pipeline do:
   * If we want to test a particular bug-fix/feature in a production
     instance we must use the dark URL pattern
 
-This allow us to do a regression testing in UAT1.
+This allows us to do a regression testing in UAT1.
 
 ### Tag a version in master with name promote-*
 
-When we tag a version with the prefix `promote-` the CI pipeline:
+When we tag a version with the prefix `promote-` the CI pipeline will be:
 
-* Expects that a versions is already deployed,
+* Expect that a version is already deployed,
   e.g. `promote-20200403-073034` expects that the version
   `20200403-073034` is already deployed in all instances.
-* Skips
+* Skip
   * Build and test
-  * Deploy to Clojars
-  * Deploy to UAT instances
+  * Deployment to Clojars
+  * Deployment to UAT instances
 * Migrate the traffic of _all_ production instances to the _promoted_ version
 
 
 ## FAQ
 
-#### What do I need to do if we want to switch back to the previous deployed version?
+#### What do we need to do if we want to switch back to the previously deployed version?
 
-In order _rollback_ to the previous version, you need to execute the deploy script
+In order to _rollback_ to the previous version, you need to execute the deploy script
 _promoting_ the previous version, e.g.
 
 
