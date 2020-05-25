@@ -2,6 +2,12 @@
 
 We're using [trunk based development](https://trunkbaseddevelopment.com/) with short-lived feature branches.
 
+1. Any master build is a candidate build.
+1. We test master in UAT2.
+1. We promote UAT2 to UAT1 and dark production. 
+1. Final test in UAT1.
+1. Flip production traffic to UAT1 version.
+
 ### Live vs Dark
 
 A deployed version can be _live_ or _dark_.
@@ -33,62 +39,47 @@ When a feature branch is merged into master branch our CI pipeline will be:
 
 This instance can be used for the developer to integration testing with all the rest of the changes
 
-### Tag a version in master
+### Promote binaries to UAT1 and production
 
-A tagged version is a _candidate_ version. Similar to other services
-we're using the tag name scheme `YYYYMMDD-HHmmSS`
-(e.g. `20200403-073034`).
+When we are happy with the code running in UAT2, we will promote the build to UAT1 and dark instances of production. Note that we just deploy whatever is running in UAT2.
+
+For this:
+1. Make sure that your local git is up to date with latest master version.
+2. Run the `./ci/promote-test-to-prod.sh` and follow the instructions.
 
 The CI pipeline will be:
 
-* Build and test
-* Deploy core classes to Clojars
-* Deploy the built version to UAT1 _live_ (accessible via:
+* Skip
+  * Build and test
+  * Deployment to Clojars
+* Deploy the UAT2 version to UAT1 _live_ (accessible via:
   https://uat1.akvoflow.org)
-* Deploy the built version to *all* production instances in _dark_
+* Deploy the UAT2 version to *all* production instances in _dark_
   * If we want to test a particular bug-fix/feature in a production
     instance we must use the dark URL pattern
 
-This allows us to do a regression testing in UAT1.
+This allows us to do a regression testing in UAT1, and testing in dark production instances if required.
 
-### Tag a version in master with name promote-*
+### Make new version live to all users
 
-When we tag a version with the prefix `promote-` the CI pipeline will be:
+Once we are happy with UAT1, we will make the new version available to all partners.
 
-* Expect that a version is already deployed,
-  e.g. `promote-20200403-073034` expects that the version
-  `20200403-073034` is already deployed in all instances.
+For this:
+1. Make sure that your local git is up to date with latest master version.
+2. Run the `./ci/flip-production-traffic.sh` and follow the instructions.
+
+You will be asked what version to flip the traffic to, defaulting to the version running in UAT1.
+
+The CI pipeline will be:
+
 * Skip
   * Build and test
   * Deployment to Clojars
   * Deployment to UAT instances
-* Migrate the traffic of _all_ production instances to the _promoted_ version
-
+* Migrate the traffic of _all_ production instances to the UAT1 version
 
 ## FAQ
 
 #### What do we need to do if we want to switch back to the previously deployed version?
 
-In order to _rollback_ to the previous version, you need to execute the deploy script
-_promoting_ the previous version, e.g.
-
-
-    [akvo-flow]$ ./scripts/deploy/run.sh promote-<previous-version> all
-
-
-You can get the list of available versions:
-
-    gcloud app versions list --project=akvoflow-uat1
-
-You'll get something output like this:
-
-```
-$ gcloud app versions list --project=akvoflow-uat1
-SERVICE  VERSION.ID       TRAFFIC_SPLIT  LAST_DEPLOYED              SERVING_STATUS
-default  1                0.00           2020-03-20T14:01:05+01:00  SERVING
-default  20200325-143651  0.00           2020-03-25T18:02:23+01:00  SERVING
-default  20200402-183144  0.00           2020-04-02T18:37:38+02:00  SERVING
-default  20200402-184619  0.00           2020-04-02T18:52:08+02:00  SERVING
-default  20200402-191702  0.00           2020-04-02T19:23:05+02:00  SERVING
-default  20200403-062203  1.00           2020-04-03T06:27:30+02:00  SERVING
-```
+In order to _rollback_ to the previous version, you need to execute the `./ci/flip-production-traffic.sh` script and pick up the version that you want to revert to.
