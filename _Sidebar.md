@@ -12,7 +12,7 @@
 * [Deployments](https://github.com/akvo/akvo-flow/wiki/Akvo-Flow-deployments)
 * [Development tools](https://github.com/akvo/akvo-flow/wiki/Development-Tools)
 * [Android emulator setup](https://github.com/akvo/akvo-flow/wiki/Android-Emulator-Setup)
-* [Creating New Dashboard Instances](https://github.com/akvo/akvo-flow/wiki/Creating-new-Dashboard-instances)
+* [Creating New Dashboard Instances](https://github.com/akvo/akvo-flow-server-config/blob/master/creating-new-dashboard-instances.md)
 * [Disabling Dashboard Instances](https://github.com/akvo/akvo-flow/wiki/Disabling-Dashboard-Instances)
 * [Adding Translations to Dashboards](https://github.com/akvo/akvo-flow/wiki/Adding-Translations-to-Dashboards)
 * [Setup your development environment with IntelliJ IDEA](https://github.com/akvo/akvo-flow/wiki/Setup-your-development-environment-with-IntelliJ-IDEA)
