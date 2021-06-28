@@ -1,8 +1,5 @@
 **About Akvo Flow** 
 * [Home](https://github.com/akvo/akvo-flow/wiki)
-* [Roadmap](https://app.productplan.com/p/1vITLiNZkRWNCIiBI51KFQesKxnwe3TB)
-* [Planning](https://waffle.io/akvo/akvo-flow)
-* [Release Notes](https://github.com/akvo/akvo-flow/releases)
 
 **Akvo Flow API**
 * [API v2](https://github.com/akvo/akvo-flow-api/wiki)
